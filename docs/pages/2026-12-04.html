@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>技術ニュース要約 — 2026-12-04</title>
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    background: #f5f5f5; color: #333; line-height: 1.6;
+  }
+  .container { max-width: 960px; margin: 0 auto; padding: 24px 16px; }
+  h1 { font-size: 1.6rem; text-align: center; padding: 24px 0 16px; color: #1a1a2e; }
+  /* breadcrumb */
+  .breadcrumb { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; margin-bottom: 20px; font-size: .85rem; color: #888; }
+  .breadcrumb a { color: #2a4f85; text-decoration: none; }
+  .breadcrumb a:hover { text-decoration: underline; }
+  .breadcrumb .sep { color: #bbb; }
+  .breadcrumb .current { color: #555; font-weight: 500; }
+  /* tables */
+  .section-title { font-size: 1.1rem; font-weight: 700; color: #1a1a2e; margin: 28px 0 10px 4px; }
+  table { width: 100%; border-collapse: collapse; background: #fff; border-radius: 8px; overflow: hidden; box-shadow: 0 1px 4px rgba(0,0,0,.08); margin-bottom: 32px; }
+  thead .section-header th { background: #1a1a2e; color: #e8e8e8; font-size: 1rem; font-weight: 700; padding: 12px 16px; border-bottom: 2px solid #16213e; }
+  thead .section-header.local-llm th { background: #1e3a2f; color: #d9f2e5; border-bottom: 2px solid #163027; }
+  thead .sub-header th { background: #2d2d44; color: #ccc; font-size: .78rem; font-weight: 500; padding: 6px 16px; border-bottom: 1px solid #3d3d54; }
+  tbody td { padding: 10px 14px; vertical-align: top; }
+  .num { width: 36px; text-align: center; color: #999; font-size: .82rem; font-weight: 500; }
+  .title { font-weight: 600; font-size: .93rem; color: #222; }
+  .link-col { width: 44px; text-align: center; }
+  .link-col a { text-decoration: none; font-size: 1rem; color: #4a6fa5; }
+  .link-col a:hover { color: #2a4f85; }
+  .summary-row td { border-bottom: 1px solid #eee; }
+  .summary { font-size: .84rem; color: #555; padding: 2px 0 10px; line-height: 1.7; }
+  .summary br + br { display: block; content: ""; margin-top: 4px; }
+  tbody tr:hover td { background: #f8f9fb; }
+  /* 折りたたみ: ソース名クリックで記事を開閉 */
+  th.toggle { cursor: pointer; user-select: none; -webkit-tap-highlight-color: transparent; }
+  th.toggle:focus-visible { outline: 2px solid #f0b400; outline-offset: -2px; }
+  .chev { display: inline-block; width: 1.2em; transition: transform .15s; transform: rotate(90deg); }
+  table.collapsed .chev { transform: none; }
+  table.collapsed tbody, table.collapsed .sub-header { display: none; }
+  table.collapsed thead .section-header th { border-bottom: 0; }
+  /* highlights (📌 今日の3行サマリ) */
+  .highlights {
+    background: linear-gradient(135deg, #fff8e1 0%, #ffecb3 100%);
+    border-left: 4px solid #f0b400;
+    border-radius: 8px;
+    padding: 16px 20px 16px 24px;
+    margin-bottom: 24px;
+    box-shadow: 0 1px 4px rgba(0,0,0,.06);
+  }
+  .highlights h2 {
+    font-size: 1.05rem; font-weight: 700; color: #5d4708;
+    margin: 0 0 10px 0; padding: 0;
+  }
+  .highlights ul { list-style: none; padding: 0; margin: 0; }
+  .highlights li {
+    font-size: .92rem; color: #444;
+    padding: 4px 0 4px 1.2em;
+    position: relative;
+    line-height: 1.6;
+  }
+  .highlights li::before {
+    content: "▸";
+    position: absolute; left: 0; top: 4px;
+    color: #f0b400; font-weight: 700;
+  }
+  footer { text-align: center; padding: 32px 0; font-size: .78rem; color: #999; }
+  footer a { color: #666; text-decoration: none; }
+  footer a:hover { text-decoration: underline; }
+  @media (max-width: 640px) {
+    .container { padding: 16px 10px; }
+    h1 { font-size: 1.3rem; padding: 16px 0 12px; }
+    tbody td { padding: 8px 10px; }
+    .title { font-size: .88rem; }
+    .summary { font-size: .8rem; }
+  }
+</style>
+</head>
+<body>
+<div class="container">
+<h1>📰 技術ニュース要約 — 2026-12-04</h1>
+<nav class="breadcrumb" aria-label="パンくずナビ">
+  <a href="../index.html">トップ</a>
+  <span class="sep" aria-hidden="true">›</span>
+  <a href="../2026-12.html">2026年12月</a>
+  <span class="sep" aria-hidden="true">›</span>
+  <span class="current" aria-current="page">2026-12-04</span>
+</nav>
+<section class="highlights" aria-label="今日の3行サマリ">
+  <h2>📌 今日の3行サマリ</h2>
+  <ul><li>耐量子暗号への移行を求める米政府の勧告が最大の話題になった。はてブでは、Anthropic・OpenAI など米大手 8 社が勧告を「強く支持」したという ITmedia の記事が 177 users で首位。CNET、GIGAZINE、Togetter の関連記事や「Cloudflare は 2027 年に完全耐量子化」という発表も並んだ。</li><li>HN の首位（55 ポイント）は、量子コンピュータによる緊急事態が起きたときにハードフォークでユーザー資金の大半を守る方法を論じた Vitalik Buterin 氏の 2024 年の投稿。Let's Encrypt の暗号アルゴリズム計画も上位に入り、量子・暗号への関心がソースをまたいで高かった。</li><li>限られたハードウェアで LLM を動かす話題も目立った。HN では「改変なしの 748B DeepSeek-v4.1-Flash を RTX 4090 1 枚で動かす」記事と、2006 年の PS3 向けベアメタル C 製 LLM エンジンが上位に入った。GitHub Trending は Claude Code などのコーディングエージェント向け「スキル」集が多くを占めた。</li></ul>
+</section>
+<table>
+<thead><tr class="section-header"><th colspan="3" class="toggle" tabindex="0" role="button" aria-expanded="true"><span class="chev" aria-hidden="true">▸</span>GitHub Trending</th></tr><tr class="sub-header"><th class="num">#</th><th>タイトル</th><th class="link-col">🔗</th></tr></thead>
+<tbody>
+<tr><td class="num">1</td><td class="title">Claude-BugHunter：バグハンティング・外部レッドチーム向けの Claude Code スキル集</td><td class="link-col"><a href="https://github.com/elementalsouls/Claude-BugHunter" target="_blank" rel="noopener" title="元記事を開く">↗</a></td></tr>
+<tr class="summary-row"><td></td><td colspan="2" class="summary">• バグハンティングと外部レッドチーム作業のための Claude Code スキルバンドル。<br>• 85 のスキルと 16 のスラッシュコマンドを収録し、24 の主要な脆弱性クラスにわたって公開済みレポートから 681 のパターンを集めている（うち 633 は個別に出典付き）。<br>• エンタープライズのアイデンティティ基盤やインフラを対象にした攻撃マトリクスも含む。<br><br>公開された脆弱性レポートの知見をエージェントのスキルとして体系化する試みといえる。出典付きで検証できるパターンを増やしている点は、セキュリティ用途で根拠を確かめたい利用者にとって判断材料になる。ただし扱う内容は攻撃手法そのものなので、許可を得た診断の範囲で使うことが前提になる。</td></tr>
+<tr><td class="num">2</td><td class="title">superpowers：コーディングエージェント向けのスキルフレームワーク兼開発手法</td><td class="link-col"><a href="https://github.com/obra/superpowers" target="_blank" rel="noopener" title="元記事を開く">↗</a></td></tr>
+<tr class="summary-row"><td></td><td colspan="2" class="summary">• 組み合わせて使えるスキル群と初期指示を土台にした、コーディングエージェント向けのソフトウェア開発手法。<br>• エージェントが確実にスキルを使うよう誘導する仕組みを備えている。<br>• Claude Code、Codex、Cursor、Gemini CLI、GitHub Copilot CLI など多数のエージェントへの導入手順を用意している。<br><br>特定のツールに依存しない「スキル」という単位でエージェントの作業手順を標準化しようとする流れを代表するプロジェクトの一つ。今日の Trending には同じ発想のリポジトリが複数入っており、スキルを共有・再利用する文化が広がっていることがうかがえる。</td></tr>
+<tr><td class="num">3</td><td class="title">CLI-Anything：あらゆるソフトウェアを AI エージェント対応にするプロジェクト</td><td class="link-col"><a href="https://github.com/HKUDS/CLI-Anything" target="_blank" rel="noopener" title="元記事を開く">↗</a></td></tr>
+<tr class="summary-row"><td></td><td colspan="2" class="summary">• 香港大学の HKUDS が公開しているリポジトリで、「Making ALL Software Agent-Native」を掲げる。<br>• 既存のソフトウェアを AI エージェントから CLI 経由で使えるようにすることを目指している。<br>• コミュニティ製の CLI を `pip install cli-anything-hub` → `cli-hub install &lt;name&gt;` で探して導入できる「CLI-Hub」もある。<br><br>「今日のソフトウェアは人間向けだが、明日の利用者はエージェントになる」という考え方に立ち、GUI 中心のソフトウェアとエージェントの間を CLI でつなごうとしている。前回に続いて Trending に入っており、関心が続いている。</td></tr>
+<tr><td class="num">4</td><td class="title">minimind：2 時間・約 3 元で 64M パラメータの LLM をゼロから学習</td><td class="link-col"><a href="https://github.com/jingyaogong/minimind" target="_blank" rel="noopener" title="元記事を開く">↗</a></td></tr>
+<tr class="summary-row"><td></td><td colspan="2" class="summary">• 約 3 元（人民元）のコストと 2 時間の学習で、約 64M パラメータの超小型言語モデル MiniMind をゼロから学習できるとする中国発のプロジェクト。<br>• MoE、データクリーニング、事前学習、SFT、LoRA、DPO、PPO/GRPO、ツール利用、蒸留まで、学習の全工程のコードを公開している。<br>• 画像を扱う MiniMind-V、マルチモーダルの MiniMind-O、拡散言語モデルなどの派生版もある。<br><br>大規模モデルの仕組みを手元の個人向け GPU で再現して学ぶ教材として位置づけられている。性能を競うものではないが、LLM 学習の全体像を小さな規模で一通り追える点が評価されているとみられる。</td></tr>
+<tr><td class="num">5</td><td class="title">Firecrawl：エージェントを Web と外部データにつなぐ「知識インフラ」</td><td class="link-col"><a href="https://github.com/firecrawl/firecrawl" target="_blank" rel="noopener" title="元記事を開く">↗</a></td></tr>
+<tr class="summary-row"><td></td><td colspan="2" class="summary">• エージェントが Web を検索し、ページを読み、操作できるようにするサービス／OSS。<br>• 「Alexandria」と呼ぶライブラリを通じて、企業の開示資料、裁判記録、研究論文などのデータ提供元も呼び出せるとしている。<br>• Web スクレイピングツールから、エージェント向けの知識基盤へと位置づけを広げている。<br><br>エージェントが外部情報を取りに行く経路として、スクレイピング系サービスの役割が大きくなっている。Web 以外の構造化データまで一つの窓口で扱う方向に進んでおり、データの出典や利用条件の扱いが今後の論点になりそうだ。</td></tr>
+<tr><td class="num">6</td><td class="title">OpenSRE：CI/CD の失敗原因を突き止めて修正を提案する OSS エージェント</td><td class="link-col"><a href="https://github.com/Tracer-Cloud/opensre" target="_blank" rel="noopener" title="元記事を開く">↗</a></td></tr>
+<tr class="summary-row"><td></td><td colspan="2" class="summary">• 失敗した CI の実行結果を読み、原因をたどって、レビュー用の修正を push する CLI エージェント。<br>• セルフホストで、自分で用意したモデルを使える。<br>• 現在はパブリックアルファで、主要なワークフローは試せるが API や連携はまだ安定していないとしている。<br><br>「CI は壊れたことは教えてくれるが、理由や直し方は教えてくれない」という課題に焦点を絞ったツール。修正を自動で入れるのではなく人のレビューを前提にしており、CI 運用へのエージェント導入としては慎重な設計といえる。</td></tr>
+<tr><td class="num">7</td><td class="title">diagram-design：コーディングエージェント向けの作図スキル</td><td class="link-col"><a href="https://github.com/cathrynlavery/diagram-design" target="_blank" rel="noopener" title="元記事を開く">↗</a></td></tr>
+<tr class="summary-row"><td></td><td colspan="2" class="summary">• Claude Code、Codex、GitHub Copilot、Cursor などで使える、図を描くためのエージェントスキル。<br>• 54 種類の図に対応し、自己完結した HTML + SVG のファイル 1 つとして出力する。<br>• 自社ブランドに合わせた見た目にでき、「影なし」「Mermaid の粗い図にしない」ことを打ち出している。<br><br>エージェントに図を描かせると見た目が粗くなりがちという不満に応える形で、デザイン面の品質に重点を置いている。`npx skills add` で導入でき、スキルを配布する仕組みが整ってきたことも示している。</td></tr>
+<tr><td class="num">8</td><td class="title">last30days-skill：直近 30 日の話題を横断調査してまとめるエージェントスキル</td><td class="link-col"><a href="https://github.com/mvanhorn/last30days-skill" target="_blank" rel="noopener" title="元記事を開く">↗</a></td></tr>
+<tr class="summary-row"><td></td><td colspan="2" class="summary">• Reddit、X、YouTube、HN、Polymarket、Web を横断して任意のトピックを調べ、根拠付きの要約を作るスキル。<br>• 編集者ではなく、upvote・いいね・実際の賭け金といった反応で情報を評価する「エージェント主導の検索エンジン」をうたう。<br>• README は日本語を含む多数の言語で提供されており、現在は v4 のパイプライン。<br><br>SNS や予測市場の反応を情報の重み付けに使うのが特徴。人気と正確さは必ずしも一致しないため、出てきた要約をどう検証するかは使う側の課題として残る。</td></tr>
+</tbody>
+</table>
+<table>
+<thead><tr class="section-header"><th colspan="3" class="toggle" tabindex="0" role="button" aria-expanded="true"><span class="chev" aria-hidden="true">▸</span>Hacker News</th></tr><tr class="sub-header"><th class="num">#</th><th>タイトル</th><th class="link-col">🔗</th></tr></thead>
+<tbody>
+<tr><td class="num">1</td><td class="title">量子コンピュータによる緊急事態でハードフォークにより大半の資金を守る方法（2024 年） — (原文: Vitalik Buterin 2024: How to hard-fork to save most funds in a quantum emergency (2024))</td><td class="link-col"><a href="https://ethresear.ch/t/how-to-hard-fork-to-save-most-users-funds-in-a-quantum-emergency/18901" target="_blank" rel="noopener" title="元記事を開く">↗</a></td></tr>
+<tr class="summary-row"><td></td><td colspan="2" class="summary">• Ethereum の共同創設者 Vitalik Buterin 氏が 2024 年に ethresear.ch へ投稿した記事。<br>• 量子コンピュータで既存の署名方式が突然破られる「緊急事態」が起きた場合に、ハードフォークでユーザー資金の大半を守る方法を論じている。<br>• 55 ポイント・13 コメントで本日の HN 首位。<br><br>2 年前の記事だが、耐量子暗号への移行を求める米政府の勧告が話題になった日に改めて注目された。暗号資産のように署名の安全性に資産が直結するシステムでは、移行が間に合わなかった場合の備えも議論の対象になっていることがわかる。</td></tr>
+<tr><td class="num">2</td><td class="title">改変なしの 748B DeepSeek-v4.1-Flash を RTX 4090 1 枚で動かす — (原文: Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090)</td><td class="link-col"><a href="https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090" target="_blank" rel="noopener" title="元記事を開く">↗</a></td></tr>
+<tr class="summary-row"><td></td><td colspan="2" class="summary">• Axel Labs の研究記事。<br>• 748B パラメータの DeepSeek-v4.1-Flash を、改変せずにコンシューマー向け GPU の RTX 4090 1 枚で動かしたと主張している。<br>• 22 ポイント・8 コメント。<br><br>通常は複数枚のデータセンター向け GPU を必要とする規模のモデルであり、メモリの使い方や速度面でどのような工夫・妥協があるのかが関心の中心になる。実用的な速度が出るかどうかは記事の詳細で確かめる必要がある。</td></tr>
+<tr><td class="num">3</td><td class="title">21 年前から存在する Linux の重大な欠陥でファイアウォールのルールを回避される — (原文: Critical 21-year-old Linux flaw lets hackers bypass firewall rules)</td><td class="link-col"><a href="https://www.bleepingcomputer.com/news/security/critical-21-year-old-linux-flaw-lets-hackers-bypass-firewall-rules/" target="_blank" rel="noopener" title="元記事を開く">↗</a></td></tr>
+<tr class="summary-row"><td></td><td colspan="2" class="summary">• BleepingComputer の報道。<br>• 21 年前から Linux に存在していた重大な脆弱性により、攻撃者がファイアウォールのルールを回避できるとしている。<br>• 21 ポイント・2 コメント。<br><br>長年見過ごされてきた欠陥がネットワークの防御に関わる部分で見つかった形で、影響範囲は広い可能性がある。各ディストリビューションの修正状況を確認し、カーネル更新を計画することが現実的な対応になる。</td></tr>
+<tr><td class="num">4</td><td class="title">Let's Encrypt の暗号アルゴリズムに関する計画と推奨 — (原文: Cryptographic Algorithm Plans and Recommendations)</td><td class="link-col"><a href="https://letsencrypt.org/2026/12/03/crypto-algorithms" target="_blank" rel="noopener" title="元記事を開く">↗</a></td></tr>
+<tr class="summary-row"><td></td><td colspan="2" class="summary">• Let's Encrypt が 2026 年 12 月 3 日付で公開した記事。<br>• 今後採用する暗号アルゴリズムの計画と、利用者への推奨事項をまとめている。<br>• 15 ポイント。<br><br>耐量子暗号への移行が業界全体の話題になっている中で、世界最大級の認証局が方針を示した。証明書を自動更新で運用しているサイトにも影響しうるため、ACME クライアントやサーバー設定の対応状況とあわせて確認しておきたい。</td></tr>
+<tr><td class="num">5</td><td class="title">ワシントン州レドモンド市警が AI による大規模監視をひそかに導入 — (原文: Redmond WA Police secretly implemented AI mass surveillance)</td><td class="link-col"><a href="https://eastsidewatch.com/news/2026/11/redmond-police-secretly-implemented-ai-mass-surveillance/" target="_blank" rel="noopener" title="元記事を開く">↗</a></td></tr>
+<tr class="summary-row"><td></td><td colspan="2" class="summary">• 地域メディア Eastside Watch の報道。<br>• Microsoft 本社のあるワシントン州レドモンド市の警察が、AI を使った大規模監視の仕組みを公表せずに導入していたと伝えている。<br>• 14 ポイント・2 コメント。<br><br>AI を使った監視技術を自治体が導入する際の透明性と、住民への説明のあり方が問われる事例。導入された仕組みの具体的な内容や運用ルールについては、今後の続報や市の説明が待たれる。</td></tr>
+<tr><td class="num">6</td><td class="title">2006 年の PS3 向けベアメタル C 製 LLM エンジン（150.7 tok/s、llama.cpp の 137 倍） — (原文: Bare-metal C LLM engine for a 2006 PS3 (150.7 tok/s, 137x llama.cpp))</td><td class="link-col"><a href="https://github.com/veniallc/cell-llm" target="_blank" rel="noopener" title="元記事を開く">↗</a></td></tr>
+<tr class="summary-row"><td></td><td colspan="2" class="summary">• 2006 年発売の PlayStation 3 の上で、OS を介さずに動く C 言語製の LLM 推論エンジン。<br>• 150.7 トークン/秒を記録し、同じ環境の llama.cpp より 137 倍速いとしている。<br>• GitHub で公開されている。<br><br>PS3 の Cell プロセッサの特殊な構成を直接使い切ることで性能を出したとみられ、古いハードウェアを活用する試みとして関心を集めた。動かせるモデルの規模は小さいと考えられるが、ハードウェアに合わせた最適化の余地がどれほど大きいかを示す例になっている。</td></tr>
+<tr><td class="num">7</td><td class="title">Tesla がメモリ帯域の問題で AI4.5 チップを断念 — (原文: Tesla scraps AI4.5 chip over memory bandwidth issues)</td><td class="link-col"><a href="https://www.reuters.com/business/autos-transportation/tesla-scraps-ai45-chip-over-memory-bandwidth-issues-information-reports-2026-12-03/" target="_blank" rel="noopener" title="元記事を開く">↗</a></td></tr>
+<tr class="summary-row"><td></td><td colspan="2" class="summary">• The Information の報道を Reuters が伝えたもの。<br>• Tesla が、メモリ帯域の問題を理由に AI4.5 チップの計画を取りやめたとしている。<br>• 4 ポイント。<br><br>AI 向け半導体では演算性能よりもメモリ帯域や容量が性能を決める要因になりつつあり、同じ日には Kioxia と Nvidia が HBM の容量不足を SSD で補う試験を始めたというニュースも投稿された。自社チップ戦略の見直しが自動運転の開発計画にどう影響するかが注目される。</td></tr>
+</tbody>
+</table>
+<table>
+<thead><tr class="section-header"><th colspan="3" class="toggle" tabindex="0" role="button" aria-expanded="true"><span class="chev" aria-hidden="true">▸</span>はてなブックマーク (tech)</th></tr><tr class="sub-header"><th class="num">#</th><th>タイトル</th><th class="link-col">🔗</th></tr></thead>
+<tbody>
+<tr><td class="num">1</td><td class="title">米政府が耐量子暗号への移行を勧告、Anthropic・OpenAI など米大手 8 社が「強く支持」</td><td class="link-col"><a href="https://www.itmedia.co.jp/news/article/2612/03/2000003702/" target="_blank" rel="noopener" title="元記事を開く">↗</a></td></tr>
+<tr class="summary-row"><td></td><td colspan="2" class="summary">• ITmedia の記事で、177 users を集めて本日の首位。<br>• 米政府が耐量子暗号への移行を勧告し、Anthropic や OpenAI など米大手 8 社が「強く支持」すると表明した。<br>• Cloudflare の CEO は「軽く見ないで」と呼びかけている。<br><br>CNET は「AI が暗号の安全性を揺るがす発見を米政府が認めた」と報じ（88 users）、Togetter には Cloudflare CEO の「RSA 暗号が破られるよりマズいことが起きる」という発言への反応がまとめられた。GIGAZINE も NSA の勧告の意味を解説しており、暗号移行の議論がこれまでより差し迫ったものとして受け止められている。</td></tr>
+<tr><td class="num">2</td><td class="title">プログラマのための Lean 4 入門</td><td class="link-col"><a href="https://sakurada.github.io/lean-for-programmers/" target="_blank" rel="noopener" title="元記事を開く">↗</a></td></tr>
+<tr class="summary-row"><td></td><td colspan="2" class="summary">• 定理証明支援系でありプログラミング言語でもある Lean 4 を、プログラマ向けに解説する Web 上の入門資料。<br>• 175 users を集めた。<br>• タグには「プログラミング」と「数学」が並ぶ。<br><br>数学の形式化だけでなく、プログラムの正しさを証明する道具として Lean への関心が高まっている。Zenn でも AI が編集したバイナリの正しさを Lean 4 で証明したという記事が読まれており、AI が書いたコードを検証する手段としての位置づけも注目されている。</td></tr>
+<tr><td class="num">3</td><td class="title">生産性を 100 倍にするために足りないのは狂気である</td><td class="link-col"><a href="https://daiksy.hatenablog.jp/entry/2026/12/03/151916" target="_blank" rel="noopener" title="元記事を開く">↗</a></td></tr>
+<tr class="summary-row"><td></td><td colspan="2" class="summary">• だいくしー（@daiksy）氏のブログ記事で、142 users を集めた。<br>• AI を使った開発で生産性を「100 倍」にするには何が足りないかを論じている。<br>• タイトルでは、その答えを「狂気」と表現している。<br><br>AI ツールで個々の作業は速くなっても、仕事の進め方や組織のあり方を根本から変えなければ桁違いの効果は出ない、という問題意識がうかがえる。AI 活用の「次の段階」を考えるエンジニアの関心を集めた。</td></tr>
+<tr><td class="num">4</td><td class="title">【随時更新】不正アクセス・情報漏えいを公表した企業や団体一覧（NHK ニュース）</td><td class="link-col"><a href="https://news.web.nhk/newsweb/na/nd-20261203de85590" target="_blank" rel="noopener" title="元記事を開く">↗</a></td></tr>
+<tr class="summary-row"><td></td><td colspan="2" class="summary">• NHK が、不正アクセスや情報漏えいを公表した企業・団体を一覧にまとめ、随時更新している。<br>• 100 users を集めた。<br>• NHK は同時に、漏えいした情報の種類ごとのリスクと対策を解説する記事も公開している。<br><br>国内でセキュリティ事故の公表が相次いでいることを受けた企画とみられる。自分が使っているサービスが含まれていないかを確認する入口として、また被害後に何に注意すべきかを知る資料として役立つ。</td></tr>
+<tr><td class="num">5</td><td class="title">UUID だけではユーザーが困るので、表示用 ID と連番 ID を併用した話</td><td class="link-col"><a href="https://zenn.dev/counterworks/articles/c4288069df0b62" target="_blank" rel="noopener" title="元記事を開く">↗</a></td></tr>
+<tr class="summary-row"><td></td><td colspan="2" class="summary">• Zenn に掲載された、マルチテナント化をテーマにした連載の第 6 回（代替キー・URL 対応編）。<br>• 内部キーを UUID にすると、利用者が目にする ID としては扱いにくいという課題を取り上げている。<br>• その対策として、表示用 ID と連番 ID を併用した設計を紹介している。<br><br>UUID は分散環境やテナント分離では便利だが、URL や問い合わせ対応で人が扱うには長すぎる。内部キーと外部に見せる ID を分ける設計判断の実例として、DB 設計に関わる開発者に読まれた（97 users）。</td></tr>
+<tr><td class="num">6</td><td class="title">放置サイトは Muse にまかせよう</td><td class="link-col"><a href="https://blog.hamachiya.jp/entry/muse" target="_blank" rel="noopener" title="元記事を開く">↗</a></td></tr>
+<tr class="summary-row"><td></td><td colspan="2" class="summary">• はまちちゃん氏のブログ記事で、91 users。<br>• 更新が止まった「放置サイト」の運用を「Muse」に任せることを提案している。<br>• タグは AI と WordPress。<br><br>AI を使って個人サイトや WordPress サイトの保守・更新を任せるという使い方を紹介したものとみられる。放置された CMS はセキュリティ上のリスクにもなりやすく、保守を自動化する手段として関心を集めた。</td></tr>
+<tr><td class="num">7</td><td class="title">Web サイトを人間のように見て操作するオープンな AI エージェント「MolmoWeb 2」</td><td class="link-col"><a href="https://gigazine.net/news/20261203-ai2-molmoweb-2/" target="_blank" rel="noopener" title="元記事を開く">↗</a></td></tr>
+<tr class="summary-row"><td></td><td colspan="2" class="summary">• GIGAZINE の記事。<br>• Web サイトを人間と同じように画面で見て操作する、オープンな AI エージェント「MolmoWeb 2」が登場した。<br>• 複雑なブラウザ操作で Claude Opus 4.6 を上回ったと伝えている。<br><br>URL から Ai2（Allen Institute for AI）による発表とみられる。ブラウザ操作エージェントの分野でオープンなモデルが商用モデルに迫っていることを示す例だが、比較の条件や評価に使ったベンチマークは元の発表で確認する必要がある。</td></tr>
+<tr><td class="num">8</td><td class="title">Cloudflare は 2027 年に完全に耐量子化する</td><td class="link-col"><a href="https://blog.cloudflare.com/project-quantum-leap/" target="_blank" rel="noopener" title="元記事を開く">↗</a></td></tr>
+<tr class="summary-row"><td></td><td colspan="2" class="summary">• Cloudflare の公式ブログ記事（Project Quantum Leap）。<br>• 2027 年までにサービス全体を耐量子暗号に対応させる方針を示している。<br>• 21 users。<br><br>米政府の勧告と同じタイミングで、大手 CDN が具体的な完了時期を示した。同社のネットワークを通るサイトの通信が広く対象になるため、インターネット全体の移行を進めるうえで大きな一歩になる。</td></tr>
+</tbody>
+</table>
+<table>
+<thead><tr class="section-header"><th colspan="3" class="toggle" tabindex="0" role="button" aria-expanded="true"><span class="chev" aria-hidden="true">▸</span>Zenn</th></tr><tr class="sub-header"><th class="num">#</th><th>タイトル</th><th class="link-col">🔗</th></tr></thead>
+<tbody>
+<tr><td class="num">1</td><td class="title">AI Slop 登壇を温かく見守ると状況は良くなるのだろうか</td><td class="link-col"><a href="https://zenn.dev/watany/articles/c71f53f8c99002" target="_blank" rel="noopener" title="元記事を開く">↗</a></td></tr>
+<tr class="summary-row"><td></td><td colspan="2" class="summary">• AI で量産した質の低いコンテンツ（AI Slop）のような登壇をテーマにしたアイデア記事。<br>• そうした登壇を温かく見守ることで、状況が良くなるのかを問いかけている。<br>• 187 いいねで Zenn の首位。<br><br>生成 AI で資料や発表を簡単に作れるようになり、勉強会やカンファレンスでの発表の質をどう保つかが課題になっている。批判するのか育てるのか、コミュニティとしての向き合い方を考えるきっかけとして読まれた。</td></tr>
+<tr><td class="num">2</td><td class="title">パスキーは最強で美しいよ、正しく実装すればね</td><td class="link-col"><a href="https://zenn.dev/kantacky/articles/b5a03eab70c7b1" target="_blank" rel="noopener" title="元記事を開く">↗</a></td></tr>
+<tr class="summary-row"><td></td><td colspan="2" class="summary">• パスキーの実装をテーマにした技術記事で、163 いいね。<br>• パスキーは優れた認証方式だが、それは正しく実装した場合に限られるという立場で書かれている。<br>• 実装時に気をつけるべき点を取り上げている。<br><br>パスキーの導入は広がっているが、アカウント復旧や複数デバイスの扱いなどで実装の質に差が出やすい。Qiita でも「鍵をなくしたらどうするの？」というパスキー入門が読まれており、導入から運用へと関心が移ってきている。</td></tr>
+<tr><td class="num">3</td><td class="title">AI エージェント時代の E2E 自動テストフレームワーク「e2e」</td><td class="link-col"><a href="https://zenn.dev/tsuemura/articles/81194bee65de6a" target="_blank" rel="noopener" title="元記事を開く">↗</a></td></tr>
+<tr class="summary-row"><td></td><td colspan="2" class="summary">• AI エージェントの時代を想定した E2E（エンドツーエンド）自動テストフレームワーク「e2e」の紹介記事。<br>• 131 いいね。<br>• エージェントがテストを書き、実行することを前提にした設計とみられる。<br><br>AI がコードを大量に書くようになると、それが実際に動くかを確かめる E2E テストの重要性が増す。テストフレームワーク自体をエージェントが扱いやすい形に作り直す動きの一つといえる。</td></tr>
+<tr><td class="num">4</td><td class="title">AI にバイナリを直接編集させたら -O3 より速くなり、その正しさも Lean 4 で証明できた</td><td class="link-col"><a href="https://zenn.dev/koukyosyumei/articles/c12422d128b9c6" target="_blank" rel="noopener" title="元記事を開く">↗</a></td></tr>
+<tr class="summary-row"><td></td><td colspan="2" class="summary">• AI にコンパイル済みバイナリを直接編集させて最適化した実験の記事で、72 いいね。<br>• コンパイラの最適化オプション -O3 で作ったものより速くなったとしている。<br>• 書き換えたバイナリの正しさは Lean 4 で証明したという。<br><br>AI による最適化は速くなっても正しさの保証が難しいのが課題だが、形式検証と組み合わせることでその弱点を補う試みになっている。どの程度の規模のプログラムまで適用できるかが今後の焦点になる。</td></tr>
+<tr><td class="num">5</td><td class="title">LLM アプリケーション評価のアンチパターン 7 選</td><td class="link-col"><a href="https://zenn.dev/aishift/articles/7246500ac3064f" target="_blank" rel="noopener" title="元記事を開く">↗</a></td></tr>
+<tr class="summary-row"><td></td><td colspan="2" class="summary">• AI Shift による、LLM アプリケーションの評価で陥りがちな失敗を 7 つ挙げた記事。<br>• 64 いいね。<br>• 評価設計を見直すための観点として整理されている。<br><br>LLM を組み込んだプロダクトでは、出力が毎回変わるため従来のテストだけでは品質を測りにくい。評価のやり方そのものの失敗例を共有することで、開発チームが同じ落とし穴を避ける助けになる。</td></tr>
+<tr><td class="num">6</td><td class="title">Orca Bots が便利すぎたので色々作ってみた</td><td class="link-col"><a href="https://zenn.dev/contrea/articles/8f46067b3071da" target="_blank" rel="noopener" title="元記事を開く">↗</a></td></tr>
+<tr class="summary-row"><td></td><td colspan="2" class="summary">• 「Orca Bots」を使っていろいろな bot を作ってみた記事で、58 いいね。<br>• 同じく Orca を取り上げた「Orca 使ってないやつおるか？」（27 いいね）も読まれた。<br>• Zenn で Orca がちょっとした話題になっている。<br><br>複数の記事が同時に読まれていることから、開発者の間でこのツールを試す動きが広がっているとみられる。具体的な機能や使い方は記事で確認したい。</td></tr>
+<tr><td class="num">7</td><td class="title">【Claude Code 高速化】キーワード→ファイルパスのマップを置いたら、ファイル特定が約 25 秒から約 8 秒に</td><td class="link-col"><a href="https://zenn.dev/happy_elements/articles/ba33693ccc1228" target="_blank" rel="noopener" title="元記事を開く">↗</a></td></tr>
+<tr class="summary-row"><td></td><td colspan="2" class="summary">• Happy Elements による Claude Code の性能改善の記事で、29 いいね。<br>• キーワードと該当ファイルパスを対応させたマップをリポジトリに置いた。<br>• その結果、Claude Code が目的のファイルを見つけるまでの時間が約 25 秒から約 8 秒に短くなったという。<br><br>大きなリポジトリでは、エージェントがコードを探し回る時間が待ち時間とトークン消費の両方に響く。案内用の簡単な索引を用意するだけで効果が出るという報告は、すぐに試しやすい実践例になっている。</td></tr>
+</tbody>
+</table>
+<table>
+<thead><tr class="section-header"><th colspan="3" class="toggle" tabindex="0" role="button" aria-expanded="true"><span class="chev" aria-hidden="true">▸</span>Qiita</th></tr><tr class="sub-header"><th class="num">#</th><th>タイトル</th><th class="link-col">🔗</th></tr></thead>
+<tbody>
+<tr><td class="num">1</td><td class="title">「RAG は死んだ」←むしろ増えてない？ 2026 年 RAG 大全</td><td class="link-col"><a href="https://qiita.com/kikuziro/items/580da6efb303b01d9ec0" target="_blank" rel="noopener" title="元記事を開く">↗</a></td></tr>
+<tr class="summary-row"><td></td><td colspan="2" class="summary">• 2026 年時点の RAG（検索拡張生成）の手法と動向をまとめた記事で、100 いいねで Qiita の首位。<br>• 「RAG は死んだ」という言説に対し、実際にはむしろ使われる場面が増えているという立場をとる。<br>• Advent Calendar 2026 の記事。<br><br>LLM のコンテキストが長くなったことで RAG は不要になるという見方もあったが、エージェントが外部知識を取りに行く仕組みとして形を変えながら広がっている。手法の全体像を一度整理したい人向けのまとめとして読まれた。</td></tr>
+<tr><td class="num">2</td><td class="title">AI を使いすぎてアホになっていないか心配だった私の振り返り</td><td class="link-col"><a href="https://qiita.com/WdknWdkn/items/abe1552f4b936299a1e8" target="_blank" rel="noopener" title="元記事を開く">↗</a></td></tr>
+<tr class="summary-row"><td></td><td colspan="2" class="summary">• AI を多用する中で、自分の能力が衰えていないかを心配した筆者の振り返り記事。<br>• 56 いいね。<br>• タグには Claude Code、マネジメント、教育が含まれる。<br><br>AI に頼ることで考える力や技術力が落ちるのではないかという不安は、多くのエンジニアや育成担当者に共通する。個人の経験をもとに、AI との付き合い方や学び方を見直す材料になっている。</td></tr>
+<tr><td class="num">3</td><td class="title">Claude は変われる。肥大化した CLAUDE.md 専門のダイエットプログラム「AIZAP」</td><td class="link-col"><a href="https://qiita.com/nuco_d/items/281e0383bf23d851890d" target="_blank" rel="noopener" title="元記事を開く">↗</a></td></tr>
+<tr class="summary-row"><td></td><td colspan="2" class="summary">• 長くなりすぎた CLAUDE.md を整理・圧縮するための仕組み「AIZAP」を紹介する記事で、34 いいね。<br>• 名前は有名なパーソナルジムのパロディになっている。<br>• Claude Code の指示ファイルの肥大化という、よくある悩みを題材にしている。<br><br>CLAUDE.md は使い続けるうちにルールが積み重なって長くなり、コンテキストの消費や指示の見落としにつながりやすい。定期的に整理するという発想を、親しみやすい形で提案している。</td></tr>
+<tr><td class="num">4</td><td class="title">「AI に仕事を奪われる？」いま求人が急増している言語 TOP5</td><td class="link-col"><a href="https://qiita.com/nuco_d/items/2509c81f812f2ceb5206" target="_blank" rel="noopener" title="元記事を開く">↗</a></td></tr>
+<tr class="summary-row"><td></td><td colspan="2" class="summary">• 求人が急増しているプログラミング言語の上位 5 つを紹介する記事で、32 いいね。<br>• 「AI に仕事を奪われるのか」という不安を出発点にしている。<br>• タグには Python、Claude Code、AI エージェントなどが並ぶ。<br><br>AI がコードを書く時代でも、特定の言語や分野ではエンジニアの需要が伸びていることを示そうとしている。キャリアを考える材料にはなるが、求人の動向は地域や集計方法によって変わる点に注意したい。</td></tr>
+<tr><td class="num">5</td><td class="title">お前らが AI と書いた記事がクソつまらん理由。</td><td class="link-col"><a href="https://qiita.com/haihaikazuma/items/15622d5b1c64b9d8d689" target="_blank" rel="noopener" title="元記事を開く">↗</a></td></tr>
+<tr class="summary-row"><td></td><td colspan="2" class="summary">• AI と一緒に書いた技術記事がつまらなくなる理由を論じたポエム記事で、29 いいね。<br>• タグには「執筆」「壁打ち」などが並ぶ。<br>• AI を使った執筆の進め方に問題提起している。<br><br>Zenn の「AI Slop 登壇」の記事と同じく、AI で作ったコンテンツの質を問う内容。AI を壁打ち相手にしながらも、筆者自身の経験や視点をどう残すかがテーマになっている。</td></tr>
+<tr><td class="num">6</td><td class="title">「AI が暗号を破った」と聞いたら：CIRG をめぐる経緯と発表を読むための確認項目</td><td class="link-col"><a href="https://qiita.com/satokan3/items/01d94979529bd4806ba0" target="_blank" rel="noopener" title="元記事を開く">↗</a></td></tr>
+<tr class="summary-row"><td></td><td colspan="2" class="summary">• 「AI が暗号を破った」という報道に接したときに確認すべき点をまとめた記事で、17 いいね。<br>• CIRG をめぐるこれまでの経緯と、発表を読み解くための確認項目を整理している。<br>• 同じ筆者は「ECDSA が破られた」という主張について ePrint 2026/3020 を読み解く記事（12 いいね）も書いている。<br><br>耐量子暗号への移行勧告が大きく報じられる中で、どこまでが確認された事実でどこからが推測なのかを冷静に見分けるための手引きになっている。センセーショナルな見出しに振り回されないための視点として役立つ。</td></tr>
+<tr><td class="num">7</td><td class="title">AI も読む前提で考える ADR：「なぜそうしたのか」を残すために</td><td class="link-col"><a href="https://qiita.com/fujithuro/items/207ecbfdaa31982b3772" target="_blank" rel="noopener" title="元記事を開く">↗</a></td></tr>
+<tr class="summary-row"><td></td><td colspan="2" class="summary">• ADR（Architecture Decision Record）を、人間だけでなく AI も読む前提で書くことを提案する記事で、17 いいね。<br>• 設計判断の「なぜそうしたのか」を残すことに焦点を当てている。<br>• タグには開発プロセス、ドキュメント、AI エージェントが並ぶ。<br><br>AI エージェントがコードを変更する場面が増えると、過去の設計判断の理由を知らないまま変更してしまうリスクが高まる。判断の背景を残す ADR が、人とエージェントの両方にとっての前提知識になるという考え方を示している。</td></tr>
+</tbody>
+</table>
+
+<footer>
+  Generated by <a href="https://github.com/lighter265/claude-news">claude-news</a>
+  · 2026-12-04 06:33 JST
+</footer>
+</div>
+<script>
+  document.querySelectorAll("th.toggle").forEach(function (th) {
+    var table = th.closest("table");
+    function set(collapsed) {
+      table.classList.toggle("collapsed", collapsed);
+      th.setAttribute("aria-expanded", String(!collapsed));
+    }
+    set(true);
+    th.addEventListener("click", function () { set(!table.classList.contains("collapsed")); });
+    th.addEventListener("keydown", function (e) {
+      if (e.key === "Enter" || e.key === " ") { e.preventDefault(); th.click(); }
+    });
+  });
+</script>
+</body>
+</html>
