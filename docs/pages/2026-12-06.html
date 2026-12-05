@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>技術ニュース要約 — 2026-12-06</title>
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    background: #f5f5f5; color: #333; line-height: 1.6;
+  }
+  .container { max-width: 960px; margin: 0 auto; padding: 24px 16px; }
+  h1 { font-size: 1.6rem; text-align: center; padding: 24px 0 16px; color: #1a1a2e; }
+  /* breadcrumb */
+  .breadcrumb { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; margin-bottom: 20px; font-size: .85rem; color: #888; }
+  .breadcrumb a { color: #2a4f85; text-decoration: none; }
+  .breadcrumb a:hover { text-decoration: underline; }
+  .breadcrumb .sep { color: #bbb; }
+  .breadcrumb .current { color: #555; font-weight: 500; }
+  /* tables */
+  .section-title { font-size: 1.1rem; font-weight: 700; color: #1a1a2e; margin: 28px 0 10px 4px; }
+  table { width: 100%; border-collapse: collapse; background: #fff; border-radius: 8px; overflow: hidden; box-shadow: 0 1px 4px rgba(0,0,0,.08); margin-bottom: 32px; }
+  thead .section-header th { background: #1a1a2e; color: #e8e8e8; font-size: 1rem; font-weight: 700; padding: 12px 16px; border-bottom: 2px solid #16213e; }
+  thead .section-header.local-llm th { background: #1e3a2f; color: #d9f2e5; border-bottom: 2px solid #163027; }
+  thead .sub-header th { background: #2d2d44; color: #ccc; font-size: .78rem; font-weight: 500; padding: 6px 16px; border-bottom: 1px solid #3d3d54; }
+  tbody td { padding: 10px 14px; vertical-align: top; }
+  .num { width: 36px; text-align: center; color: #999; font-size: .82rem; font-weight: 500; }
+  .title { font-weight: 600; font-size: .93rem; color: #222; }
+  .link-col { width: 44px; text-align: center; }
+  .link-col a { text-decoration: none; font-size: 1rem; color: #4a6fa5; }
+  .link-col a:hover { color: #2a4f85; }
+  .summary-row td { border-bottom: 1px solid #eee; }
+  .summary { font-size: .84rem; color: #555; padding: 2px 0 10px; line-height: 1.7; }
+  .summary br + br { display: block; content: ""; margin-top: 4px; }
+  tbody tr:hover td { background: #f8f9fb; }
+  /* 折りたたみ: ソース名クリックで記事を開閉 */
+  th.toggle { cursor: pointer; user-select: none; -webkit-tap-highlight-color: transparent; }
+  th.toggle:focus-visible { outline: 2px solid #f0b400; outline-offset: -2px; }
+  .chev { display: inline-block; width: 1.2em; transition: transform .15s; transform: rotate(90deg); }
+  table.collapsed .chev { transform: none; }
+  table.collapsed tbody, table.collapsed .sub-header { display: none; }
+  table.collapsed thead .section-header th { border-bottom: 0; }
+  /* highlights (📌 今日の3行サマリ) */
+  .highlights {
+    background: linear-gradient(135deg, #fff8e1 0%, #ffecb3 100%);
+    border-left: 4px solid #f0b400;
+    border-radius: 8px;
+    padding: 16px 20px 16px 24px;
+    margin-bottom: 24px;
+    box-shadow: 0 1px 4px rgba(0,0,0,.06);
+  }
+  .highlights h2 {
+    font-size: 1.05rem; font-weight: 700; color: #5d4708;
+    margin: 0 0 10px 0; padding: 0;
+  }
+  .highlights ul { list-style: none; padding: 0; margin: 0; }
+  .highlights li {
+    font-size: .92rem; color: #444;
+    padding: 4px 0 4px 1.2em;
+    position: relative;
+    line-height: 1.6;
+  }
+  .highlights li::before {
+    content: "▸";
+    position: absolute; left: 0; top: 4px;
+    color: #f0b400; font-weight: 700;
+  }
+  footer { text-align: center; padding: 32px 0; font-size: .78rem; color: #999; }
+  footer a { color: #666; text-decoration: none; }
+  footer a:hover { text-decoration: underline; }
+  @media (max-width: 640px) {
+    .container { padding: 16px 10px; }
+    h1 { font-size: 1.3rem; padding: 16px 0 12px; }
+    tbody td { padding: 8px 10px; }
+    .title { font-size: .88rem; }
+    .summary { font-size: .8rem; }
+  }
+</style>
+</head>
+<body>
+<div class="container">
+<h1>📰 技術ニュース要約 — 2026-12-06</h1>
+<nav class="breadcrumb" aria-label="パンくずナビ">
+  <a href="../index.html">トップ</a>
+  <span class="sep" aria-hidden="true">›</span>
+  <a href="../2026-12.html">2026年12月</a>
+  <span class="sep" aria-hidden="true">›</span>
+  <span class="current" aria-current="page">2026-12-06</span>
+</nav>
+<section class="highlights" aria-label="今日の3行サマリ">
+  <h2>📌 今日の3行サマリ</h2>
+  <ul><li>HN の首位は、Debian 版 OpenSSL の乱数の脆弱性（CVE-2008-0166）から 20 年を振り返り、「DKIM は運の悪い時期に登場した」とする記事（95 ポイント・20 コメント）。昔の鍵生成の欠陥が、メール認証の仕組みにどう影を落としたかを論じている。</li><li>HN の 2 位は LessWrong の「Anthropic は自らの理想に沿っていない」という批判記事（79 ポイント・36 コメント）で、コメント数は本日最多。AFR の「Nvidia が四半期決算の発表を延期し、PwC の監査はもはや信頼できないと述べた」という報道も上位に入った。</li><li>はてブでは「コーディングエージェントのハーネスは自作せよ」（289 users）が首位。「5.4 億円の行政相談システムを AI で 1 時間で作れた」という問題提起（249 users）や、Canon のフォトコンテスト入賞作に AI 生成の疑いがかかった件など、AI と社会の関わりをめぐる話題が並んだ。</li></ul>
+</section>
+<table>
+<thead><tr class="section-header"><th colspan="3" class="toggle" tabindex="0" role="button" aria-expanded="true"><span class="chev" aria-hidden="true">▸</span>GitHub Trending</th></tr><tr class="sub-header"><th class="num">#</th><th>タイトル</th><th class="link-col">🔗</th></tr></thead>
+<tbody>
+<tr><td class="num">1</td><td class="title">Ghost-Downloader-3：「これ一つで足りる」をうたうダウンローダー</td><td class="link-col"><a href="https://github.com/XiaoYouChR/Ghost-Downloader-3" target="_blank" rel="noopener" title="元記事を開く">↗</a></td></tr>
+<tr class="summary-row"><td></td><td colspan="2" class="summary">• 「The only downloader you need（必要なダウンローダーはこれだけ）」をうたうオープンソースのダウンロードツール。<br>• README は簡体字中国語と英語の両方で書かれ、公式サイト（gd.xychr.com）も用意されている。<br>• raw データの説明文の大半はスポンサーの住宅用プロキシサービスの広告で、ツール自体の機能はほとんどわからない。<br><br>本日の GitHub Trending で取得できたのはこの 1 件のみ。分割ダウンロードなど具体的な機能や対応プロトコルは raw データからは確認できないため、使う前にリポジトリの README やライセンスを直接確認したい。</td></tr>
+</tbody>
+</table>
+<table>
+<thead><tr class="section-header"><th colspan="3" class="toggle" tabindex="0" role="button" aria-expanded="true"><span class="chev" aria-hidden="true">▸</span>Hacker News</th></tr><tr class="sub-header"><th class="num">#</th><th>タイトル</th><th class="link-col">🔗</th></tr></thead>
+<tbody>
+<tr><td class="num">1</td><td class="title">DKIM は運の悪い時期に登場した、あるいは CVE-2008-0166 から 20 年 — (原文: DKIM was introduced at a unlucky time; or, happy 20 years of CVE-2008-0166)</td><td class="link-col"><a href="https://dreamstation.systems/personal/dkimdebian.html" target="_blank" rel="noopener" title="元記事を開く">↗</a></td></tr>
+<tr class="summary-row"><td></td><td colspan="2" class="summary">• 95 ポイント・20 コメントで本日の HN 首位。<br>• CVE-2008-0166 は、Debian 版 OpenSSL へのパッチが原因で乱数の種がほとんどなくなり、生成される鍵が推測できるようになった脆弱性として知られる。<br>• タイトルから、この欠陥が出回っていた時期とメール送信ドメイン認証 DKIM の普及期が重なっていたことを論じる記事とみられる。<br><br>欠陥のあるパッチが入ったのは 2006 年で、そこから数えると 20 年になる。古い弱い鍵が使われ続けると後から問題になりうるという点は、鍵の更新や棚卸しを怠りがちな現在の運用にもあてはまる教訓だ。</td></tr>
+<tr><td class="num">2</td><td class="title">Anthropic は自らの理想に沿っていない — (原文: Anthropic is not living up to its ideals)</td><td class="link-col"><a href="https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals" target="_blank" rel="noopener" title="元記事を開く">↗</a></td></tr>
+<tr class="summary-row"><td></td><td colspan="2" class="summary">• AI の安全性について議論するコミュニティ LessWrong への投稿。<br>• 79 ポイント・36 コメントで、本日の上位記事の中では最も議論が多い。<br>• タイトルの通り、安全性を重視すると掲げる Anthropic の実際の行動が、その理念に見合っていないと批判する内容とみられる。<br><br>最先端の AI 企業が、開発競争と安全性へのこだわりをどう両立させるかは以前から議論されてきた。raw データには本文がないため、具体的にどの方針や判断を問題にしているかは原文で確かめる必要がある。</td></tr>
+<tr><td class="num">3</td><td class="title">Nvidia が四半期決算の発表を延期、「PwC の監査はもはや信頼できない」と説明 — (原文: Nvidia delays quarterly report, says PwC audit no longer reliable)</td><td class="link-col"><a href="https://www.afr.com/world/north-america/nvidia-delays-quarterly-report-says-pwc-audit-no-longer-reliable-20261205-p61k21" target="_blank" rel="noopener" title="元記事を開く">↗</a></td></tr>
+<tr class="summary-row"><td></td><td colspan="2" class="summary">• オーストラリアの経済紙 AFR の報道で、15 ポイント。<br>• タイトルによると、Nvidia が四半期決算の発表を延期し、監査法人 PwC の監査はもはや信頼できないと述べたという。<br>• 同じ日には、Nvidia の AI チップがまだ中国に届いているのかを論じる Euronews の記事（7 ポイント）や、ビットコインが 1 日で 13.8% 下落したという Reuters の記事も投稿された。<br><br>AI 向け半導体の中心にいる企業の決算延期は、市場全体に影響しうる。延期の理由や影響の範囲は、会社の正式な開示と続報で確かめたい。</td></tr>
+<tr><td class="num">4</td><td class="title">学術研究にとっての AI は、農業にとってのトラクターだ — (原文: AI is to academic research what the tractor was to farming)</td><td class="link-col"><a href="https://lemire.me/blog/2026/12/05/smaller-teams-will-win/" target="_blank" rel="noopener" title="元記事を開く">↗</a></td></tr>
+<tr class="summary-row"><td></td><td colspan="2" class="summary">• 計算機科学者 Daniel Lemire 氏のブログ記事で、13 ポイント。<br>• URL のスラッグは「smaller teams will win（小さなチームが勝つ）」。<br>• トラクターが少ない人数で広い農地を耕せるようにしたように、AI が少人数の研究チームの生産性を大きく上げる、という見方を示しているとみられる。<br><br>研究の規模と人数の関係が変われば、研究室の組織や研究費の配分にも影響しうる。はてブで読まれた「5.4 億円のシステムを AI で 1 時間で作れた」という問題提起とも通じる、AI による生産性の変化をめぐる議論の一つだ。</td></tr>
+<tr><td class="num">5</td><td class="title">モバイル OS に少なくとも 3 つ目の選択肢が必要だ — (原文: The need for at least a third mobile OS option)</td><td class="link-col"><a href="https://blog.ovalerio.net/archives/3359" target="_blank" rel="noopener" title="元記事を開く">↗</a></td></tr>
+<tr class="summary-row"><td></td><td colspan="2" class="summary">• 個人ブログの記事で、12 ポイント。<br>• iOS と Android の 2 強に続く、3 つ目のモバイル OS が必要だと訴えている。<br>• 背景には、2 社だけがアプリ配信や端末の仕様を握っている状況への問題意識があるとみられる。<br><br>各国でアプリストアの規制が進む一方、OS そのものの選択肢はほとんど増えていない。Linux 系のモバイル OS や Android 派生 OS の取り組みはあるが、アプリの数や対応端末が普及の壁になっている。</td></tr>
+<tr><td class="num">6</td><td class="title">複数の大規模言語モデルを組み合わせたシステムで「意味の崩壊」が頑健に起きる — (原文: Multi-large language model systems exhibit robust semantic collapse)</td><td class="link-col"><a href="https://www.nature.com/articles/s42256-026-01345-2" target="_blank" rel="noopener" title="元記事を開く">↗</a></td></tr>
+<tr class="summary-row"><td></td><td colspan="2" class="summary">• Nature Machine Intelligence に載った論文で、9 ポイント。<br>• タイトルによると、複数の LLM がやり取りするシステムでは、出力の意味が崩れたり均一になったりする現象が頑健に（条件を変えても）起きるという。<br>• 複数のエージェントを協調させる「マルチエージェント」の設計に関わる研究とみられる。<br><br>LLM 同士に議論や分業をさせる構成は広く試されているが、多様性が失われて同じ答えに収束するリスクがあれば、精度向上の前提が揺らぐ。どんな条件で起き、どう防げるかは本文で確認したい。</td></tr>
+<tr><td class="num">7</td><td class="title">AWS が Athena を DuckDB 中心に作り直す — (原文: AWS rebuilds Athena around DuckDB)</td><td class="link-col"><a href="https://www.geekwire.com/2026/amazons-duckdb-bet-takes-shape-as-aws-rebuilds-athena-data-service-around-the-popular-database/" target="_blank" rel="noopener" title="元記事を開く">↗</a></td></tr>
+<tr class="summary-row"><td></td><td colspan="2" class="summary">• GeekWire の記事で、5 ポイント。<br>• AWS が、サーバーレスのクエリサービス Athena を、組み込み型の分析データベース DuckDB を中心に作り直していると伝えている。<br>• 記事の URL には「Amazon の DuckDB への賭けが形になる」とある。<br><br>DuckDB は手元の PC で高速に分析できる手軽さで人気を集めてきた。大手クラウドがこれを採用すれば、ローカルでの分析とクラウドでの分析を同じエンジンでつなげる流れが進む可能性がある。</td></tr>
+<tr><td class="num">8</td><td class="title">なぜ多くのオープンソースプロジェクトが燃え尽きるのか — (原文: Why So Many Open-Source Projects Burn Out)</td><td class="link-col"><a href="https://www.phoronix.com/news/Open-Source-Burn-Out" target="_blank" rel="noopener" title="元記事を開く">↗</a></td></tr>
+<tr class="summary-row"><td></td><td colspan="2" class="summary">• Phoronix の記事で、3 ポイント・4 コメント。<br>• オープンソースプロジェクトの開発が続かなくなる理由を取り上げている。<br>• 同じ日には、プログラミング言語 Crystal の GTK バインディングの作者がアーカイブすると告げた投稿（6 ポイント）もあった。<br><br>少数のメンテナーに負担が集中し、資金や人手が足りないまま利用だけが広がる構図は以前から指摘されている。依存しているライブラリの保守状況を確認し、支援や引き継ぎを考えることの大切さを改めて示す話題だ。</td></tr>
+</tbody>
+</table>
+<table>
+<thead><tr class="section-header"><th colspan="3" class="toggle" tabindex="0" role="button" aria-expanded="true"><span class="chev" aria-hidden="true">▸</span>はてなブックマーク (tech)</th></tr><tr class="sub-header"><th class="num">#</th><th>タイトル</th><th class="link-col">🔗</th></tr></thead>
+<tbody>
+<tr><td class="num">1</td><td class="title">コーディングエージェントのハーネスは自作せよ（このように）</td><td class="link-col"><a href="https://zenn.dev/finatext/articles/5f8e8dc8a4bc41" target="_blank" rel="noopener" title="元記事を開く">↗</a></td></tr>
+<tr class="summary-row"><td></td><td colspan="2" class="summary">• Finatext の Zenn 記事で、はてブ 289 users と本日の首位。Zenn でも 155 いいねを集めた。<br>• エージェントを動かす周りの仕組み（ハーネス）は、既製品に頼らず自分で作るべきだと主張している。<br>• タイトルにある「このように」の通り、具体的な作り方も示しているとみられる。<br><br>ハーネスとは、モデルに渡す指示や道具、実行の管理などをまとめた外側の部分を指す。モデルの性能差が縮まる中で、成果の差はハーネスの作り込みで決まるという見方が広がっており、それを実践の面から裏付ける記事として読まれた。</td></tr>
+<tr><td class="num">2</td><td class="title">5.4 億円の行政相談システム、AI を使えば 1 時間で作れたと問題提起</td><td class="link-col"><a href="https://news.tv-asahi.co.jp/news_politics/articles/900205974.html" target="_blank" rel="noopener" title="元記事を開く">↗</a></td></tr>
+<tr class="summary-row"><td></td><td colspan="2" class="summary">• テレビ朝日の報道で、249 users。<br>• 5.4 億円をかけた行政相談システムについて、AI を使えば 1 時間で同じようなものが作れたという問題提起があった。<br>• タグには「チームみらい」「行政」「これはひどい」が並ぶ。<br><br>行政システムの調達費用の妥当性を問う議論として注目を集めた。ただし、本番で使うシステムには、試作品にはない運用、セキュリティ、保守、アクセシビリティなどの費用がかかるため、単純な比較には注意が必要だ。</td></tr>
+<tr><td class="num">3</td><td class="title">そろそろ Active Directory は終わりにしようか</td><td class="link-col"><a href="https://qiita.com/murasamelabo/items/df5879377310054004a7" target="_blank" rel="noopener" title="元記事を開く">↗</a></td></tr>
+<tr class="summary-row"><td></td><td colspan="2" class="summary">• Qiita の記事で、249 users。<br>• 長く企業の認証基盤だった Active Directory からの移行を提案している。<br>• タグには「認証認可」「サーバ」「ネットワーク」「まとめ」が並ぶ。<br><br>クラウド上の ID 管理（Entra ID など）やゼロトラストへの移行が進む中で、オンプレミスの AD をどう畳むかは多くの情シス部門の課題になっている。同じ日の「一人情シス」の記事とあわせて、社内 IT の刷新への関心の高さがうかがえる。</td></tr>
+<tr><td class="num">4</td><td class="title">キヤノンのフォトコン入賞作に「AI 生成では？」と議論、写真が本物だとどう証明するのか</td><td class="link-col"><a href="https://togetter.com/li/2778857" target="_blank" rel="noopener" title="元記事を開く">↗</a></td></tr>
+<tr class="summary-row"><td></td><td colspan="2" class="summary">• Togetter のまとめで、212 users。<br>• キヤノンのフォトコンテストの入賞作品に AI 生成ではないかという疑いがかかり、議論になった。<br>• 被写体、撮影技術、RAW データなど、写真の真正性をどう証明するかに話が広がっている。<br><br>画像生成 AI の品質が上がり、見た目だけで判断するのは難しくなっている。撮影時の情報に署名をつける C2PA（コンテンツの来歴を記録する規格）のような仕組みが、コンテストの審査でも重要になっていく可能性がある。</td></tr>
+<tr><td class="num">5</td><td class="title">YouTube、すべて AI で作った楽曲をサブスク収益の分配対象から外す方針</td><td class="link-col"><a href="https://www.itmedia.co.jp/news/article/2612/05/2000003748/" target="_blank" rel="noopener" title="元記事を開く">↗</a></td></tr>
+<tr class="summary-row"><td></td><td colspan="2" class="summary">• ITmedia の記事で、146 users。<br>• YouTube が、完全に AI で生成された楽曲を、サブスクリプション収益の分配対象から外す方針を示した。<br>• 歌声を AI でまねたものを検出するツールも用意するという。<br><br>AI 生成の楽曲が大量に投稿され、人間のアーティストへの分配が薄まることへの懸念が背景にある。どこまでを「完全な AI 生成」とみなすかの線引きが、今後の運用の焦点になる。</td></tr>
+<tr><td class="num">6</td><td class="title">M365 出身のエンジニアが「一人情シス」になったらどう勝つか：25 拠点・500 人の企業を安くモダンにする設計図</td><td class="link-col"><a href="https://qiita.com/naunari/items/654b8456e41fae0727c7" target="_blank" rel="noopener" title="元記事を開く">↗</a></td></tr>
+<tr class="summary-row"><td></td><td colspan="2" class="summary">• Qiita の記事で、94 users。<br>• Microsoft 365 まわりの経験を持つエンジニアが、25 拠点・500 人規模のレガシーな企業で一人で情シスを任された場合の戦略をまとめている。<br>• 費用を抑えながら IT 環境を近代化する設計図を示している。<br><br>中堅企業では、少人数で社内 IT 全体を見る「一人情シス」が珍しくない。既存のライセンスや SaaS を組み合わせて負担を減らす具体的な道筋は、同じ立場の人にとって参考になる。</td></tr>
+<tr><td class="num">7</td><td class="title">「要件を決めてほしい」と待つのはやめて、一緒に難所を突破する</td><td class="link-col"><a href="https://tech.speee.jp/entry/collaborative-requirements-definition" target="_blank" rel="noopener" title="元記事を開く">↗</a></td></tr>
+<tr class="summary-row"><td></td><td colspan="2" class="summary">• Speee の開発者ブログで、91 users。<br>• 要件が決まるのを開発側が待つのではなく、企画側と一緒に要件定義の難しいところに取り組むべきだと説いている。<br>• タグには「開発」「仕事」が並ぶ。<br><br>AI で実装の速さが上がるほど、何を作るかを決める段階がボトルネックになりやすい。エンジニアが要件づくりに早くから関わる進め方は、その解消策の一つとして関心を集めている。</td></tr>
+<tr><td class="num">8</td><td class="title">伝統的企業でソフトウェア開発の内製化が失速したとき、停滞期に個人はどうふるまうか</td><td class="link-col"><a href="https://note.com/110416/n/n4bd75dd7586b" target="_blank" rel="noopener" title="元記事を開く">↗</a></td></tr>
+<tr class="summary-row"><td></td><td colspan="2" class="summary">• note の記事で、88 users。<br>• 伝統的な企業で進めてきた開発の内製化が勢いを失い、停滞する時期を取り上げている。<br>• その中で、個人がどのようにふるまうべきかを考察している。<br><br>DX の掛け声で始まった内製化も、数年たつと組織の壁や人材の流出で止まることが少なくない。キャリアや組織論のタグが付いており、同じような状況にいるエンジニアの共感を集めたとみられる。</td></tr>
+</tbody>
+</table>
+<table>
+<thead><tr class="section-header"><th colspan="3" class="toggle" tabindex="0" role="button" aria-expanded="true"><span class="chev" aria-hidden="true">▸</span>Zenn</th></tr><tr class="sub-header"><th class="num">#</th><th>タイトル</th><th class="link-col">🔗</th></tr></thead>
+<tbody>
+<tr><td class="num">1</td><td class="title">Antigravity で始めるエージェントスウォーム開発（前編）：なぜスウォームか、/swarm で何ができるか</td><td class="link-col"><a href="https://zenn.dev/google_cloud_jp/articles/antigravity-agent-swarm-part1" target="_blank" rel="noopener" title="元記事を開く">↗</a></td></tr>
+<tr class="summary-row"><td></td><td colspan="2" class="summary">• Google Cloud Japan による記事で、51 いいね。<br>• Google の開発環境 Antigravity で、複数のエージェントを群れ（スウォーム）として動かす開発手法を紹介する前編。<br>• スウォームが必要な理由と、`/swarm` コマンドでできることを解説している。<br><br>一つのエージェントに順番に任せるのではなく、複数に並行して作業させる手法が広がりつつある。HN では複数の LLM を組み合わせると「意味の崩壊」が起きるという論文も話題になっており、並列化の利点と注意点をあわせて考えたい。</td></tr>
+<tr><td class="num">2</td><td class="title">エージェントと画面の間に AG-UI を推す理由</td><td class="link-col"><a href="https://zenn.dev/chot/articles/agui-between-agent-and-ui" target="_blank" rel="noopener" title="元記事を開く">↗</a></td></tr>
+<tr class="summary-row"><td></td><td colspan="2" class="summary">• 46 いいね。<br>• AI エージェントとユーザー画面をつなぐプロトコル AG-UI を勧める理由を説明している。<br>• エージェントの途中経過や状態を画面にどう伝えるかという課題を扱っているとみられる。<br><br>エージェントと道具をつなぐ MCP に対し、AG-UI はエージェントと人の画面をつなぐ役割を担う。エージェントを組み込んだアプリが増える中で、画面とのやり取りの標準化が進むかが注目される。</td></tr>
+<tr><td class="num">3</td><td class="title">Pod のメモリは requests = limits にせよ、と偉い人が言っていた</td><td class="link-col"><a href="https://zenn.dev/ntk221/articles/7ee645d6176432" target="_blank" rel="noopener" title="元記事を開く">↗</a></td></tr>
+<tr class="summary-row"><td></td><td colspan="2" class="summary">• 37 いいね。<br>• Kubernetes の Pod でメモリの requests（確保の目安）と limits（上限）を同じ値にすべきだという助言を取り上げている。<br>• タイトルの言い回しから、その理由を自分で確かめた記事とみられる。<br><br>メモリは CPU と違って使いすぎると Pod が強制終了されるため、requests と limits をそろえて挙動を予測しやすくする運用がよく勧められる。経験則の根拠を理解しておくことは、障害対応の場面で役に立つ。</td></tr>
+<tr><td class="num">4</td><td class="title">機械学習エンジニアは「エンジニア」ではないかもしれない：配属 1 年で変わった技術と成果への向き合い方</td><td class="link-col"><a href="https://zenn.dev/dmmdata/articles/ml-engineer-one-year-in" target="_blank" rel="noopener" title="元記事を開く">↗</a></td></tr>
+<tr class="summary-row"><td></td><td colspan="2" class="summary">• DMM のデータ部門の記事で、30 いいね。<br>• 機械学習エンジニアとして配属されて 1 年の振り返り。<br>• 技術そのものより、事業の成果にどう向き合うかについて考えが変わった経験を書いている。<br><br>機械学習の仕事は、モデルの精度を上げることだけでなく、事業の課題を解くことが求められる。職種名と実際の役割のずれをどう受け止めるかは、若手のキャリアにとって身近な問いだ。</td></tr>
+<tr><td class="num">5</td><td class="title">フロントエンドの作り直しでつまずいた経験から考える、AI 時代のテスト設計</td><td class="link-col"><a href="https://zenn.dev/hacobell_dev/articles/frontend-replace-ai-test-design" target="_blank" rel="noopener" title="元記事を開く">↗</a></td></tr>
+<tr class="summary-row"><td></td><td colspan="2" class="summary">• Hacobell の記事で、29 いいね。<br>• フロントエンドのリプレイスでうまくいかなかった点を振り返っている。<br>• そこから、AI で開発する時代のテスト設計のあり方を考えている。<br><br>AI がコードを大量に書くようになると、正しさを確かめるテストの設計がより重要になる。はてブで読まれた「ハーネスは自作せよ」と同じく、AI に任せる範囲を広げるための検証の仕組みづくりがテーマになっている。</td></tr>
+<tr><td class="num">6</td><td class="title">47 年前の PC で LLM</td><td class="link-col"><a href="https://zenn.dev/churadata/articles/f1d7b6de0ee52e" target="_blank" rel="noopener" title="元記事を開く">↗</a></td></tr>
+<tr class="summary-row"><td></td><td colspan="2" class="summary">• 29 いいね。<br>• 47 年前、つまり 1979 年前後のパソコンで言語モデルを動かす試みを紹介している。<br>• 当時の限られた CPU とメモリでどこまでできるかが見どころとみられる。<br><br>極端に小さな環境で言語モデルを動かす試みは、モデルの仕組みを理解する教材にもなる。実用性より技術的な遊び心を楽しむ記事として読まれた。</td></tr>
+<tr><td class="num">7</td><td class="title">Claude Code のサブスクリプションで e2e テストを動かす</td><td class="link-col"><a href="https://zenn.dev/ubie_dev/articles/ec5badae9082af" target="_blank" rel="noopener" title="元記事を開く">↗</a></td></tr>
+<tr class="summary-row"><td></td><td colspan="2" class="summary">• Ubie の記事で、Zenn 25 いいね、はてブでも 53 users。<br>• Claude Code のサブスクリプションを使って、e2e テスト（画面を通しで動かすテスト）を実行する方法を紹介している。<br>• タグは「チュートリアル」で、手順を解説した記事とみられる。<br><br>API の従量課金ではなく定額のサブスクリプションの範囲で AI にテストを回させる工夫として注目された。利用規約や利用量の上限との関係は、各自で確かめておきたい。</td></tr>
+<tr><td class="num">8</td><td class="title">NotebookLM を Claude Code で使う：公式 MCP でメモを入れ、原本は Git に残す</td><td class="link-col"><a href="https://zenn.dev/motowo/articles/notebooklm-mcp-claude-code" target="_blank" rel="noopener" title="元記事を開く">↗</a></td></tr>
+<tr class="summary-row"><td></td><td colspan="2" class="summary">• 19 いいね。<br>• Google の NotebookLM を、公式の MCP サーバー経由で Claude Code から使う方法を紹介している。<br>• メモは NotebookLM に入れ、原本は Git で管理するという使い分けを提案している。<br><br>資料の読み込みや要約は NotebookLM、編集や履歴管理は Git と、ツールごとに役割を分ける構成になっている。MCP によって別々のサービスをエージェントからまとめて扱える例の一つだ。</td></tr>
+</tbody>
+</table>
+<table>
+<thead><tr class="section-header"><th colspan="3" class="toggle" tabindex="0" role="button" aria-expanded="true"><span class="chev" aria-hidden="true">▸</span>Qiita</th></tr><tr class="sub-header"><th class="num">#</th><th>タイトル</th><th class="link-col">🔗</th></tr></thead>
+<tbody>
+<tr><td class="num">1</td><td class="title">統合ブラウザと Browser Use、結局どちらを使うべきか（VS Code 1.147）</td><td class="link-col"><a href="https://qiita.com/shahin0809/items/a6ee5cabc6ada68d7649" target="_blank" rel="noopener" title="元記事を開く">↗</a></td></tr>
+<tr class="summary-row"><td></td><td colspan="2" class="summary">• 13 いいね。<br>• VS Code 1.147 で使える統合ブラウザと、ブラウザを操作する Browser Use の使い分けを整理している。<br>• タグには GitHub Copilot、AI エージェント、Chrome、ブラウザ自動化が並ぶ。<br><br>エディタの中でエージェントにブラウザを操作させる機能が増え、どれを選ぶか迷う場面が出てきた。用途ごとの向き不向きをまとめた記事は、導入時の判断材料になる。</td></tr>
+<tr><td class="num">2</td><td class="title">Copilot Cowork で考える「トークン資本経営」</td><td class="link-col"><a href="https://qiita.com/katohiro_fi/items/3e9797782148ffb4fd54" target="_blank" rel="noopener" title="元記事を開く">↗</a></td></tr>
+<tr class="summary-row"><td></td><td colspan="2" class="summary">• 12 いいね。<br>• Microsoft の Copilot Cowork を題材に、AI が消費するトークンを経営資源としてとらえる考え方を論じている。<br>• タグにはマネジメントや AI エージェントが並ぶ。<br><br>AI エージェントの利用が増えると、トークンの消費量が人件費のように管理すべきコストになる。どこにトークンを投じるかを経営判断として扱う視点は、今後さらに広がりそうだ。</td></tr>
+<tr><td class="num">3</td><td class="title">Claude Code の「この場合はどうしますか？」をなくしたくて、実装を任せきるスキルを作った</td><td class="link-col"><a href="https://qiita.com/Katsu30/items/0ce8587aa2702bc49747" target="_blank" rel="noopener" title="元記事を開く">↗</a></td></tr>
+<tr class="summary-row"><td></td><td colspan="2" class="summary">• schoo のエンジニアの記事で、10 いいね。<br>• Claude Code が実装の途中で何度も確認してくるのを減らすため、実装を最後まで任せるスキルを作った経験を紹介している。<br>• タグには ClaudeCode と AI が並ぶ。<br><br>エージェントにどこまで自分で判断させるかは、生産性と安全性のバランスに関わる。前提や判断基準を先に渡しておくことで確認の回数を減らす工夫は、多くの利用者に共通する課題への一つの答えだ。</td></tr>
+<tr><td class="num">4</td><td class="title">転職したらリプレイス担当だった件：「AI」というチートスキルで無双できると思っていた</td><td class="link-col"><a href="https://qiita.com/MIDO-ruby7/items/23dfac1f244b85961725" target="_blank" rel="noopener" title="元記事を開く">↗</a></td></tr>
+<tr class="summary-row"><td></td><td colspan="2" class="summary">• RUNTEQ のアドベントカレンダー 2026 の記事で、9 いいね。<br>• 転職先でシステムのリプレイスを任された経験をつづっている。<br>• AI があれば楽にこなせると思っていたが、そうはいかなかったという振り返りとみられる。<br><br>AI で既存システムを置き換える作業は、仕様の読み解きや移行の調整など、コードを書く以外の部分に難しさがある。Zenn の「フロントエンドの作り直しでつまずいた経験」とも通じる体験談だ。</td></tr>
+<tr><td class="num">5</td><td class="title">Microsoft Ignite 2026 のアップデートまとめと Edge for Business の深掘り</td><td class="link-col"><a href="https://qiita.com/katohiro_fi/items/4d69a292ffe01749a32d" target="_blank" rel="noopener" title="元記事を開く">↗</a></td></tr>
+<tr class="summary-row"><td></td><td colspan="2" class="summary">• 9 いいね。<br>• Microsoft Ignite 2026 で発表された更新をまとめている。<br>• 企業向けブラウザ Edge for Business について詳しく解説している。<br><br>企業向けブラウザは、情報漏えい対策や AI の利用管理の入口として重要になっている。はてブの「一人情シス」や Active Directory の記事とあわせて、Microsoft 環境を使う情シス担当者向けの情報といえる。</td></tr>
+<tr><td class="num">6</td><td class="title">軍事科学のハンドブック全 50 章を Claude に読ませ、セキュリティ運用のスキル 9 本にした</td><td class="link-col"><a href="https://qiita.com/01rabbit/items/7f4f6e41d6f72eb910c8" target="_blank" rel="noopener" title="元記事を開く">↗</a></td></tr>
+<tr class="summary-row"><td></td><td colspan="2" class="summary">• 8 いいね。<br>• 軍事科学のハンドブック全 50 章を Claude に読ませ、セキュリティ運用（SOC）向けのエージェントスキル 9 本に変えた試み。<br>• タグには Claude Code、Security、SOC が並ぶ。<br><br>分野の違う知識を、エージェントが使える手順書（スキル）に変換する使い方の例。元の資料の考え方が実際の運用にどこまで役立つかは、今後の検証が必要になる。</td></tr>
+<tr><td class="num">7</td><td class="title">未経験で入社して 4 か月働いた正直な感想（接客業からエンジニアへ）</td><td class="link-col"><a href="https://qiita.com/metappi/items/d8d4ef4ca6a7be15d3b6" target="_blank" rel="noopener" title="元記事を開く">↗</a></td></tr>
+<tr class="summary-row"><td></td><td colspan="2" class="summary">• 8 いいね。<br>• 接客業からエンジニアに転職し、4 か月働いた感想をまとめている。<br>• タグは「未経験」「エンジニア」。<br><br>AI でコードを書く敷居が下がる中で、未経験からエンジニアになる人の体験談は、同じ道を考える人にとって参考になる。現場で何に苦労し、何が役立ったかが読みどころとみられる。</td></tr>
+<tr><td class="num">8</td><td class="title">pgvector の RAG 検索でテナント間の情報漏えいを防ぐ：RLS と pytest で強制する</td><td class="link-col"><a href="https://qiita.com/takumi_engineer/items/3aa9601025432a18d02c" target="_blank" rel="noopener" title="元記事を開く">↗</a></td></tr>
+<tr class="summary-row"><td></td><td colspan="2" class="summary">• 6 いいね。<br>• PostgreSQL の拡張 pgvector を使った RAG 検索で、別の顧客（テナント）のデータが混ざらないようにする方法を解説している。<br>• 行レベルセキュリティ（RLS）で制限をかけ、pytest でそれが守られていることをテストする構成。<br><br>RAG で複数の顧客のデータを一つのデータベースに置く場合、検索で他社のデータが返ると重大な漏えいになる。アプリ側の注意だけに頼らず、データベースとテストで強制する設計は実用的な対策だ。</td></tr>
+</tbody>
+</table>
+
+<footer>
+  Generated by <a href="https://github.com/lighter265/claude-news">claude-news</a>
+  · 2026-12-06 06:32 JST
+</footer>
+</div>
+<script>
+  document.querySelectorAll("th.toggle").forEach(function (th) {
+    var table = th.closest("table");
+    function set(collapsed) {
+      table.classList.toggle("collapsed", collapsed);
+      th.setAttribute("aria-expanded", String(!collapsed));
+    }
+    set(true);
+    th.addEventListener("click", function () { set(!table.classList.contains("collapsed")); });
+    th.addEventListener("keydown", function (e) {
+      if (e.key === "Enter" || e.key === " ") { e.preventDefault(); th.click(); }
+    });
+  });
+</script>
+</body>
+</html>
