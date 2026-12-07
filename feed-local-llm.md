@@ -1,12 +1,10 @@
-# GitHub Trending — ローカルLLM記事 全数要約 — 2026-12-07
+# GitHub Trending — ローカルLLM記事 全数要約 — 2026-12-08
 
 ## ローカルLLM関連リポジトリ
 
 | # | タイトル | 要約 | URL |
 |---|----------|------|-----|
-| 1 | 日常業務向けデスクトップアプリとエージェント構築用 Harness SDK「OpenWorker」 — (原文: andrewyng/openworker) | • 調査・文章作成・コードレビュー・各種ツールをまたぐタスク実行を行うデスクトップアプリを提供<br>• 同じ基盤を Harness SDK として公開し、独自のエージェント型デスクトップ/Webアプリを構築できる<br>• クラウドモデルとローカルモデルのどちらも選択でき、エージェントの権限と承認が必要な操作を利用者が設定できる<br><br>アプリ本体とSDKを併せて提供する構成で、モデルの選択肢にローカル実行が含まれる点がローカルLLM利用者にとっての関心事になる。権限設定と承認フローを利用者側で決められるため、手元のデータやツールを扱う用途での運用のしやすさが今後の評価点になりそうだ。 | https://github.com/andrewyng/openworker |
-| 2 | Apple Silicon 向けLLM推論サーバー「oMLX」— 連続バッチ処理とSSDキャッシュをメニューバーから管理 — (原文: jundot/omlx) | • Apple Silicon 向けに最適化したLLM推論サーバーで、連続バッチ処理（continuous batching）に対応<br>• 階層型のKVキャッシュを備え、SSDへのキャッシュも利用する<br>• macOS のメニューバーから直接管理でき、CLI設定やベンチマークの資料も用意されている<br><br>作者は既存のLLMサーバーでは「手軽さ」と「制御性」のどちらかを選ばされたことを開発動機として挙げている。Mac 上でローカル推論を常用する利用者向けの選択肢であり、READMEは日本語を含む複数言語で提供されている。 | https://github.com/jundot/omlx |
-| 3 | LLMと拡散モデルをローカルで実行・学習できるUI「Unsloth」 — (原文: unslothai/unsloth) | • LLMと拡散モデルの実行と学習の両方を行えるローカルUI／デスクトップアプリ<br>• GGUF・MLX 形式に加え、Qwen4、DeepSeek-V4.1、MiniMax-H3、Gemma 4、FLUX などに対応すると説明されている<br>• Windows（x64/ARM64）、macOS、Linux（deb、ARM64 deb、AppImage）向けにネイティブアプリを配布<br><br>推論だけでなく学習までを1つのデスクトップアプリで扱える点を特徴として打ち出しており、プロジェクト側は「モデルの実行と学習を行える初のデスクトップアプリ」と称している。主要OSとARM64を広くカバーしているため、手元の環境でファインチューニングまで試したい利用者の入口になり得る。 | https://github.com/unslothai/unsloth |
+| 1 | NVIDIA Blackwell 向けに最適化したローカルLLM推論エンジン「Basalt」 — (原文: jesdga95/basalt) | • NVIDIA Blackwell GPU（sm_120）に最適化した、大規模言語モデル向けのローカル推論エンジン<br>• Linux と Windows x64 に加え、DGX Spark（GB10、Arm64）でも動作する<br>• Qwen3.8-Flash-Next、DeepSeek-V4.1-Flash、Qwen4-35B-A3B、Gemma 4、GLM-5.3-Flash など複数のモデルに対応すると説明されている<br><br>VRAM に収まらない部分（mixture-of-experts モデルの expert 群）をシステムメモリ側に置く構成が説明されており、単一GPUで大きめの MoE モデルを動かす用途を想定しているとみられる。対象ハードウェアを Blackwell 世代に絞っているため、該当GPUや DGX Spark の利用者にとっての選択肢となる一方、実際の性能は各自の環境での確認が必要になる。 | https://github.com/jesdga95/basalt |
 
 ## ⚠ Reddit r/LocalLLaMA（取得失敗）
 
