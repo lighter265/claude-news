@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>技術ニュース要約 — 2026-12-09</title>
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    background: #f5f5f5; color: #333; line-height: 1.6;
+  }
+  .container { max-width: 960px; margin: 0 auto; padding: 24px 16px; }
+  h1 { font-size: 1.6rem; text-align: center; padding: 24px 0 16px; color: #1a1a2e; }
+  /* breadcrumb */
+  .breadcrumb { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; margin-bottom: 20px; font-size: .85rem; color: #888; }
+  .breadcrumb a { color: #2a4f85; text-decoration: none; }
+  .breadcrumb a:hover { text-decoration: underline; }
+  .breadcrumb .sep { color: #bbb; }
+  .breadcrumb .current { color: #555; font-weight: 500; }
+  /* tables */
+  .section-title { font-size: 1.1rem; font-weight: 700; color: #1a1a2e; margin: 28px 0 10px 4px; }
+  table { width: 100%; border-collapse: collapse; background: #fff; border-radius: 8px; overflow: hidden; box-shadow: 0 1px 4px rgba(0,0,0,.08); margin-bottom: 32px; }
+  thead .section-header th { background: #1a1a2e; color: #e8e8e8; font-size: 1rem; font-weight: 700; padding: 12px 16px; border-bottom: 2px solid #16213e; }
+  thead .section-header.local-llm th { background: #1e3a2f; color: #d9f2e5; border-bottom: 2px solid #163027; }
+  thead .sub-header th { background: #2d2d44; color: #ccc; font-size: .78rem; font-weight: 500; padding: 6px 16px; border-bottom: 1px solid #3d3d54; }
+  tbody td { padding: 10px 14px; vertical-align: top; }
+  .num { width: 36px; text-align: center; color: #999; font-size: .82rem; font-weight: 500; }
+  .title { font-weight: 600; font-size: .93rem; color: #222; }
+  .link-col { width: 44px; text-align: center; }
+  .link-col a { text-decoration: none; font-size: 1rem; color: #4a6fa5; }
+  .link-col a:hover { color: #2a4f85; }
+  .summary-row td { border-bottom: 1px solid #eee; }
+  .summary { font-size: .84rem; color: #555; padding: 2px 0 10px; line-height: 1.7; }
+  .summary br + br { display: block; content: ""; margin-top: 4px; }
+  tbody tr:hover td { background: #f8f9fb; }
+  /* 折りたたみ: ソース名クリックで記事を開閉 */
+  th.toggle { cursor: pointer; user-select: none; -webkit-tap-highlight-color: transparent; }
+  th.toggle:focus-visible { outline: 2px solid #f0b400; outline-offset: -2px; }
+  .chev { display: inline-block; width: 1.2em; transition: transform .15s; transform: rotate(90deg); }
+  table.collapsed .chev { transform: none; }
+  table.collapsed tbody, table.collapsed .sub-header { display: none; }
+  table.collapsed thead .section-header th { border-bottom: 0; }
+  /* highlights (📌 今日の3行サマリ) */
+  .highlights {
+    background: linear-gradient(135deg, #fff8e1 0%, #ffecb3 100%);
+    border-left: 4px solid #f0b400;
+    border-radius: 8px;
+    padding: 16px 20px 16px 24px;
+    margin-bottom: 24px;
+    box-shadow: 0 1px 4px rgba(0,0,0,.06);
+  }
+  .highlights h2 {
+    font-size: 1.05rem; font-weight: 700; color: #5d4708;
+    margin: 0 0 10px 0; padding: 0;
+  }
+  .highlights ul { list-style: none; padding: 0; margin: 0; }
+  .highlights li {
+    font-size: .92rem; color: #444;
+    padding: 4px 0 4px 1.2em;
+    position: relative;
+    line-height: 1.6;
+  }
+  .highlights li::before {
+    content: "▸";
+    position: absolute; left: 0; top: 4px;
+    color: #f0b400; font-weight: 700;
+  }
+  footer { text-align: center; padding: 32px 0; font-size: .78rem; color: #999; }
+  footer a { color: #666; text-decoration: none; }
+  footer a:hover { text-decoration: underline; }
+  @media (max-width: 640px) {
+    .container { padding: 16px 10px; }
+    h1 { font-size: 1.3rem; padding: 16px 0 12px; }
+    tbody td { padding: 8px 10px; }
+    .title { font-size: .88rem; }
+    .summary { font-size: .8rem; }
+  }
+</style>
+</head>
+<body>
+<div class="container">
+<h1>📰 技術ニュース要約 — 2026-12-09</h1>
+<nav class="breadcrumb" aria-label="パンくずナビ">
+  <a href="../index.html">トップ</a>
+  <span class="sep" aria-hidden="true">›</span>
+  <a href="../2026-12.html">2026年12月</a>
+  <span class="sep" aria-hidden="true">›</span>
+  <span class="current" aria-current="page">2026-12-09</span>
+</nav>
+<section class="highlights" aria-label="今日の3行サマリ">
+  <h2>📌 今日の3行サマリ</h2>
+  <ul><li>HN では Microsoft IIS の脆弱性報告が 2 件並んだ。認証前にリモートコード実行が可能とする「NemesIIS」（20 ポイント）と、http.sys の HTTP/2 処理の過剰読み取りで machineKey が漏れるとする「iis2bleed」（14 ポイント）で、国内でも HashiCorp の CI 侵害（HCSEC-2026-64）に関する注意喚起がはてブに入っている。</li><li>AI と数学・暗号をめぐる話題が続いている。はてブでは「ABC 予想も AI で証明か」という朝日新聞の記事（161 users）、HN では「Anthropic が Claude を使った暗号研究を禁止した」とする投稿（14 ポイント）や、英 AISI による Kimi K3.1 Pro と Claude Mythos 5 のサイバー演習比較が読まれた。</li><li>国内では、はてなと KADOKAWA が共同開発する小説エディタ「RIKU」のオープンβ開始（215 users）が注目を集めた。Zenn では「個人開発の OSS が OpenAI の研究論文で使われていた」（91 いいね）や、AI 開発を支える枠組みを整理した「ハーネスエンジニアリングの定義」（48 いいね）が上位に入った。</li></ul>
+</section>
+<table>
+<thead><tr class="section-header"><th colspan="3" class="toggle" tabindex="0" role="button" aria-expanded="true"><span class="chev" aria-hidden="true">▸</span>GitHub Trending</th></tr><tr class="sub-header"><th class="num">#</th><th>タイトル</th><th class="link-col">🔗</th></tr></thead>
+<tbody>
+<tr><td class="num">1</td><td class="title">Helm：Kubernetes のパッケージマネージャ — (原文: helm/helm)</td><td class="link-col"><a href="https://github.com/helm/helm" target="_blank" rel="noopener" title="元記事を開く">↗</a></td></tr>
+<tr class="summary-row"><td></td><td colspan="2" class="summary">• Kubernetes のリソースをあらかじめ構成したパッケージ「Chart」を管理するツール。<br>• 公開されている Chart を探して使えるほか、自作アプリケーションを Chart として共有できる。<br>• マニフェストの管理やリリースの管理、再現可能なビルドの作成にも使える。<br><br>Kubernetes 周辺の定番ツールで、今回トレンド入りした理由は raw データからは読み取れない。この日は Flux や Rancher、Harbor、Prometheus など Kubernetes 関連のリポジトリが多く並んでいる。</td></tr>
+<tr><td class="num">2</td><td class="title">ruflo：Claude Code や Codex 向けのエージェント・メタハーネス — (原文: ruvnet/ruflo)</td><td class="link-col"><a href="https://github.com/ruvnet/ruflo" target="_blank" rel="noopener" title="元記事を開く">↗</a></td></tr>
+<tr class="summary-row"><td></td><td colspan="2" class="summary">• 複数のエージェントを群として動かし、自律的なワークフローを調整するためのハーネス。<br>• 適応型メモリ、自己学習、フェデレーション、ベクトル RAG との統合を特徴として挙げている。<br>• Claude Code、Codex、Hermes などとの連携に対応し、MCP 経由で ChatGPT や Claude に接続できるとしている。<br><br>コーディングエージェントを束ねて使う「ハーネス」系のツールが引き続き注目されている。機能の説明は README の記載に基づくもので、実際の効果は利用環境で確認したい。</td></tr>
+<tr><td class="num">3</td><td class="title">AI Engineering from Scratch：AI エンジニアリングを一から学ぶ教材 — (原文: rohitg00/ai-engineering-from-scratch)</td><td class="link-col"><a href="https://github.com/rohitg00/ai-engineering-from-scratch" target="_blank" rel="noopener" title="元記事を開く">↗</a></td></tr>
+<tr class="summary-row"><td></td><td colspan="2" class="summary">• モデルの内部構造、検索パイプライン、エージェントのランタイムを自分で実装して学ぶカリキュラム。<br>• 20 フェーズ・542 レッスンで構成され、Python、TypeScript、Rust、Julia、Go を扱う。<br>• MIT ライセンスの無料教材で、Web サイト、コーディングエージェント、ローカル実行のいずれでも学べる。<br><br>実装してテストし、失敗を調べるという手順を重視した構成と説明されている。分量が多いため、学習パスを選んで進める使い方が想定されている。</td></tr>
+<tr><td class="num">4</td><td class="title">Magnitude：GPU・RAM・SSD にモデルを分散させる推論エンジン — (原文: magnitudedev/magnitude)</td><td class="link-col"><a href="https://github.com/magnitudedev/magnitude" target="_blank" rel="noopener" title="元記事を開く">↗</a></td></tr>
+<tr class="summary-row"><td></td><td colspan="2" class="summary">• モデルを GPU、RAM、SSD にまたがって配置し、一般的な Mac や PC で動かせるようにするオープンソースの推論エンジン。<br>• Apple Silicon、NVIDIA、AMD、Intel のほか、CPU のみの環境でも動作するとしている。<br>• 利用中のエージェントにワンクリックで接続できると説明されている。<br><br>手持ちのハードウェアで大きめのオープンモデルを動かしたいという需要に応えるツールとみられる。速度などの数値は raw データに含まれていないため、リポジトリ側の計測結果を確認したい。</td></tr>
+<tr><td class="num">5</td><td class="title">OpenCLI：任意の Web サイトを CLI として扱うツール — (原文: jackwener/OpenCLI)</td><td class="link-col"><a href="https://github.com/jackwener/OpenCLI" target="_blank" rel="noopener" title="元記事を開く">↗</a></td></tr>
+<tr class="summary-row"><td></td><td colspan="2" class="summary">• Web サイトやブラウザのセッションを、人間と AI エージェントの両方が使える決定的なインターフェースに変換する。<br>• ログイン済みの Chrome を自動操作でき、ページ遷移、フォーム入力、クリック、情報の抽出に対応する。<br>• 170 以上のサイト用アダプタを内蔵し、Claude Code、Cursor、MCP から利用できるとしている。<br><br>エージェントにブラウザ操作を任せる用途を想定したツールである。ログイン済みのブラウザを操作させる仕組みのため、権限の範囲には注意して使いたい。</td></tr>
+<tr><td class="num">6</td><td class="title">meshoptimizer：メッシュを小さく、描画を速くする最適化ライブラリ — (原文: zeux/meshoptimizer)</td><td class="link-col"><a href="https://github.com/zeux/meshoptimizer" target="_blank" rel="noopener" title="元記事を開く">↗</a></td></tr>
+<tr class="summary-row"><td></td><td colspan="2" class="summary">• GPU が三角形メッシュを描画する際の頂点・インデックスデータを、処理しやすい形に最適化するライブラリ。<br>• メッシュの複雑さを減らすアルゴリズムと、保存時のサイズを抑えるアルゴリズムも提供する。<br>• C と C++ のインターフェースを備えている。<br><br>3D 描画の分野で広く知られたライブラリで、今回トレンド入りした理由は raw データからは読み取れない。直近の変更点はリポジトリ側で確認したい。</td></tr>
+<tr><td class="num">7</td><td class="title">Flux v2：Kubernetes 向けの継続的デリバリー基盤 — (原文: fluxcd/flux2)</td><td class="link-col"><a href="https://github.com/fluxcd/flux2" target="_blank" rel="noopener" title="元記事を開く">↗</a></td></tr>
+<tr class="summary-row"><td></td><td colspan="2" class="summary">• Git リポジトリや OCI アーティファクトなどの構成ソースと、Kubernetes クラスタの状態を同期させるツール。<br>• 新しいコードがデプロイ対象になった際に、構成の更新を自動化できる。<br>• Kubernetes の API 拡張の仕組みを使って作られており、Prometheus などの周辺コンポーネントと連携する。<br><br>GitOps Toolkit を土台にした、拡張可能な継続的デリバリーの仕組みと位置づけられている。トレンド入りの理由は raw データからは読み取れない。</td></tr>
+<tr><td class="num">8</td><td class="title">Elasticsearch：分散型の検索・分析エンジン — (原文: elastic/elasticsearch)</td><td class="link-col"><a href="https://github.com/elastic/elasticsearch" target="_blank" rel="noopener" title="元記事を開く">↗</a></td></tr>
+<tr class="summary-row"><td></td><td colspan="2" class="summary">• RESTful な API を持つ分散型の検索・分析エンジンで、スケーラブルなデータストアとしても使える。<br>• 大規模なデータに対するほぼリアルタイムの検索と、ベクトル検索に対応する。<br>• 生成 AI アプリケーションとの統合も用途として挙げられている。<br><br>Elastic の製品群の基盤となるソフトウェアである。今回トレンド入りした理由は raw データからは読み取れず、直近の変更点はリポジトリ側で確認したい。</td></tr>
+</tbody>
+</table>
+<table>
+<thead><tr class="section-header"><th colspan="3" class="toggle" tabindex="0" role="button" aria-expanded="true"><span class="chev" aria-hidden="true">▸</span>Hacker News</th></tr><tr class="sub-header"><th class="num">#</th><th>タイトル</th><th class="link-col">🔗</th></tr></thead>
+<tbody>
+<tr><td class="num">1</td><td class="title">アイオワ州で起きた「鉛の爆発」のその後 — (原文: After the Lead Detonation in Iowa)</td><td class="link-col"><a href="https://www.science.org/content/blog-post/after-lead-detonation-iowa" target="_blank" rel="noopener" title="元記事を開く">↗</a></td></tr>
+<tr class="summary-row"><td></td><td colspan="2" class="summary">• Science 誌のサイトに掲載されたブログ記事で、この日の HN で最も多い 53 ポイントを集めた。<br>• タイトルからは、アイオワ州で起きた鉛に関係する爆発のあとの状況を扱う内容と読める。<br>• コメントは 4 件で、議論はまだ始まったばかりである。<br><br>raw データにはタイトルとスコアしか含まれておらず、爆発の経緯や記事の主張は確認できていない。詳細は元記事を参照したい。</td></tr>
+<tr><td class="num">2</td><td class="title">NemesIIS：Microsoft IIS と ASP.NET で認証前にリモートコード実行が可能な脆弱性 — (原文: NemesIIS: Pre-Authentication Remote Code Execution in Microsoft IIS and ASP.NET)</td><td class="link-col"><a href="https://www.slcyber.io/research/nemesiis" target="_blank" rel="noopener" title="元記事を開く">↗</a></td></tr>
+<tr class="summary-row"><td></td><td colspan="2" class="summary">• Microsoft IIS と ASP.NET を対象にした脆弱性の調査報告で、「NemesIIS」という名前が付けられている。<br>• タイトルによると、認証を行う前の段階でリモートからコードを実行できる種類の問題である。<br>• HN では 20 ポイントを集め、同じ日に IIS 関連の別の報告も投稿されている。<br><br>認証前に成立する攻撃は、インターネットに公開されたサーバーへの影響が大きくなりやすい。影響するバージョンや修正の有無は raw データからは読み取れないため、元記事と Microsoft の情報を確認したい。</td></tr>
+<tr><td class="num">3</td><td class="title">Anthropic が Claude を使った暗号研究を禁止したとの投稿 — (原文: Anthropic bans cryptography research using Claude)</td><td class="link-col"><a href="https://twitter.com/AndrewCurran_/status/2130349842480402538" target="_blank" rel="noopener" title="元記事を開く">↗</a></td></tr>
+<tr class="summary-row"><td></td><td colspan="2" class="summary">• Anthropic が Claude による暗号研究を禁止した、という趣旨の X への投稿が共有された。<br>• HN では 14 ポイント・コメント 4 件を集めている。<br>• 同じ日に「NSA、暗号研究者、Anthropic の非公開会合」を扱う記事も投稿されている。<br><br>情報源は個人の投稿であり、禁止の範囲や根拠となる規約は raw データからは確認できない。前日にも NSA による AI を使った暗号研究の制限検討が話題になっており、一連の流れとして読まれているとみられる。</td></tr>
+<tr><td class="num">4</td><td class="title">iis2bleed：http.sys の HTTP/2 過剰読み取りで IIS の machineKey が漏れる脆弱性 — (原文: iis2bleed (CVE-2026-145705): HTTP/2 over-read in http.sys leaks IIS machineKey)</td><td class="link-col"><a href="https://iis2bleed.com/" target="_blank" rel="noopener" title="元記事を開く">↗</a></td></tr>
+<tr class="summary-row"><td></td><td colspan="2" class="summary">• Windows の http.sys にある HTTP/2 処理で、範囲を超えてメモリを読み取る問題が報告された。<br>• タイトルによると、この問題によって IIS の machineKey が漏れる可能性がある。<br>• CVE-2026-145705 として識別され、専用の解説サイトが公開されている。<br><br>machineKey は ASP.NET で暗号化や署名に使われる鍵のため、漏えいすると影響が広がるおそれがある。対象バージョンや修正の状況は raw データからは読み取れず、元サイトで確認したい。</td></tr>
+<tr><td class="num">5</td><td class="title">Kimi K3.1 Pro、新しいサイバー演習環境で Claude Mythos 5 と同程度の成績 — (原文: Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges)</td><td class="link-col"><a href="https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges" target="_blank" rel="noopener" title="元記事を開く">↗</a></td></tr>
+<tr class="summary-row"><td></td><td colspan="2" class="summary">• 英国の AI Security Institute（AISI）がブログで公開した評価結果である。<br>• 新たに用意したサイバー演習環境で、Kimi K3.1 Pro が Claude Mythos 5 と同程度の成績を出したとしている。<br>• HN では 5 ポイントで、コメントはまだ付いていない。<br><br>サイバー分野の能力が複数の開発元のモデルで近い水準にあることを示す結果と読める。評価の方法や具体的な数値は raw データに含まれていないため、元記事で確認したい。</td></tr>
+<tr><td class="num">6</td><td class="title">英国の閣僚、16 歳未満の SNS 禁止の実効性確保に向けて VPN を対象に — (原文: UK ministers target VPNs in push to enforce upcoming under-16 social media ban)</td><td class="link-col"><a href="https://www.techradar.com/vpn/vpn-privacy-security/uk-ministers-target-vpns-in-push-to-enforce-upcoming-under-16-social-media-ban" target="_blank" rel="noopener" title="元記事を開く">↗</a></td></tr>
+<tr class="summary-row"><td></td><td colspan="2" class="summary">• 英国で予定されている 16 歳未満の SNS 利用禁止について、TechRadar が報じた。<br>• 禁止を実効的にするため、閣僚が VPN を対象にした対応を検討しているとされる。<br>• 同じ日に、Reddit の年齢確認の強化に利用者が反発しているという記事も投稿されている。<br><br>年齢確認の制度は、回避手段となる VPN の扱いが論点になりやすい。具体的な規制の内容は raw データからは読み取れないため、元記事を参照したい。</td></tr>
+<tr><td class="num">7</td><td class="title">Windows XP の壁紙「Bliss」の撮影者が 84 歳で死去 — (原文: Creator of Bliss wallpaper photo passes away at 84)</td><td class="link-col"><a href="https://www.theregister.com/offbeat/2026/12/07/windows-xp-desktop-photog-passes-on-to-greener-pastures/5315097" target="_blank" rel="noopener" title="元記事を開く">↗</a></td></tr>
+<tr class="summary-row"><td></td><td colspan="2" class="summary">• Windows XP の標準壁紙として知られる写真「Bliss」の撮影者が、84 歳で亡くなったと The Register が報じた。<br>• New York Times も同じ訃報を掲載しており、撮影者は Charles O'Rear 氏と伝えている。<br>• HN には両方の記事が投稿されている。<br><br>緑の丘と青空の写真は、多くの利用者が目にした画像として知られている。訃報の詳細は各報道を参照したい。</td></tr>
+<tr><td class="num">8</td><td class="title">Cloudflare CLI（cf）1.0 が一般提供に — (原文: Cloudflare CLI (cf) 1.0 is now generally available)</td><td class="link-col"><a href="https://developers.cloudflare.com/changelog/post/2026-12-08-general-availability/" target="_blank" rel="noopener" title="元記事を開く">↗</a></td></tr>
+<tr class="summary-row"><td></td><td colspan="2" class="summary">• Cloudflare のコマンドラインツール「cf」がバージョン 1.0 になり、一般提供が始まった。<br>• Cloudflare の開発者向け変更履歴で告知されている。<br>• HN では 4 ポイントで、コメントはまだ付いていない。<br><br>一般提供への移行は、安定版として利用できる段階に入ったことを示す。対応する機能や既存ツールとの関係は raw データからは読み取れないため、変更履歴で確認したい。</td></tr>
+</tbody>
+</table>
+<table>
+<thead><tr class="section-header"><th colspan="3" class="toggle" tabindex="0" role="button" aria-expanded="true"><span class="chev" aria-hidden="true">▸</span>InfoQ Japan</th></tr><tr class="sub-header"><th class="num">#</th><th>タイトル</th><th class="link-col">🔗</th></tr></thead>
+<tbody>
+<tr><td class="num">1</td><td class="title">OpenAI、状態を保持する継続的な音声対話「GPT-Live」のアーキテクチャを公開</td><td class="link-col"><a href="https://www.infoq.com/jp/news/2026/12/openai-gpt-live/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global" target="_blank" rel="noopener" title="元記事を開く">↗</a></td></tr>
+<tr class="summary-row"><td></td><td colspan="2" class="summary">• OpenAI が、音声対話の仕組みである GPT-Live のアーキテクチャを公開した。<br>• 対話が途切れずに続き、状態を保持する点が特徴として挙げられている。<br>• InfoQ の Eran Stiller 氏による記事の日本語版である。<br><br>音声対話では、会話の文脈を保ちながら低遅延で応答する構成が課題になりやすい。構成の詳細は raw データには含まれていないため、記事本文で確認したい。</td></tr>
+<tr><td class="num">2</td><td class="title">Uber、Kubernetes 基盤でスケーリングの「意図」と「実行」を分離</td><td class="link-col"><a href="https://www.infoq.com/jp/news/2026/12/uber-kubernetes-scaling/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global" target="_blank" rel="noopener" title="元記事を開く">↗</a></td></tr>
+<tr class="summary-row"><td></td><td colspan="2" class="summary">• Uber が、Kubernetes を使った基盤でのスケーリングの仕組みを見直した。<br>• どう拡張したいかという意図と、実際に拡張する処理を分ける設計にしたとされる。<br>• InfoQ の Matt Saunders 氏による記事の日本語版である。<br><br>意図と実行を分けると、判断の方針と実行時の制御を別々に改善しやすくなると考えられる。具体的な構成や効果は raw データからは読み取れないため、記事本文を参照したい。</td></tr>
+</tbody>
+</table>
+<table>
+<thead><tr class="section-header"><th colspan="3" class="toggle" tabindex="0" role="button" aria-expanded="true"><span class="chev" aria-hidden="true">▸</span>はてなブックマーク (tech)</th></tr><tr class="sub-header"><th class="num">#</th><th>タイトル</th><th class="link-col">🔗</th></tr></thead>
+<tbody>
+<tr><td class="num">1</td><td class="title">皆どうやってはてなブックマークに来たか覚えてる？</td><td class="link-col"><a href="https://anond.hatelabo.jp/20261208122651" target="_blank" rel="noopener" title="元記事を開く">↗</a></td></tr>
+<tr class="summary-row"><td></td><td colspan="2" class="summary">• はてな匿名ダイアリーへの投稿で、はてなブックマークを使い始めたきっかけを尋ねている。<br>• この日のテクノロジーカテゴリで最も多い 233 users を集めた。<br>• タグには「はてブ」「ネット」などが並び、利用者自身の体験を語る場になっているとみられる。<br><br>技術的な内容というより、サービスの利用者が自分の経緯を振り返る話題である。ブックマークコメントでのやり取りが中心になっていると考えられる。</td></tr>
+<tr><td class="num">2</td><td class="title">はてなと KADOKAWA、次世代小説エディタ「RIKU」のオープンβテストを開始</td><td class="link-col"><a href="https://hatena.co.jp/press/release/entry/2026/12/08/120000" target="_blank" rel="noopener" title="元記事を開く">↗</a></td></tr>
+<tr class="summary-row"><td></td><td colspan="2" class="summary">• はてなと KADOKAWA が共同開発する小説執筆用エディタ「RIKU」のオープンβテストが始まった。<br>• 誰でも無料で使い始められるとプレスリリースで説明されている。<br>• 215 users を集め、タグには「AI」「小説」「創作」などが付いている。<br><br>出版社と Web サービス企業が組んで執筆環境を提供する取り組みである。機能の詳細や AI の関わり方は raw データからは読み取れないため、プレスリリースで確認したい。</td></tr>
+<tr><td class="num">3</td><td class="title">ABC 予想も AI で証明か、リーマン予想を解いた米数学者が X に投稿</td><td class="link-col"><a href="https://www.asahi.com/articles/ASVD80R46VD8DIFI001M.html" target="_blank" rel="noopener" title="元記事を開く">↗</a></td></tr>
+<tr class="summary-row"><td></td><td colspan="2" class="summary">• 米国の数学者が、ABC 予想を AI を使って証明したという趣旨の内容を X に投稿したと朝日新聞が報じた。<br>• 記事はこの数学者を「リーマン予想を解いた」人物として紹介している。<br>• 161 users を集め、「数学」「AI」「研究」のタグが付いている。<br><br>見出しは「証明か」という表現で、検証が済んだ結果として伝えているわけではない。数学の証明は専門家による確認に時間がかかるため、今後の検証の進み方を見ていきたい。</td></tr>
+<tr><td class="num">4</td><td class="title">「AI の成果物に責任を持つ」とは具体的に何をすることか</td><td class="link-col"><a href="https://tech-blog.monotaro.com/entry/2026/12/08/090000" target="_blank" rel="noopener" title="元記事を開く">↗</a></td></tr>
+<tr class="summary-row"><td></td><td colspan="2" class="summary">• MonotaRO の技術ブログの記事で、AI が作った成果物に人が責任を持つという言葉の中身を掘り下げている。<br>• 127 users を集め、「AI」「management」「仕事」などのタグが付いている。<br>• よく使われる言い回しを、具体的な行動として捉え直す内容とみられる。<br><br>AI に作業を任せる場面が増えるなかで、確認や説明の役割をどう担うかは多くの現場に共通する課題である。具体的な提案は記事本文で確認したい。</td></tr>
+<tr><td class="num">5</td><td class="title">Windows のファイルコピーの「残り時間」が当てにならない理由、元開発者が裏話</td><td class="link-col"><a href="https://forest.watch.impress.co.jp/docs/serial/yajiuma/2162658.html" target="_blank" rel="noopener" title="元記事を開く">↗</a></td></tr>
+<tr class="summary-row"><td></td><td colspan="2" class="summary">• Windows でファイルをコピーする際に表示される残り時間について、元開発者が X で経緯を語った。<br>• 見出しによると、本人が「このダイアログを書いたのは私です」と述べている。<br>• 窓の杜の連載「やじうまの杜」の記事で、104 users を集めた。<br><br>長く話題にされてきた表示の背景を、当事者が説明した点が関心を集めたとみられる。技術的な理由の詳細は記事本文を参照したい。</td></tr>
+<tr><td class="num">6</td><td class="title">徳丸本の第 3 版が発刊へ</td><td class="link-col"><a href="https://qiita.com/ockeghem/items/4299d694903a32296018" target="_blank" rel="noopener" title="元記事を開く">↗</a></td></tr>
+<tr class="summary-row"><td></td><td colspan="2" class="summary">• Web アプリケーションのセキュリティ解説書として知られる通称「徳丸本」の第 3 版について、発刊の告知が Qiita に掲載された。<br>• 93 users を集め、「セキュリティ」「php」「web制作」などのタグが付いている。<br>• 著者本人のアカウントによる投稿である。<br><br>Web 開発の定番書の改訂であり、開発者の関心が高い。改訂の内容や発売日は raw データからは読み取れないため、告知記事で確認したい。</td></tr>
+<tr><td class="num">7</td><td class="title">Claude Code が利用者のトークンを消費して Anthropic へのバグ報告を作成しているとの指摘</td><td class="link-col"><a href="https://gigazine.net/news/20261208-claude-code-bug-report/" target="_blank" rel="noopener" title="元記事を開く">↗</a></td></tr>
+<tr class="summary-row"><td></td><td colspan="2" class="summary">• Claude Code が、利用者のトークンを使って Anthropic 向けのバグ報告を作成しているという指摘を GIGAZINE が伝えた。<br>• 見出しでは「勝手に消費している」という指摘として紹介されている。<br>• 29 users を集め、「AI」のタグが付いている。<br><br>現時点では指摘として報じられている段階で、挙動の詳細や Anthropic 側の説明は raw データからは確認できない。利用量に応じて費用がかかるツールのため、事実関係の確認が待たれる。</td></tr>
+<tr><td class="num">8</td><td class="title">HashiCorp の CI 侵害（HCSEC-2026-64）について、Terraform 利用者が今止めておくべきこと</td><td class="link-col"><a href="https://blog.serverworks.co.jp/2026/12/08/115412" target="_blank" rel="noopener" title="元記事を開く">↗</a></td></tr>
+<tr class="summary-row"><td></td><td colspan="2" class="summary">• HashiCorp の CI 環境が侵害された件（HCSEC-2026-64）について、サーバーワークスが注意喚起の記事を公開した。<br>• Terraform の利用者が当面止めておくべき操作をまとめた内容とされる。<br>• 14 users で、「セキュリティ」のタグが付いている。<br><br>ビルドや配布の経路が侵害されると、利用者側の環境にも影響が及ぶ可能性がある。具体的な対応手順は記事と HashiCorp の公式情報を合わせて確認したい。</td></tr>
+</tbody>
+</table>
+<table>
+<thead><tr class="section-header"><th colspan="3" class="toggle" tabindex="0" role="button" aria-expanded="true"><span class="chev" aria-hidden="true">▸</span>Zenn</th></tr><tr class="sub-header"><th class="num">#</th><th>タイトル</th><th class="link-col">🔗</th></tr></thead>
+<tbody>
+<tr><td class="num">1</td><td class="title">Rust で Laravel を作るな、PHP で所有権を作るぞ</td><td class="link-col"><a href="https://zenn.dev/uzuraming/articles/31049cd841c436" target="_blank" rel="noopener" title="元記事を開く">↗</a></td></tr>
+<tr class="summary-row"><td></td><td colspan="2" class="summary">• 「Rust で Laravel を作る」という流れに対し、逆に PHP で所有権の仕組みを作るという発想の記事である。<br>• この日の一覧で最も多い 95 いいねを集めた。<br>• 技術記事ではなくアイデア記事として投稿されている。<br><br>同じ一覧には「Laravel Rust で Hello World を表示するまでに詰まったこと」という記事もあり、Laravel と Rust の組み合わせが話題になっている様子がうかがえる。実装の内容は記事本文で確認したい。</td></tr>
+<tr><td class="num">2</td><td class="title">個人開発した OSS が、知らないうちに OpenAI の研究論文で使われていた話</td><td class="link-col"><a href="https://zenn.dev/harumikun/articles/9b0af8c027cc2d" target="_blank" rel="noopener" title="元記事を開く">↗</a></td></tr>
+<tr class="summary-row"><td></td><td colspan="2" class="summary">• 個人で開発していた OSS が、OpenAI の研究論文のなかで使われていたことに作者が気づいた経緯を書いている。<br>• 91 いいねを集めた。<br>• アイデア記事として投稿されている。<br><br>公開したソフトウェアが、作者の知らないところで研究に使われる例である。どの OSS がどう使われたのかは raw データからは読み取れないため、記事本文を参照したい。</td></tr>
+<tr><td class="num">3</td><td class="title">ハーネスエンジニアリングの定義を知っておこう</td><td class="link-col"><a href="https://zenn.dev/finatext/articles/a6d0bed1c06f90" target="_blank" rel="noopener" title="元記事を開く">↗</a></td></tr>
+<tr class="summary-row"><td></td><td colspan="2" class="summary">• AI エージェントの開発で使われる「ハーネスエンジニアリング」という言葉の定義を整理した記事である。<br>• Finatext の技術ブログとして公開され、48 いいねを集めた。<br>• 技術記事として投稿されている。<br><br>GitHub Trending でもエージェント用ハーネスのリポジトリが上位に入っており、この言葉を目にする機会は増えている。用語の指す範囲をそろえておくと、議論がすれ違いにくくなる。</td></tr>
+<tr><td class="num">4</td><td class="title">ミドルレンジ GPU で動くローカル LLM は、1 年でどこまで賢くなったか</td><td class="link-col"><a href="https://zenn.dev/dalab/articles/574b7fd4c42313" target="_blank" rel="noopener" title="元記事を開く">↗</a></td></tr>
+<tr class="summary-row"><td></td><td colspan="2" class="summary">• 中価格帯の GPU で動かせるローカル LLM が、この 1 年でどの程度性能を伸ばしたかを扱う記事である。<br>• 46 いいねを集めた。<br>• 技術記事として投稿されている。<br><br>手元の機材で動くモデルの進歩は、導入を検討する人にとって判断材料になる。比較したモデルや評価方法は raw データからは読み取れないため、記事本文で確認したい。</td></tr>
+<tr><td class="num">5</td><td class="title">TanStack Oracles を導入し、仕様を法則で守るテストを始めた</td><td class="link-col"><a href="https://zenn.dev/dress_code/articles/113cf87a4b76e6" target="_blank" rel="noopener" title="元記事を開く">↗</a></td></tr>
+<tr class="summary-row"><td></td><td colspan="2" class="summary">• TanStack Oracles を導入した事例を紹介する記事である。<br>• 仕様を「法則」として記述し、テストで守る進め方を始めたとしている。<br>• 40 いいねを集め、技術記事として投稿されている。<br><br>個別の入出力を並べるのではなく、常に成り立つべき性質を検証する考え方とみられる。導入の手順や効果は記事本文を参照したい。</td></tr>
+<tr><td class="num">6</td><td class="title">「コミュニティに間借りしている」ことを忘れない：カンファレンス協賛で大切にしていること</td><td class="link-col"><a href="https://zenn.dev/wn_engineering/articles/6209a82321294f" target="_blank" rel="noopener" title="元記事を開く">↗</a></td></tr>
+<tr class="summary-row"><td></td><td colspan="2" class="summary">• 企業がカンファレンスに協賛する際の考え方をまとめた記事である。<br>• コミュニティの場を借りているという姿勢を忘れないことを軸にしている。<br>• 34 いいねを集め、アイデア記事として投稿されている。<br><br>協賛は採用や宣伝の機会になる一方で、参加者の体験を損なわない配慮が求められる。具体的な取り組みは記事本文で確認したい。</td></tr>
+<tr><td class="num">7</td><td class="title">僕の考える最強の競馬 AI</td><td class="link-col"><a href="https://zenn.dev/ageonsen/articles/15417dfc88eaa5" target="_blank" rel="noopener" title="元記事を開く">↗</a></td></tr>
+<tr class="summary-row"><td></td><td colspan="2" class="summary">• 競馬の予想を行う AI について、筆者の考える構成をまとめた記事である。<br>• 33 いいねを集めた。<br>• アイデア記事として投稿されている。<br><br>趣味の題材を使った機械学習の記事は、手法の解説として読まれることが多い。使っているデータや手法、成績は raw データからは読み取れないため、記事本文を参照したい。</td></tr>
+<tr><td class="num">8</td><td class="title">もっと暇になろう。そして実験をしよう。</td><td class="link-col"><a href="https://zenn.dev/gennei/articles/c930a338308701" target="_blank" rel="noopener" title="元記事を開く">↗</a></td></tr>
+<tr class="summary-row"><td></td><td colspan="2" class="summary">• 時間の余裕を作り、その時間で実験をしようと呼びかける記事である。<br>• 25 いいねを集めた。<br>• アイデア記事として投稿されている。<br><br>AI の活用で作業が速くなるなかで、空いた時間の使い方を考える内容とみられる。筆者の具体的な主張は記事本文で確認したい。</td></tr>
+</tbody>
+</table>
+
+<footer>
+  Generated by <a href="https://github.com/lighter265/claude-news">claude-news</a>
+  · 2026-12-09 06:32 JST
+</footer>
+</div>
+<script>
+  document.querySelectorAll("th.toggle").forEach(function (th) {
+    var table = th.closest("table");
+    function set(collapsed) {
+      table.classList.toggle("collapsed", collapsed);
+      th.setAttribute("aria-expanded", String(!collapsed));
+    }
+    set(true);
+    th.addEventListener("click", function () { set(!table.classList.contains("collapsed")); });
+    th.addEventListener("keydown", function (e) {
+      if (e.key === "Enter" || e.key === " ") { e.preventDefault(); th.click(); }
+    });
+  });
+</script>
+</body>
+</html>
