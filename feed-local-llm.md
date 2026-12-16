@@ -1,10 +1,10 @@
-# GitHub Trending — ローカルLLM記事 全数要約 — 2026-12-16
+# GitHub Trending — ローカルLLM記事 全数要約 — 2026-12-17
 
 ## ローカルLLM関連リポジトリ
 
 | # | タイトル | 要約 | URL |
 |---|----------|------|-----|
-| 1 | 金融市場の「言語」を扱う基盤モデル Kronos — (原文: Kronos: A Foundation Model for the Language of Financial Markets) | • 金融のローソク足（K線）データを対象とし、この分野で初のオープンソース基盤モデルとうたう<br>• 世界45以上の取引所のデータで学習されている<br>• 2025年8月にファインチューニング用スクリプトを公開し、同年11月にAAAI 2026への採択を発表<br><br>汎用の対話型LLMではなく、金融時系列に特化した基盤モデルである。ファインチューニング用スクリプトにより、利用者が自分のタスクに合わせて調整できる。なお、取得データには予測精度や動作要件の記載がなく、実用性は別途確認が必要となる。 | https://github.com/shiyu-coder/Kronos |
+| 1 | Huawei Ascend上でvLLMを動かすプラグイン vllm-ascend — (原文: vllm-project/vllm-ascend) | • LLM推論エンジンvLLMをHuawei Ascendで利用するための、コミュニティ保守のハードウェアプラグイン<br>• 2026年10月に正式版v0.30.0を公開<br>• 2026年12月にポストリリース版v0.30.0.post2を公開し、公式ガイドに沿った導入を案内<br><br>vLLM本体とは別のプラグインとしてAscend対応を提供しており、Ascend環境でLLM推論を行う際の選択肢となる。なお、取得データにはv0.30.0.post2の変更内容や性能値の記載がなく、対応状況は公式のサポートマトリクスなどで確認する必要がある。 | https://github.com/vllm-project/vllm-ascend |
 
 ## ⚠ Reddit r/LocalLLaMA（取得失敗）
 
