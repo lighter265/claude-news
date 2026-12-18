@@ -1,46 +1,60 @@
-# 技術ニュース要約 — 2026-12-18
+# 技術ニュース要約 — 2026-12-19
 
 ## 📌 今日の3行サマリ
 
-- デジタル庁が、政府情報システムを AI で開発する際の指針「AI駆動開発実践ガイドブック」を公表し、はてブで最多の 306 users を集めた。
-- 認証基盤 Keycloak の深刻度 9.6 の脆弱性が HN で最多の 50 ポイントを集め、投稿タイトルはすでに悪用されていると伝えている。
-- 終了予定だった、Gmail で外部のメールアドレスを差出人にする機能について、終了の撤回が報じられた。
+- Google DeepMind で AI の解釈可能性（interpretability）チームを率いていた Neel Nanda 氏が退職を表明し、HN で最多の 112 ポイント・コメント 114 件を集めた。
+- JR東日本の「えきねっと」への不正アクセスで、1万3336人分の JRE ID が漏えいしたと報じられ、JRE ID によるログインなどが停止している。
+- 分散データベース CockroachDB が、今後の新バージョンをクローズドソースにすると公式ブログで発表した。
+
+## GitHub Trending
+
+| # | タイトル | 要約 | URL |
+|---|----------|------|-----|
+| 1 | Gemini API 向けのスキル集「gemini-skills」 — (原文: google-gemini/gemini-skills) | • Google の公式 Organization が公開しているリポジトリである。<br>• Gemini API や SDK、モデル・エージェントとのやり取りに使う「スキル」のライブラリとしている。<br>• README は、学習時点で知識が固定される LLM の弱点を補う狙いを説明している。<br><br>ライブラリや推奨される書き方は日々変わるため、最新の使い方をエージェントに渡す仕組みが各社で整えられつつある。対応するエージェントや導入手順は README で確認したい。 | https://github.com/google-gemini/gemini-skills |
+| 2 | 運転支援をアップグレードする「openpilot」 — (原文: commaai/openpilot) | • comma.ai が開発する、ロボティクス向けの OS と位置付けたプロジェクトである。<br>• 現在は 325 車種以上の運転支援システムを拡張できるとしている。<br>• 車で使うには、対応デバイス「comma four」などが必要と説明している。<br><br>オープンソースの運転支援ソフトとして長く開発が続いているプロジェクトである。公道での利用には各国の法規や安全面の確認が欠かせないため、対応車種と条件は公式ドキュメントで確かめたい。 | https://github.com/commaai/openpilot |
 
 ## Hacker News
 
 | # | タイトル | 要約 | URL |
 |---|----------|------|-----|
-| 1 | Red Hat の Keycloak に深刻度 9.6 の脆弱性、悪用も進行中との投稿 — (原文: 9.6 CVE in RedHat's Keycloak actively being exploited) | • 取得時点の HN で最多の 50 ポイント・コメント 7 件を集めた。<br>• リンク先は脆弱性データベース NVD の CVE-2026-127227 のページである。<br>• 投稿タイトルは、深刻度が 9.6 で、すでに悪用されていると伝えている。<br><br>Keycloak はログインや権限の管理を担う認証基盤であり、侵害された場合の影響は広がりやすい。利用中の場合は、対象バージョンと修正版の有無を公式情報で早めに確認したい。 | https://nvd.nist.gov/vuln/detail/cve-2026-127227 |
-| 2 | 欧州で運営される無料の耐量子認証局「Magnolia」 — (原文: Magnolia, a free post-quantum CA operated in Europe) | • Magnolia の公式ブログの記事で、16 ポイント・コメント 2 件。<br>• 耐量子暗号に対応した認証局（CA）として紹介されている。<br>• 無料で利用でき、欧州で運営されるという。<br><br>量子コンピュータの実用化に備え、証明書の分野でも移行の準備が進んでいる。ブラウザや OS から信頼されているかどうかなど、実用上の条件は公式ブログで確認したい。 | https://blog.magnolia-ca.eu/hello/ |
-| 3 | 米国務省、セキュリティ事案の可能性を受け一部システムを停止 — (原文: US State Dept takes systems offline after potential security incident) | • ロイターの記事で、10 ポイント・コメント 3 件。<br>• 米国務省が一部のシステムをオフラインにしたと報じている。<br>• セキュリティ事案の可能性を受けた措置とされる。<br><br>HN には、米司法省が AI を使ったサイバー攻撃の被害を受けたとする Forbes の記事も投稿されている。両者の関連は raw データからは確認できず、続報を待ちたい。 | https://www.reuters.com/world/us/us-state-department-takes-some-systems-offline-following-potential-security-2026-12-17/ |
-| 4 | Thinking Machines の「Inkling Interaction」 — (原文: Inkling Interaction) | • Thinking Machines の公式サイトに掲載されたニュースで、8 ポイント。<br>• 「Inkling Interaction」という名称の発表である。<br>• 取得時点でコメントは付いていない。<br><br>名称からは AI との対話に関わる内容がうかがえるが、raw データに詳細はない。機能や提供範囲は公式ページで確認したい。 | https://thinkingmachines.ai/news/inkling-interaction/ |
-| 5 | Anthropic と Microsoft は高性能なオープンモデルを止めようとしているのか — (原文: Anthropic and Microsoft Teaming Up to Stop Capable Open Models?) | • ニュースレター「The Pragmatic Engineer」の記事で、5 ポイント・コメント 2 件。<br>• 両社が協力して、高性能なオープンモデルを止めようとしているのかを問うている。<br>• タイトルは疑問形で、断定はしていない。<br><br>オープンモデルの公開をめぐっては、安全性と競争の両面から議論がある。論点の根拠と両社の主張は、記事本文で分けて確認したい。 | https://newsletter.pragmaticengineer.com/p/the-pulse-anthropic-and-microsoft-3ae |
-| 6 | 米送電網の運用者、データセンター需要で来夏の停電を警告 — (原文: US power grid operator warns of blackouts next summer due to datacenters) | • The Register の記事で、3 ポイント。<br>• 米国の送電網運用者が、来年夏に停電が起こる可能性を警告したと報じている。<br>• 要因としてデータセンターの電力需要を挙げている。<br><br>AI 向け設備の拡大が、電力供給の制約と結び付いて語られる場面が増えている。対象となる地域や想定の条件は記事本文で確認したい。 | https://www.theregister.com/on-prem/2026/12/17/us-power-grid-operator-warns-of-rolling-blackouts-next-summer-due-to-datacenter-electricity-demand/5317437 |
-| 7 | Chrome の脆弱性報奨金プログラムが大幅縮小 — (原文: Drastic Cuts to Chrome Vulnerability Reward Program) | • Google のセキュリティ研究者向けサイトの記事で、3 ポイント・コメント 1 件。<br>• 2027 年に向けた Chrome の脆弱性報奨金制度（VRP）の変更を知らせている。<br>• 投稿タイトルは、この変更を「大幅な削減」と表現している。<br><br>報奨金は、外部の研究者が脆弱性を報告する動機の一つになっている。「大幅な削減」は投稿者の表現とみられるため、金額や対象範囲の変更は公式の説明で確認したい。 | https://bughunters.google.com/blog/changes-to-the-chrome-vrp-as-we-enter-2027 |
-| 8 | Rust で Tyr を作る 第 4 回：同期とスケジューリング — (原文: Building Tyr in Rust, part 4: Synchronization and scheduling) | • Collabora のブログの連載記事で、3 ポイント。<br>• Rust による Tyr の開発を扱う連載の第 4 回にあたる。<br>• 今回は同期とスケジューリングを主題としている。<br><br>Tyr は Arm Mali GPU 向けに Rust で書かれている Linux カーネルドライバである。カーネル開発での Rust の使い方を、実例から学べる資料になりそうだ。 | https://www.collabora.com/news-and-blog/blog/2026/12/17/building-tyr-in-rust-part-4-synchronization-and-scheduling/ |
+| 1 | Google で AI 解釈可能性チームを 3 年率いた研究者が退職を表明 — (原文: I resigned from Google today. I ran the AI interpretability team for 3 years) | • Neel Nanda 氏の X への投稿で、取得時点の HN で最多の 112 ポイント・コメント 114 件。<br>• 本人は Google で AI の解釈可能性チームを 3 年間率いていたとしている。<br>• HN には、本人名義とみられる The Guardian の寄稿や、「AI チェルノブイリ」を警告して退職したとする同紙の記事も投稿されている。<br><br>解釈可能性は、AI モデルの内部で何が起きているかを理解しようとする研究分野で、安全性研究の柱の一つである。退職の理由や主張の詳細は、本人の投稿と寄稿で確認したい。 | https://twitter.com/NeelNanda5/status/2134011578966216936 |
+| 2 | RTX 3090 1 枚で Mistral 5 Nano (95B) を毎秒 107.9 トークンで動かす「chonk.cpp」 — (原文: Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B) (chonk.cpp)) | • GitHub で公開されたプロジェクトの Show HN で、73 ポイント・コメント 17 件。<br>• 95B パラメータのモデルを、RTX 3090 1 枚で動かしたとしている。<br>• 生成速度は毎秒 107.9 トークンと示している。<br><br>一世代前の消費者向け GPU で大型モデルを動かす工夫は関心を集めやすい。量子化の方式や精度への影響など、数値の前提条件はリポジトリで確認したい。 | https://github.com/V3sr/chonk.cpp |
+| 3 | CockroachDB の新バージョンはクローズドソースに — (原文: New versions of CockroachDB are going to be closed source) | • Cockroach Labs の公式ブログの記事で、22 ポイント・コメント 9 件。<br>• 今後の新バージョンをクローズドソースにすると伝えている。<br>• 記事の URL には「source-code-protection」とある。<br><br>データベース製品ではライセンス変更が続いており、利用者は移行や継続利用の判断を迫られる場合がある。既存バージョンの扱いや適用時期は公式の説明で確認したい。 | https://www.cockroachlabs.com/blog/source-code-protection/ |
+| 4 | Redis が GitHub での侵害を確認、乗っ取られたアカウントが署名鍵に到達 — (原文: Redis Confirms GitHub Breach: Hijacked Accounts Hit Signing Key) | • knoxcall のブログ記事で、19 ポイント・コメント 3 件。<br>• Redis が GitHub 上での侵害を確認したと伝えている。<br>• 乗っ取られたアカウントがパッケージの署名鍵に影響したとしている。<br><br>署名鍵が関わる場合、配布物の信頼性そのものに影響しうるため、ソフトウェアサプライチェーンの観点で注目される。一次情報は Redis 側の発表で確認し、影響するバージョンや鍵の更新状況を把握したい。 | https://knoxcall.com/blog/article/redis-github-breach-package-signing-key |
+| 5 | Meta のモデル「Muse Glimmer 1.5 30B」が Hugging Face に公開 — (原文: Muse Glimmer 1.5 30B) | • Hugging Face のモデルページで、11 ポイント・コメント 3 件。<br>• 「meta-models」Organization から公開された 30B 規模のモデルである。<br>• Meta の研究ブログによる「Muse Glimmer 1.5」の紹介記事も別に投稿されている。<br><br>重みが公開されたモデルであれば、手元での検証や派生モデル作りに使える可能性がある。ライセンスや性能評価は、モデルカードと公式ブログで確認したい。 | https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B |
+| 6 | GitHub Apps が Actions のワークフローを認証情報として信頼可能に — (原文: GitHub Apps now trust Actions workflows as credentials) | • GitHub 公式の Changelog で、3 ポイント。<br>• GitHub Apps が Actions のワークフローを認証情報として扱えるようになったとしている。<br>• 2026-12-18 付けの更新である。<br><br>長期間有効な秘密鍵を CI に置かずに済む方向の変更とみられ、鍵管理の負担軽減につながる可能性がある。設定方法や信頼条件の指定は Changelog で確認したい。 | https://blog.github.com/changelog/2026-12-18-github-apps-now-trust-actions-workflows-as-credentials/ |
+| 7 | エージェントを介した AI 研究で人間の監督を測る — (原文: Staying in the loop: Measuring human oversight of agent-mediated Al research) | • OpenAI の公式記事で、3 ポイント。<br>• AI エージェントが研究を担う場面での、人間による監督の度合いを測る取り組みを扱っている。<br>• タイトルは「ループにとどまる（Staying in the loop）」としている。<br><br>研究の自動化が進むほど、人間が判断に関われているかをどう確認するかが課題になる。測定の方法と結果は記事本文で確認したい。 | https://openai.com/index/human-oversight-of-ai-research/ |
+| 8 | GL.iNet の修正済み MediaTek ドライバで WPA2/WPA3 を回避する「PiSKuit」 — (原文: PiSKuit: WPA2/WPA3 Bypasses (and More) on GL.iNet's Fixed Mediatek Driver) | • 個人ブログのセキュリティ記事で、3 ポイント。<br>• GL.iNet 製品の MediaTek ドライバで、WPA2/WPA3 を回避できる問題を報告している。<br>• タイトルでは、そのほかの問題も含むとしている。<br><br>無線 LAN の暗号化を回避される場合、同じネットワーク内の通信が危険にさらされうる。対象機種を使っている場合は、ファームウェアの更新状況を確認したい。 | https://subjective.work/blog/piskuit/en.html |
+
+## InfoQ Japan
+
+| # | タイトル | 要約 | URL |
+|---|----------|------|-----|
+| 1 | Amazon EKS、アップグレード後 7 日以内なら Kubernetes のバージョンをロールバック可能に | • InfoQ の Renato Losio 氏による記事。<br>• Amazon EKS に、Kubernetes のバージョンを戻せる新機能が加わったと伝えている。<br>• ロールバックできるのは、アップグレードから 7 日以内としている。<br><br>これまでクラスタのバージョンアップは一方通行で、慎重な事前検証が求められてきた。戻せる範囲や制約を確認したうえで、アップグレード手順に組み込みたい。 | https://www.infoq.com/jp/news/2026/12/eks-version-rollback/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global |
+| 2 | Google が A2UI v0.9 をリリース、フレームワークに依存しない生成 UI | • InfoQ の Daniel Curtis 氏による記事。<br>• Google が A2UI のバージョン 0.9 をリリースしたと伝えている。<br>• 移植可能で、フレームワークに依存しない生成 UI と位置付けている。<br><br>AI エージェントが画面を組み立てて返す「生成 UI」は、各社で仕組み作りが進んでいる分野である。対応するクライアントや仕様の安定度は、記事と公式ドキュメントで確認したい。 | https://www.infoq.com/jp/news/2026/12/google-a2ui-genui/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global |
 
 ## はてなブックマーク (tech)
 
 | # | タイトル | 要約 | URL |
 |---|----------|------|-----|
-| 1 | デジタル庁、「AI駆動開発実践ガイドブック」を公表 | • デジタル庁の発表で、この日最多の 306 users を集めた。<br>• AI を活用した政府情報システム開発の、実践的な指針と位置付けている。<br>• ガイドブック本体の PDF も、別に 190 users を集めている。<br><br>行政機関が AI を使った開発の進め方を文書として示した点が注目されている。政府システム向けの指針だが、民間で社内ルールを作る際の参考にもなりそうだ。 | https://www.digital.go.jp/press/f6c7d91a-85ac-48ce-b5d8-c6dbb2495c79 |
-| 2 | Gmail で外部アドレスを差出人にする機能、終了が撤回に | • ケータイ Watch の記事で、126 users。<br>• Gmail で外部のメールアドレスを差出人にする機能を扱っている。<br>• 予定されていた機能の終了が撤回されたと伝えている。<br><br>独自ドメインなどのアドレスを Gmail から使い分けている利用者に関わる変更である。移行を準備していた場合は、撤回の範囲と今後の方針を確認してから判断したい。 | https://k-tai.watch.impress.co.jp/docs/news/2165702.html |
-| 3 | AI 時代の前後で公開された脆弱性を 2 万件ずつ分析 | • メカニカのスライド資料で、101 users。<br>• AI 時代の前と後に公開された脆弱性を、それぞれ 2 万件ずつ分析している。<br>• URL からは、脆弱性の原因に着目した調査であることがうかがえる。<br><br>AI の普及が脆弱性の傾向にどう影響したかを、件数をそろえて比べる試みである。公開数の変化には報告体制の影響も含まれうるため、分類方法と前提もあわせて確認したい。 | https://www.mechanica-inc.com/slides/20261216-ai-era-vulnerability-causes/ |
-| 4 | アンドパッド、全社セキュリティ組織の設計と配置を解説 | • ANDPAD Tech Blog の記事で、96 users。<br>• 全社のセキュリティ組織をどう設計し、どこに配置するかを扱っている。<br>• タグには「組織」「CSIRT」「設計」などが付いている。<br><br>セキュリティ対策は、技術だけでなく権限や責任の置き方にも左右される。組織の規模や事業内容の違いを踏まえて読むと、自社の体制を見直す材料になりそうだ。 | https://tech.andpad.co.jp/entry/2026/12/17/100000 |
-| 5 | ローカル LLM の入門と現在地（2026 年冬） | • Qiita の記事で、94 users。<br>• ローカル LLM の基礎用語から最近の動向までを 1 本にまとめている。<br>• グラフィックボードの高騰や、自宅環境での実測も取り上げている。<br><br>これから手元の PC で LLM を動かしたい人が、全体像をつかむ入り口になる。実測結果は機材や設定に左右されるため、自分の環境との違いを確かめたい。 | https://qiita.com/aktsmm/items/3e3ae684c67fb701a778 |
-| 6 | ターミナルアプリ「Rex」の使用感を紹介 | • 個人ブログの記事で、93 users。<br>• 「Rex」というターミナルを使い、「最高だった」と評価している。<br>• タグには「mac」「terminal」などが付いている。<br><br>開発者が毎日使う道具だけに、乗り換えの体験談は関心を集めやすい。個人の感想であるため、対応 OS や必要な機能は自分の使い方に照らして確認したい。 | https://tellme.tokyo/post/2026/12/16/rex/ |
-| 7 | 起きたら Claude Code が改善 PR を作っている生活を半年続けた結果 | • kickflow Tech Blog の記事で、80 users。<br>• Claude Code が改善のプルリクエストを自動で作る運用を紹介している。<br>• 半年間続けた経験をもとにしている。<br><br>導入直後の感想ではなく、継続した運用の記録である点が参考になる。取り入れる場合は、レビューの負担や費用とのバランスも確認しておきたい。 | https://tech.kickflow.co.jp/entry/2026/12/17/150256 |
-| 8 | 許可していなくても iPhone のカメラ映像を取得される脆弱性 | • GIGAZINE の記事で、18 users。<br>• カメラへのアクセスを許可していなくても、映像を取得される脆弱性が見つかったと伝えている。<br>• URL によると、識別番号は CVE-2026-86990 である。<br><br>利用者が設定した権限を回避されるため、プライバシーへの影響が懸念される。対象となる iOS のバージョンと修正状況を確認し、更新があれば早めに適用したい。 | https://gigazine.net/news/20261217-cve-2026-86990-camera-permission-bypass-ios/ |
+| 1 | 2026 年のローカル LLM まとめ | • 「きしだのHatena」の記事で、この日最多の 238 users を集めた。<br>• 2026 年のローカル LLM の動向を 1 年分振り返っている。<br>• タグには「コーディング」「価格」なども付いている。<br><br>手元の PC で動かせるモデルの性能や、機材の価格は 1 年で大きく変わった。年末に全体像をつかむ資料として読まれているようだ。 | https://nowokay.hatenablog.com/entry/2026/12/18/030822 |
+| 2 | Yahoo! JAPAN ID 新規登録時の LINE 連携は「必須ではない」、LINEヤフーが告知を修正 | • ITmedia NEWS の記事で、155 users。<br>• 新規登録時の LINE アカウント連携について、LINEヤフーが告知を修正したと伝えている。<br>• 連携は「必須ではない」と説明が改められたという。<br><br>タグには「これはひどい」も付いており、当初の告知への反発がうかがえる。新規登録の手順や連携の扱いは公式の案内で確認したい。 | https://www.itmedia.co.jp/news/article/2612/18/2000004184/ |
+| 3 | 住所を持たずに配送できる、個人情報を手放す設計 | • Zenn の記事で、はてブでも 148 users を集めた。<br>• サービス側が利用者の住所を保持せずに、配送を実現する設計を扱っている。<br>• タグには「設計」「セキュリティ」「EC」などが付いている。<br><br>保持するデータを減らせば、漏えい時の被害や管理の負担を抑えやすくなる。個人情報の漏えいが相次ぐなか、設計段階で持たない選択肢として参考になりそうだ。 | https://zenn.dev/pandanoir/articles/payment-token-official-name |
+| 4 | 「えきねっと」に不正アクセス、1万3336人分の JRE ID が漏えい | • INTERNET Watch の記事で、143 users。<br>• JR東日本の「えきねっと」への不正アクセスで、1万3336人分の JRE ID が漏えいしたと伝えている。<br>• JRE ID によるログインや一部機能が停止中だという。<br><br>多くの人が使う鉄道予約サービスに関わるため、影響は広い。利用者は公式の案内を確認し、同じパスワードを他のサービスで使い回している場合は変更しておきたい。 | https://internet.watch.impress.co.jp/docs/news/2166125.html |
+| 5 | 1Password の自動入力機能に情報漏えいのおそれ、設定の確認を | • ASCII.jp の記事で、133 users。<br>• パスワード管理ツール 1Password の自動入力機能に、情報漏えいのおそれがあると伝えている。<br>• タグには「AI」「ブラウザ」「設定」などが付いている。<br><br>自動入力は便利な反面、意図しないページで情報が入力される危険と隣り合わせである。記事の案内に沿って、自分の設定を見直しておきたい。 | https://ascii.jp/elem/000/004/462/4462158/ |
+| 6 | 相次ぐサイバー攻撃を受け、年末年始にサービスを「計画停止」する動きが広がる | • ITmedia NEWS の記事で、130 users。<br>• 年末年始にサービスをあえて止める企業が増えていると伝えている。<br>• 背景として、相次ぐサイバー攻撃を挙げている。<br><br>休暇中は監視や対応の人手が減り、攻撃を受けた際の被害が広がりやすい。利用者側も、年末年始の停止予定を事前に確認しておくと安心だ。 | https://www.itmedia.co.jp/news/article/2612/18/2000004180/ |
+| 7 | AI 時代でも学び続ける | • note の記事で、129 users。<br>• AI が普及した時代に、エンジニアが学び続ける意味を扱っている。<br>• タグには「学習」「考え方」「仕事」などが付いている。<br><br>AI に任せられる作業が増えるなか、何を自分で身につけるべきかは多くの開発者の関心事である。Zenn でも同じテーマの記事が読まれている。 | https://note.com/suthio/n/n0d5f1fd7ea09 |
+| 8 | 30 分でわかる『データ指向アプリケーションデザイン』第 2 版 | • xerial.org のスライド資料で、103 users。<br>• 書籍『データ指向アプリケーションデザイン』第 2 版の内容を 30 分で紹介している。<br>• 2026-12-17 の発表資料とみられる。<br><br>同書はデータベースや分散システムの設計を学ぶ定番書として知られる。全体像を先につかんでから本編を読む際の手引きになりそうだ。 | https://xerial.org/slides/2026-12-17-ddia2-in-30min/ |
 
 ## Zenn
 
 | # | タイトル | 要約 | URL |
 |---|----------|------|-----|
-| 1 | 住所を持たずに配送できる、個人情報を手放す設計 | • 今回掲載した Zenn 記事の中で最多の 37 いいね。<br>• サービス側が利用者の住所を保持せずに、配送を実現する設計を扱っている。<br>• 個人情報を「手放せる」ものとして捉えている。<br><br>保持するデータを減らせば、漏えい時の被害や管理の負担を抑えやすくなる。必要となる外部サービスや適用の条件は記事本文で確認したい。 | https://zenn.dev/pandanoir/articles/payment-token-official-name |
-| 2 | 『エンジニアのための自己管理入門』の紹介 | • レバテックの記事で、25 いいね。<br>• 書籍『エンジニアのための自己管理入門』を取り上げている。<br>• 「いつか燃え尽きてしまうあなたのための一冊」と紹介している。<br><br>技術の変化が速いなか、長く働き続けるための自己管理にも関心が向いている。仕事の進め方や休み方を見直すきっかけになりそうだ。 | https://zenn.dev/levtech/articles/for-you-who-will-burn-out-someday |
-| 3 | 平成 13 年生まれの筆者が、赤ちゃんの頃に ChatGPT を作るなら | • 20 いいねを集めた記事。<br>• 筆者が生まれた平成 13 年（2001 年）ごろに ChatGPT を作るなら、という仮定を扱っている。<br>• tech カテゴリの記事である。<br><br>当時の技術という制約を置くことで、現在の LLM を支える要素が見えやすくなる。想定の置き方や検討の内容は記事本文で確認したい。 | https://zenn.dev/bocek/articles/037e2b8c79b53c |
-| 4 | GitHub の新機能「PR artifacts」を試す | • 18 いいねを集めた記事。<br>• GitHub の新機能である PR artifacts を取り上げている。<br>• 実際にさまざまな使い方を試した結果をまとめている。<br><br>プルリクエストに関わる機能であり、レビューの進め方に影響する可能性がある。提供範囲や制限は変わりうるため、公式ドキュメントとあわせて確認したい。 | https://zenn.dev/peoplex_blog/articles/github-pr-artifacts |
-| 5 | AI エージェントに任せる前に考えていること | • 17 いいねを集めた、idea カテゴリの記事。<br>• 疲れを知らない AI エージェントに置いていかれないための考え方を扱っている。<br>• 作業を任せる前の段階に焦点を当てている。<br><br>エージェントの作業量が増えるほど、人が目的や判断基準を整理しておく重要性は高まる。筆者の具体的な観点は記事本文で確認したい。 | https://zenn.dev/mkj/articles/dc7444d3bfb33e |
-| 6 | 自作 RDB で学ぶストレージ管理 | • 15 いいねを集めた記事。<br>• リレーショナルデータベースを自作しながら学ぶ内容である。<br>• 今回はストレージ管理を主題としている。<br><br>データの置き方や読み書きの仕組みを知ると、性能の問題を考える際の助けになる。普段使うデータベースの内部を理解したい人に向く題材である。 | https://zenn.dev/sumasate_tec/articles/learn-rdb-storage-management |
-| 7 | 2026 年に使った Go 周りの技術スタック | • 13 いいねを集めた記事。<br>• 筆者が今年使った Go 関連の技術をまとめている。<br>• tech カテゴリの記事である。<br><br>実際に使われた構成の例として、ライブラリやツールを選ぶ際の参考になる。用途やチームの条件によって適した選択は異なるため、選定の理由もあわせて読みたい。 | https://zenn.dev/aqyuki/articles/2026-go-tech-stack |
-| 8 | HCP Terraform のインシデントから振り返る備え | • AI Shift の記事で、12 いいね。<br>• HCP Terraform で起きたインシデントを受けた振り返りである。<br>• やっておいて良かったことと、やっておけば良かったことを整理している。<br><br>インフラ管理を外部サービスに頼る場合、そのサービス側の問題も想定しておく必要がある。同じサービスの利用者は、影響の有無と自社の備えを点検する材料にしたい。 | https://zenn.dev/aishift/articles/4cca1dab7c3ee6 |
+| 1 | 週明けに出勤したら CI の LLM 料金が 15 万円に | • TimeTree の記事で、今回掲載した Zenn 記事の中で最多の 132 いいね。<br>• CI で動かしていた LLM の料金が、週末のうちに 15 万円まで膨らんだ経験を扱っている。<br>• URL からは、週末に処理がループしたことが原因とうかがえる。<br><br>LLM を自動処理に組み込むと、不具合がそのまま費用に跳ね返る。利用上限の設定や異常検知など、事前の備えを見直すきっかけになりそうだ。 | https://zenn.dev/timetree/articles/ci-llm-cost-weekend-loop |
+| 2 | E2E テストを AI に丸投げする前の整備 | • レバテックの記事で、73 いいね。<br>• E2E テストを AI に任せる前に、整えておくべきことを扱っている。<br>• 「丸投げ」の前段階に焦点を当てている。<br><br>AI にテストを書かせても、環境やデータが整っていなければ安定しない。導入前の準備として何が必要かを考える材料になる。 | https://zenn.dev/levtech/articles/c022b2c9d5c019 |
+| 3 | AI 駆動開発の認知負荷を下げるための工夫 | • 個人の記事で、43 いいね。はてブでも 30 users を集めた。<br>• AI を使った開発で増える認知負荷を、どう下げているかを紹介している。<br>• 筆者自身が実践している工夫をまとめている。<br><br>AI が生成するコードや情報の量が増えるほど、人が確認する負担は大きくなる。Hacobu の記事など、同じテーマの投稿が相次いでいる。 | https://zenn.dev/choimake/articles/ai-dev-cognitive-load-tips |
+| 4 | 大規模言語モデル「Noetra-226B-A20」の開発：事後学習と生成の高速化 | • Noetra の技術ブログで、36 いいね。<br>• 自社開発の大規模言語モデル「Noetra-226B-A20」を扱っている。<br>• 事後学習と、生成の高速化に焦点を当てている。<br><br>同じブログでは、事前学習と長いコンテキストへの対応を扱った「Noetra-110B」の記事も公開されている。国内でのモデル開発の工程を知る資料になりそうだ。 | https://zenn.dev/noetra_techblog/articles/090c0938ed32b7 |
+| 5 | 自作 RDB で学ぶストレージ管理 | • 個人の記事で、34 いいね。<br>• リレーショナルデータベースを自作しながら、ストレージ管理を学ぶ内容である。<br>• データの格納方法など、DB の内部構造に踏み込んでいる。<br><br>普段は意識しない DB の内部も、手を動かして作ると理解しやすい。性能問題の原因を考える際の土台にもなりそうだ。 | https://zenn.dev/sumasate_tec/articles/learn-rdb-storage-management |
+| 6 | GitHub の新機能「PR artifacts」を試す | • 個人の記事で、30 いいね。<br>• GitHub の新機能である PR artifacts を、いろいろ試した内容である。<br>• 実際に動かした結果をもとにしている。<br><br>プルリクエストまわりの新機能は、レビューの進め方に影響しうる。公式ドキュメントとあわせて読むと、使いどころをつかみやすい。 | https://zenn.dev/peoplex_blog/articles/github-pr-artifacts |
+| 7 | AI 時代にエンジニアは何を勉強すべきか、ジュニアの目線から | • 個人の記事で、30 いいね。<br>• AI 時代にエンジニアが何を学ぶべきかを論じている。<br>• 経験の浅いジュニアの立場から語っている。<br><br>はてブでも「AI 時代でも学び続ける」が読まれており、学び方への関心は高い。経験年数によって見え方が違う点も含めて読みたい。 | https://zenn.dev/satto_workspace/articles/fb42320d69f5d6 |
+| 8 | Cloudflare 公式 MCP サーバーを Claude につなぎ、不正アクセス調査を一度の質問で | • 個人の記事で、29 いいね。<br>• Cloudflare 公式の MCP サーバーを Claude に接続している。<br>• 不正アクセスの調査を、一度の質問で済ませる使い方を紹介している。<br><br>ログの確認や集計を AI に任せれば、調査の初動を早められる可能性がある。一方で、権限の範囲や結果の検証は人が確認しておきたい。 | https://zenn.dev/nanasess/articles/cloudflare-mcp-claude |
