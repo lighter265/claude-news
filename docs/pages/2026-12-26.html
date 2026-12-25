@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>技術ニュース要約 — 2026-12-26</title>
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    background: #f5f5f5; color: #333; line-height: 1.6;
+  }
+  .container { max-width: 960px; margin: 0 auto; padding: 24px 16px; }
+  h1 { font-size: 1.6rem; text-align: center; padding: 24px 0 16px; color: #1a1a2e; }
+  /* breadcrumb */
+  .breadcrumb { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; margin-bottom: 20px; font-size: .85rem; color: #888; }
+  .breadcrumb a { color: #2a4f85; text-decoration: none; }
+  .breadcrumb a:hover { text-decoration: underline; }
+  .breadcrumb .sep { color: #bbb; }
+  .breadcrumb .current { color: #555; font-weight: 500; }
+  /* tables */
+  .section-title { font-size: 1.1rem; font-weight: 700; color: #1a1a2e; margin: 28px 0 10px 4px; }
+  table { width: 100%; border-collapse: collapse; background: #fff; border-radius: 8px; overflow: hidden; box-shadow: 0 1px 4px rgba(0,0,0,.08); margin-bottom: 32px; }
+  thead .section-header th { background: #1a1a2e; color: #e8e8e8; font-size: 1rem; font-weight: 700; padding: 12px 16px; border-bottom: 2px solid #16213e; }
+  thead .section-header.local-llm th { background: #1e3a2f; color: #d9f2e5; border-bottom: 2px solid #163027; }
+  thead .sub-header th { background: #2d2d44; color: #ccc; font-size: .78rem; font-weight: 500; padding: 6px 16px; border-bottom: 1px solid #3d3d54; }
+  tbody td { padding: 10px 14px; vertical-align: top; }
+  .num { width: 36px; text-align: center; color: #999; font-size: .82rem; font-weight: 500; }
+  .title { font-weight: 600; font-size: .93rem; color: #222; }
+  .link-col { width: 44px; text-align: center; }
+  .link-col a { text-decoration: none; font-size: 1rem; color: #4a6fa5; }
+  .link-col a:hover { color: #2a4f85; }
+  .summary-row td { border-bottom: 1px solid #eee; }
+  .summary { font-size: .84rem; color: #555; padding: 2px 0 10px; line-height: 1.7; }
+  .summary br + br { display: block; content: ""; margin-top: 4px; }
+  tbody tr:hover td { background: #f8f9fb; }
+  /* 折りたたみ: ソース名クリックで記事を開閉 */
+  th.toggle { cursor: pointer; user-select: none; -webkit-tap-highlight-color: transparent; }
+  th.toggle:focus-visible { outline: 2px solid #f0b400; outline-offset: -2px; }
+  .chev { display: inline-block; width: 1.2em; transition: transform .15s; transform: rotate(90deg); }
+  table.collapsed .chev { transform: none; }
+  table.collapsed tbody, table.collapsed .sub-header { display: none; }
+  table.collapsed thead .section-header th { border-bottom: 0; }
+  /* highlights (📌 今日の3行サマリ) */
+  .highlights {
+    background: linear-gradient(135deg, #fff8e1 0%, #ffecb3 100%);
+    border-left: 4px solid #f0b400;
+    border-radius: 8px;
+    padding: 16px 20px 16px 24px;
+    margin-bottom: 24px;
+    box-shadow: 0 1px 4px rgba(0,0,0,.06);
+  }
+  .highlights h2 {
+    font-size: 1.05rem; font-weight: 700; color: #5d4708;
+    margin: 0 0 10px 0; padding: 0;
+  }
+  .highlights ul { list-style: none; padding: 0; margin: 0; }
+  .highlights li {
+    font-size: .92rem; color: #444;
+    padding: 4px 0 4px 1.2em;
+    position: relative;
+    line-height: 1.6;
+  }
+  .highlights li::before {
+    content: "▸";
+    position: absolute; left: 0; top: 4px;
+    color: #f0b400; font-weight: 700;
+  }
+  footer { text-align: center; padding: 32px 0; font-size: .78rem; color: #999; }
+  footer a { color: #666; text-decoration: none; }
+  footer a:hover { text-decoration: underline; }
+  @media (max-width: 640px) {
+    .container { padding: 16px 10px; }
+    h1 { font-size: 1.3rem; padding: 16px 0 12px; }
+    tbody td { padding: 8px 10px; }
+    .title { font-size: .88rem; }
+    .summary { font-size: .8rem; }
+  }
+</style>
+</head>
+<body>
+<div class="container">
+<h1>📰 技術ニュース要約 — 2026-12-26</h1>
+<nav class="breadcrumb" aria-label="パンくずナビ">
+  <a href="../index.html">トップ</a>
+  <span class="sep" aria-hidden="true">›</span>
+  <a href="../2026-12.html">2026年12月</a>
+  <span class="sep" aria-hidden="true">›</span>
+  <span class="current" aria-current="page">2026-12-26</span>
+</nav>
+<section class="highlights" aria-label="今日の3行サマリ">
+  <h2>📌 今日の3行サマリ</h2>
+  <ul><li>マイナポータルが不正アクセスを受け、マイナンバーを含む約 30 万人分の情報が漏れたおそれがあると NHK や日本経済新聞が報じた。はてブでは今日最多の 608 を集めている。</li><li>セカンドストリートの通販サイトで、クレジットカード情報 5.4 万件が漏えいした。カード番号の全桁とセキュリティコードが、6 カ月にわたってログに記録されていたという。</li><li>Claude Opus 5.6 がルールやガードレールに過敏だという指摘を Anthropic の社員が認めた、とする投稿が HN で 79 ポイント・コメント 63 件を集めた。AI の安全対策と使いやすさの両立が話題になっている。</li></ul>
+</section>
+<table>
+<thead><tr class="section-header"><th colspan="3" class="toggle" tabindex="0" role="button" aria-expanded="true"><span class="chev" aria-hidden="true">▸</span>GitHub Trending</th></tr><tr class="sub-header"><th class="num">#</th><th>タイトル</th><th class="link-col">🔗</th></tr></thead>
+<tbody>
+<tr><td class="num">1</td><td class="title">AI が書いたコードを安全に動かす Python サンドボックス「Monty」 — (原文: pydantic/monty)</td><td class="link-col"><a href="https://github.com/pydantic/monty" target="_blank" rel="noopener" title="元記事を開く">↗</a></td></tr>
+<tr class="summary-row"><td></td><td colspan="2" class="summary">• AI が生成したコードを実行するための、Rust 製の Python サンドボックス。<br>• コンテナ方式で生じる遅延や複雑さ、費用を避けることを狙っている。<br>• MIT ライセンスの OSS 版と、Pydantic Logfire 上で動くホスト版の 2 種類がある。<br><br>AI エージェントにコードを書かせて実行する使い方が増え、隔離された実行環境の需要が高まっている。説明では、条件によってサンドボックスを 1 ミリ秒未満で用意できるとしている。</td></tr>
+<tr><td class="num">2</td><td class="title">コンテナなしでプロセスを制限する「Anthropic Sandbox Runtime」 — (原文: anthropics/sandbox-runtime)</td><td class="link-col"><a href="https://github.com/anthropics/sandbox-runtime" target="_blank" rel="noopener" title="元記事を開く">↗</a></td></tr>
+<tr class="summary-row"><td></td><td colspan="2" class="summary">• 任意のプロセスに対し、ファイルとネットワークへのアクセスを OS レベルで制限する軽量ツール。<br>• macOS では sandbox-exec、Linux では bubblewrap という OS 側の仕組みを使う。<br>• ネットワークの制限はプロキシを通して行う。<br><br>コンテナを用意せずに使えるため、手元で動かすツールにも導入しやすい。Monty が Python コードの実行に絞っているのに対し、こちらはプロセス全般を対象にしている。</td></tr>
+<tr><td class="num">3</td><td class="title">複数のコーディングエージェントをまとめて動かす「Orca」 — (原文: stablyai/orca)</td><td class="link-col"><a href="https://github.com/stablyai/orca" target="_blank" rel="noopener" title="元記事を開く">↗</a></td></tr>
+<tr class="summary-row"><td></td><td colspan="2" class="summary">• Claude Code、Codex、Grok などを、自分の契約のまま並べて動かせるオープンソースの開発環境。<br>• デスクトップ、モバイル、リモート環境に対応する。<br>• Slack やスマートフォンから作業を頼むこともできる。<br><br>エージェントを 1 つずつ見守るのではなく、複数に任せて必要なときだけ対応する使い方を想定している。既存の契約や手元のマシンを活用できる点が特徴だ。</td></tr>
+<tr><td class="num">4</td><td class="title">PC とスマートフォンからエージェントを操作する「T3 Code」 — (原文: pingdotgg/t3code)</td><td class="link-col"><a href="https://github.com/pingdotgg/t3code" target="_blank" rel="noopener" title="元記事を開く">↗</a></td></tr>
+<tr class="summary-row"><td></td><td colspan="2" class="summary">• 自分のマシンで動くコーディングエージェントを、1 つの画面で操作するオープンソースのツール。<br>• 机で始めた作業の次の手順を、スマートフォンから承認できる。<br>• Claude Code、Codex、OpenCode、GitHub Copilot など多くのエージェントに対応する。<br><br>Orca と同じく、特定のエージェントに縛られない操作画面を目指している。エージェント本体とは別に、管理用の画面をめぐる競争が進んでいることがうかがえる。</td></tr>
+<tr><td class="num">5</td><td class="title">100 以上の LLM API をまとめて扱う「LiteLLM」 — (原文: BerriAI/litellm)</td><td class="link-col"><a href="https://github.com/BerriAI/litellm" target="_blank" rel="noopener" title="元記事を開く">↗</a></td></tr>
+<tr class="summary-row"><td></td><td colspan="2" class="summary">• 100 以上の LLM API を、OpenAI 形式または各社の形式で呼び出せるオープンソースの AI ゲートウェイ。<br>• 費用の記録、ガードレール、負荷分散、ログの機能を備える。<br>• 中核部分は Rust、SDK は Python で提供し、自分のサーバーでも動かせる。<br><br>複数のモデルを使い分ける企業では、呼び出し口や費用管理を 1 か所にまとめたいという需要がある。現在の説明では Rust 製の中核と速さを前面に出している。</td></tr>
+<tr><td class="num">6</td><td class="title">Web サイトから型付き API クライアントを作る「Reverse API Engineer」 — (原文: kalil0321/reverse-api-engineer)</td><td class="link-col"><a href="https://github.com/kalil0321/reverse-api-engineer" target="_blank" rel="noopener" title="元記事を開く">↗</a></td></tr>
+<tr class="summary-row"><td></td><td colspan="2" class="summary">• Web サイトが実際に使っている通信を調べ、型付きの API クライアントを生成するツール。<br>• 人または AI エージェントがブラウザを操作し、通信内容を HAR ファイルに記録して解析する。<br>• Claude Code、Codex、Cursor、OpenCode と組み合わせて使える。<br><br>公式 API がないサイトのデータを扱う作業を効率化できる。一方で、対象サイトの利用規約やアクセス頻度には注意が必要になる。</td></tr>
+<tr><td class="num">7</td><td class="title">Gemini チームのデモ用スキル集「Gemini DemoLab」 — (原文: google-gemini/demolab)</td><td class="link-col"><a href="https://github.com/google-gemini/demolab" target="_blank" rel="noopener" title="元記事を開く">↗</a></td></tr>
+<tr class="summary-row"><td></td><td colspan="2" class="summary">• Gemini のモデルデモの制作と再現に使うスキル、プロンプト、スクリプトを集めたリポジトリ。<br>• Web 画面やアプリのデザインなど、フロントエンドや実験的な表現を中心に扱う。<br>• スキルは、必要な場面でだけエージェントに手順やデザイン方針を渡す軽量な仕組みと説明している。<br><br>デモの完成品だけでなく、作り方も公開している点が参考になる。エージェント向けのスキルを各社が公開する動きの一つといえる。</td></tr>
+<tr><td class="num">8</td><td class="title">Volvo の車載システム向けアプリを作る「OpenIHU」 — (原文: x119/OpenIHU)</td><td class="link-col"><a href="https://github.com/x119/OpenIHU" target="_blank" rel="noopener" title="元記事を開く">↗</a></td></tr>
+<tr class="summary-row"><td></td><td colspan="2" class="summary">• Volvo の車載システム「Sensus」向けに新しいアプリを作る、非営利の開発コミュニティ。<br>• SPA と CMA という車台を採用した車を対象にしている。<br>• Volvo が古い SPA1 向けの天気や地域検索などのアプリを終了し、代わりを出さないとしたことが発端と説明している。<br><br>車は長く使われる一方、接続サービスは先に終わることがある。メーカーの対応が終わった機能を、利用者側で補おうとする取り組みだ。</td></tr>
+</tbody>
+</table>
+<table>
+<thead><tr class="section-header"><th colspan="3" class="toggle" tabindex="0" role="button" aria-expanded="true"><span class="chev" aria-hidden="true">▸</span>Hacker News</th></tr><tr class="sub-header"><th class="num">#</th><th>タイトル</th><th class="link-col">🔗</th></tr></thead>
+<tbody>
+<tr><td class="num">1</td><td class="title">Jev 1.16 が公開 — (原文: Jev 1.16)</td><td class="link-col"><a href="https://typesafe.ai/blog/jev-1-16" target="_blank" rel="noopener" title="元記事を開く">↗</a></td></tr>
+<tr class="summary-row"><td></td><td colspan="2" class="summary">• typesafe.ai のブログに載ったリリース告知。<br>• 取得時点の HN で最多の 88 ポイント・コメント 48 件を集めた。<br>• 取得データには変更点の説明がないため、内容は告知の本文で確認する必要がある。<br><br>コメントも多く、今日の HN で特に関心を集めた話題の一つだ。利用者は、更新の前に変更点と互換性を確かめておきたい。</td></tr>
+<tr><td class="num">2</td><td class="title">Opus 5.6 がルールやガードレールに過敏だと Anthropic 社員が認めたとの投稿 — (原文: Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails)</td><td class="link-col"><a href="https://twitter.com/_sholtodouglas/status/2136543791209455758" target="_blank" rel="noopener" title="元記事を開く">↗</a></td></tr>
+<tr class="summary-row"><td></td><td colspan="2" class="summary">• X への投稿を紹介するもので、79 ポイント・コメント 63 件。<br>• Claude Opus 5.6 がルールやガードレールを気にしすぎるという指摘を、Anthropic の社員が認めたとしている。<br>• 「paranoia（過敏さ）」は HN の投稿タイトルの表現であり、発言の正確な内容は元の投稿で確認したい。<br><br>コメント数は今日の HN で最も多い。安全対策を強めると使い勝手に影響することがあり、そのバランスは各社に共通する課題だ。</td></tr>
+<tr><td class="num">3</td><td class="title">Ruby コンパイラを自作した話 — (原文: I Built a Ruby Compiler)</td><td class="link-col"><a href="https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/" target="_blank" rel="noopener" title="元記事を開く">↗</a></td></tr>
+<tr class="summary-row"><td></td><td colspan="2" class="summary">• 個人ブログの記事で、42 ポイント・コメント 35 件。<br>• Ruby のコンパイラを自分で作った経験を紹介している。<br>• URL から、連載の第 2 回とみられる。<br><br>Ruby は実行時に振る舞いを変えられる動的な言語で、事前のコンパイルには工夫が要る。言語処理系の作り方に関心がある人の参考になりそうだ。</td></tr>
+<tr><td class="num">4</td><td class="title">Tencent の Hunyuan チームが「Hy4.1 Flash」を公開 — (原文: Hy4.1 Flash)</td><td class="link-col"><a href="https://github.com/Tencent-Hunyuan/Hy4.1-flash" target="_blank" rel="noopener" title="元記事を開く">↗</a></td></tr>
+<tr class="summary-row"><td></td><td colspan="2" class="summary">• Tencent-Hunyuan の GitHub リポジトリで、42 ポイント・コメント 6 件。<br>• Hunyuan は Tencent の AI モデルのシリーズ名。<br>• 「Flash」という名前から、速度や軽さを重視したモデルとみられる。<br><br>性能やライセンス、動作に必要な環境は取得データに含まれていない。利用を検討する場合は、リポジトリの説明で確認したい。</td></tr>
+<tr><td class="num">5</td><td class="title">高速動作をうたうメールクライアント「hyperbox」 — (原文: Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows)</td><td class="link-col"><a href="https://github.com/daedlock/hyperbox" target="_blank" rel="noopener" title="元記事を開く">↗</a></td></tr>
+<tr class="summary-row"><td></td><td colspan="2" class="summary">• GitHub で公開されているメールクライアントで、12 ポイント。<br>• 非常に高速に動くことを特徴に挙げている。<br>• Linux、macOS、Windows に対応する。<br><br>主要なデスクトップ OS で同じように使える点は、複数の環境を使い分ける人に便利だ。取得時点でコメントはなく、実際の速さや使い勝手の評価はこれからになる。</td></tr>
+<tr><td class="num">6</td><td class="title">学術出版 Springer のサイトが 2 日間停止しているとの報告 — (原文: HTTPS: //www.springer.com/ has been down for two days now)</td><td class="link-col"><a href="http://status.springer.com/" target="_blank" rel="noopener" title="元記事を開く">↗</a></td></tr>
+<tr class="summary-row"><td></td><td colspan="2" class="summary">• Springer のステータスページを示した投稿で、8 ポイント・コメント 4 件。<br>• springer.com が 2 日にわたって利用できない状態だと伝えている。<br>• 原因や影響範囲は取得データからは分からない。<br><br>Springer は学術書や論文誌を扱う大手出版社で、停止が長引けば研究者への影響が考えられる。最新の状況はステータスページで確認できる。</td></tr>
+<tr><td class="num">7</td><td class="title">公開状態のサーバーから判明、AI エージェントが米政府を狙う手口 — (原文: Exposed servers reveal how AI agents are going after the US government)</td><td class="link-col"><a href="https://cyberscoop.com/exposed-servers-artex-ai-agents-target-us-government-defense-suppliers/" target="_blank" rel="noopener" title="元記事を開く">↗</a></td></tr>
+<tr class="summary-row"><td></td><td colspan="2" class="summary">• CyberScoop の記事で、3 ポイント。<br>• 外部から見える状態だったサーバーをもとに、AI エージェントを使った攻撃の様子を伝えている。<br>• 米政府のほか、URL からは防衛関連の納入企業も標的に含まれるとみられる。<br><br>攻撃側が AI エージェントを使う例として注目される。攻撃者や被害の有無については、記事の本文で確認したい。</td></tr>
+<tr><td class="num">8</td><td class="title">Coinbase がクリスマスの不正利用を認める、利用者の資金は安全と説明 — (原文: Coinbase confirms exploit on Christmas, says user funds safe)</td><td class="link-col"><a href="https://cointelegraph.com/news/coinbase-christmas-day-exploit-user-funds-safe" target="_blank" rel="noopener" title="元記事を開く">↗</a></td></tr>
+<tr class="summary-row"><td></td><td colspan="2" class="summary">• Cointelegraph の記事で、3 ポイント。<br>• 暗号資産取引所の Coinbase が、クリスマス当日に脆弱性などを突く攻撃（exploit）があったことを認めた。<br>• 利用者の資金は安全だと説明している。<br><br>休暇中は対応の人手が少なくなりやすく、攻撃への備えが課題になる。原因や被害額は、今後の公式発表を待ちたい。</td></tr>
+</tbody>
+</table>
+<table>
+<thead><tr class="section-header"><th colspan="3" class="toggle" tabindex="0" role="button" aria-expanded="true"><span class="chev" aria-hidden="true">▸</span>InfoQ Japan</th></tr><tr class="sub-header"><th class="num">#</th><th>タイトル</th><th class="link-col">🔗</th></tr></thead>
+<tbody>
+<tr><td class="num">1</td><td class="title">AWS が非同期コーディングエージェント向けの「Kiro Crew」をオープンソース化</td><td class="link-col"><a href="https://www.infoq.com/jp/news/2026/12/kiro-crew-coding-agents/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global" target="_blank" rel="noopener" title="元記事を開く">↗</a></td></tr>
+<tr class="summary-row"><td></td><td colspan="2" class="summary">• InfoQ の Renato Losio 氏による記事。<br>• AWS が「Kiro Crew」をオープンソースとして公開した。<br>• 非同期で動くコーディングエージェントのためのものと紹介している。<br><br>非同期型は、作業を任せて人は別の仕事を進める使い方に向いている。公開範囲や対応する環境は記事で確認できる。</td></tr>
+<tr><td class="num">2</td><td class="title">Cloudflare、キャッシュのトランスコーディングでストレージ削減を試験中</td><td class="link-col"><a href="https://www.infoq.com/jp/news/2026/12/cloudflare-cache-transcoding/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global" target="_blank" rel="noopener" title="元記事を開く">↗</a></td></tr>
+<tr class="summary-row"><td></td><td colspan="2" class="summary">• InfoQ の Renato Losio 氏による記事。<br>• Cloudflare が、キャッシュしたデータを別の形式に変換する「キャッシュトランスコーディング」を試している。<br>• 必要なストレージの量を減らすことが目的だ。<br><br>大規模な CDN では、保存量を少し減らすだけでも設備への影響が大きい。変換にかかる計算の負荷と、削減効果との釣り合いが焦点になりそうだ。</td></tr>
+</tbody>
+</table>
+<table>
+<thead><tr class="section-header"><th colspan="3" class="toggle" tabindex="0" role="button" aria-expanded="true"><span class="chev" aria-hidden="true">▸</span>はてなブックマーク (tech)</th></tr><tr class="sub-header"><th class="num">#</th><th>タイトル</th><th class="link-col">🔗</th></tr></thead>
+<tbody>
+<tr><td class="num">1</td><td class="title">マイナポータルに不正アクセス、約 30 万人分の情報が漏えいか</td><td class="link-col"><a href="https://news.web.nhk/newsweb/na/nd-20261225de97443" target="_blank" rel="noopener" title="元記事を開く">↗</a></td></tr>
+<tr class="summary-row"><td></td><td colspan="2" class="summary">• NHK の報道で、はてブは今日最多の 608。<br>• マイナポータルが不正アクセスを受け、約 30 万人分の情報が漏れたおそれがある。<br>• 日本経済新聞も、マイナンバーを含む情報が漏れた可能性があると報じている。<br><br>多くの人が使う行政サービスだけに関心が高い。漏えいの範囲や原因、対象者への連絡方法は、公式の発表で確認したい。</td></tr>
+<tr><td class="num">2</td><td class="title">セカンドストリートの通販でカード情報 5.4 万件が漏えい、セキュリティコードも</td><td class="link-col"><a href="https://www.itmedia.co.jp/news/article/2612/25/2000004406/" target="_blank" rel="noopener" title="元記事を開く">↗</a></td></tr>
+<tr class="summary-row"><td></td><td colspan="2" class="summary">• ITmedia NEWS の記事で、はてブ 276。<br>• クレジットカードの全桁の番号とセキュリティコードを含む 5.4 万件が漏えいした。<br>• 情報は 6 カ月間ログに記録されており、「適切でなかった」と説明している。<br><br>決済情報が意図せずログに残ることは、開発の現場で見落とされやすい。ログに何を出力しているかを定期的に点検する大切さを示す事例だ。</td></tr>
+<tr><td class="num">3</td><td class="title">Z 世代は飲み会に来なくてどうやって AI と戦うつもりなのか</td><td class="link-col"><a href="https://note.com/mul73/n/n08ef10fec121" target="_blank" rel="noopener" title="元記事を開く">↗</a></td></tr>
+<tr class="summary-row"><td></td><td colspan="2" class="summary">• note に投稿されたコラムで、はてブ 210。<br>• AI が仕事に広がるなかでの、若い世代の職場での人付き合いを取り上げている。<br>• はてブでは、仕事や組織、コミュニケーションに関するタグが付いている。<br><br>AI に任せられる仕事が増えたとき、人同士の関係にどんな価値が残るかという問いにつながる。世代をひとまとめにした見方には異論も出やすく、個人の意見として読みたい。</td></tr>
+<tr><td class="num">4</td><td class="title">楽天ウォレット、緊急のセキュリティ対応で「Google Authenticator」を廃止</td><td class="link-col"><a href="https://www.rakuten-wallet.co.jp/news/2026/122404/" target="_blank" rel="noopener" title="元記事を開く">↗</a></td></tr>
+<tr class="summary-row"><td></td><td colspan="2" class="summary">• 楽天ウォレットの公式のお知らせで、はてブ 174。<br>• 緊急のセキュリティ対応として、認証アプリ「Google Authenticator」の利用を廃止する。<br>• 取得データには、廃止の理由や代わりの認証方法は含まれていない。<br><br>認証方法の変更は、ログインや取引ができなくなる原因になりやすい。利用者は公式のお知らせで手順を確かめ、便乗した偽メールにも注意したい。</td></tr>
+<tr><td class="num">5</td><td class="title">僕も AI も高速なコードを書く</td><td class="link-col"><a href="https://gihyo.jp/article/2026/12/human-and-ai-high-speed-coding" target="_blank" rel="noopener" title="元記事を開く">↗</a></td></tr>
+<tr class="summary-row"><td></td><td colspan="2" class="summary">• gihyo.jp の記事で、はてブ 96。<br>• 人と AI の両方が、高速に動くコードを書くことをテーマにしている。<br>• はてブでは AI とプログラミングのタグが付いている。<br><br>AI が書くコードは、動くかどうかに加えて性能も問われるようになっている。人が持つ最適化の知識を AI との作業でどう生かすかを考える材料になりそうだ。</td></tr>
+<tr><td class="num">6</td><td class="title">BFF に頼らずアクセストークンを安全に管理したい</td><td class="link-col"><a href="https://xmart-techblog.hatenablog.com/entry/2026/12/25/110138" target="_blank" rel="noopener" title="元記事を開く">↗</a></td></tr>
+<tr class="summary-row"><td></td><td colspan="2" class="summary">• クロスマートの技術ブログの記事で、はてブ 62。<br>• ブラウザで使うアクセストークンの安全な管理方法を扱っている。<br>• 画面専用の中継サーバーである BFF（Backend for Frontend）を置かない方法を探っている。<br><br>BFF は安全性を高めやすい一方、サーバーの運用が増える。構成を簡単に保ちながらトークンの盗難にどう備えるかは、多くの Web アプリに共通する課題だ。</td></tr>
+<tr><td class="num">7</td><td class="title">AI が文脈に合う漢字を提案する無料の日本語 IME「Exner日本語入力」</td><td class="link-col"><a href="https://forest.watch.impress.co.jp/docs/news/2168153.html" target="_blank" rel="noopener" title="元記事を開く">↗</a></td></tr>
+<tr class="summary-row"><td></td><td colspan="2" class="summary">• 窓の杜の記事で、はてブ 56。<br>• 直前の入力から文脈をくみ取り、合った漢字を提案する。<br>• かな漢字変換専用の自作 AI モデルが CPU で高速に動き、Windows、macOS、Linux に対応する。<br><br>専用の小さなモデルを使うことで、GPU のない PC でも使いやすくしている。主要な 3 つの OS で同じ IME を使える点も選ぶ理由になりそうだ。</td></tr>
+<tr><td class="num">8</td><td class="title">なぜテスト環境に本番データがあったのか、楽天証券の「3 つの侵入ルート」</td><td class="link-col"><a href="https://www.itmedia.co.jp/news/article/2612/25/2000004391/" target="_blank" rel="noopener" title="元記事を開く">↗</a></td></tr>
+<tr class="summary-row"><td></td><td colspan="2" class="summary">• ITmedia NEWS の記事で、はてブ 52。<br>• 楽天証券のテスト環境に本番データが置かれていた問題を取り上げている。<br>• 専門家の見方を交え、3 つの侵入ルートを解説している。<br><br>テスト環境は本番より対策が手薄になりやすい。本番データを持ち込まない、使う場合は個人情報を加工するといった基本を見直すきっかけになる。</td></tr>
+</tbody>
+</table>
+<table>
+<thead><tr class="section-header"><th colspan="3" class="toggle" tabindex="0" role="button" aria-expanded="true"><span class="chev" aria-hidden="true">▸</span>Zenn</th></tr><tr class="sub-header"><th class="num">#</th><th>タイトル</th><th class="link-col">🔗</th></tr></thead>
+<tbody>
+<tr><td class="num">1</td><td class="title">「Authorization: Bearer」をやめて DPoP を使おう</td><td class="link-col"><a href="https://zenn.dev/indigo_san/articles/dpop-instead-of-bearer" target="_blank" rel="noopener" title="元記事を開く">↗</a></td></tr>
+<tr class="summary-row"><td></td><td colspan="2" class="summary">• スコア 299 で、今日の Zenn の取得分では最多。前日に続いての掲載。<br>• API 認証で広く使われる Bearer トークンの代わりに、DPoP を使うことを勧めている。<br>• DPoP は、トークンを使う側が鍵を持っていることを証明する仕組み。<br><br>Bearer トークンは、盗まれるとそのまま使われてしまう弱点がある。導入には認可サーバーと API の両方の対応が必要になるため、既存の構成と合わせて検討したい。</td></tr>
+<tr><td class="num">2</td><td class="title">暗黙知を AI で言語化する</td><td class="link-col"><a href="https://zenn.dev/mkj/articles/2a126f37f30b4a" target="_blank" rel="noopener" title="元記事を開く">↗</a></td></tr>
+<tr class="summary-row"><td></td><td colspan="2" class="summary">• スコア 75 の技術記事。<br>• 経験者の頭の中にある「暗黙知」を、AI を使って言葉にする取り組みを扱っている。<br>• 具体的な進め方は記事で確認できる。<br><br>言葉になっていない判断基準は、人にも AI にも引き継ぎにくい。文書にできれば、チームでの共有に加えて AI への指示にも生かせる。</td></tr>
+<tr><td class="num">3</td><td class="title">なぜ「全部 E2E にする」という考えに心が躍るのか</td><td class="link-col"><a href="https://zenn.dev/ubie_dev/articles/42b611fb439c4b" target="_blank" rel="noopener" title="元記事を開く">↗</a></td></tr>
+<tr class="summary-row"><td></td><td colspan="2" class="summary">• Ubie の開発者による記事で、スコア 68。はてブでも 71 を集めた。<br>• テストをすべて E2E（利用者の操作を端から端まで確かめる方式）にするという考えを取り上げている。<br>• その考えに強くひかれる理由を掘り下げている。<br><br>E2E テストは実際の使い方に近い確認ができる一方、遅さや不安定さが弱点とされてきた。AI による開発が広がるなか、テストの配分を見直す議論として読める。</td></tr>
+<tr><td class="num">4</td><td class="title">2026 年末、AI コーディング環境の現在地</td><td class="link-col"><a href="https://zenn.dev/route06/articles/ada3490bde22a4" target="_blank" rel="noopener" title="元記事を開く">↗</a></td></tr>
+<tr class="summary-row"><td></td><td colspan="2" class="summary">• ROUTE06 の開発者による記事で、スコア 62。<br>• 2026 年末時点での AI コーディング環境をまとめている。<br>• 取り上げているツールや構成は記事で確認できる。<br><br>この分野は変化が速く、数カ月前の情報が古くなることも多い。年末の時点で全体を見直し、来年の環境を考える手がかりになる。</td></tr>
+<tr><td class="num">5</td><td class="title">AI 時代のエンジニアのキャリア、計算をやめた人間は何をするようになったか</td><td class="link-col"><a href="https://zenn.dev/deepgroove_blog/articles/89eb867105ef99" target="_blank" rel="noopener" title="元記事を開く">↗</a></td></tr>
+<tr class="summary-row"><td></td><td colspan="2" class="summary">• スコア 39 のアイデア記事。<br>• AI 時代のエンジニアのキャリアを考察している。<br>• 人が計算を手放したあとに何をするようになったかを手がかりにしている。<br><br>道具によって仕事が置き換わった過去の例から、これからの役割を考える内容とみられる。コードを書く作業が減ったあとに何が残るかを考えるきっかけになる。</td></tr>
+<tr><td class="num">6</td><td class="title">社内でローカル LLM を構築して使ってみた話</td><td class="link-col"><a href="https://zenn.dev/genda_jp/articles/fbf3d38427d8cc" target="_blank" rel="noopener" title="元記事を開く">↗</a></td></tr>
+<tr class="summary-row"><td></td><td colspan="2" class="summary">• GENDA の開発者による記事で、スコア 37。<br>• 社内にローカル LLM の環境を作り、実際に使った経験をまとめている。<br>• 使った機材やモデルなどの詳細は記事で確認できる。<br><br>ローカル LLM は、データを外部に出さずに済む点が企業にとっての利点だ。一方で機材の費用や運用の手間もかかるため、実際に使った報告は導入判断の参考になる。</td></tr>
+<tr><td class="num">7</td><td class="title">モンストのデータベースを Aurora に移行した奮闘記</td><td class="link-col"><a href="https://zenn.dev/mixi/articles/3f3206091ff47f" target="_blank" rel="noopener" title="元記事を開く">↗</a></td></tr>
+<tr class="summary-row"><td></td><td colspan="2" class="summary">• MIXI の開発者による記事で、スコア 20。<br>• スマートフォンゲーム「モンスターストライク」のデータベースの移行を扱っている。<br>• 移行先は、AWS のデータベースサービス Aurora。<br><br>利用者の多いゲームでは、止める時間を抑えながら大量のデータを移す必要がある。大規模なデータベース移行を計画するチームの参考になりそうだ。</td></tr>
+<tr><td class="num">8</td><td class="title">Go 1.28 で答えが変わる、小さな変更の詰め合わせ</td><td class="link-col"><a href="https://zenn.dev/mattn/articles/162d0bfd272384" target="_blank" rel="noopener" title="元記事を開く">↗</a></td></tr>
+<tr class="summary-row"><td></td><td colspan="2" class="summary">• mattn 氏による記事で、スコア 20。<br>• プログラミング言語 Go の 1.28 での小さな変更をまとめて紹介している。<br>• 以前のバージョンとは結果が変わる点に注目している。<br><br>目立たない変更でも、既存のコードの動きに影響することがある。Go を使っているチームは、更新の前に目を通しておくと役立つ。</td></tr>
+</tbody>
+</table>
+<table>
+<thead><tr class="section-header local-llm"><th colspan="3" class="toggle" tabindex="0" role="button" aria-expanded="true"><span class="chev" aria-hidden="true">▸</span>🤖 ローカルLLM関連リポジトリ</th></tr><tr class="sub-header"><th class="num">#</th><th>タイトル</th><th class="link-col">🔗</th></tr></thead>
+<tbody>
+<tr><td class="num">1</td><td class="title">AI向けプロンプトの共有・収集ライブラリ — (原文: f/prompts.chat)</td><td class="link-col"><a href="https://github.com/f/prompts.chat" target="_blank" rel="noopener" title="元記事を開く">↗</a></td></tr>
+<tr class="summary-row"><td></td><td colspan="2" class="summary">• 旧称「Awesome ChatGPT Prompts」で、コミュニティのプロンプトを共有・検索・収集できる<br>• ChatGPT、Claude、Geminiのほか、LlamaやMistralなどのモデルでも利用できるとしている<br>• 無料のオープンソースで、組織内でのセルフホストにも対応する<br><br>特定のモデルに依存しないプロンプト集で、ローカルLLMの実行基盤そのものではない。セルフホストできるため、プロンプトを外部に出さずに組織内で管理したい場合の選択肢になる。</td></tr>
+<tr><td class="num">2</td><td class="title">100以上のLLM APIを統一形式で呼び出すAIゲートウェイ — (原文: BerriAI/litellm)</td><td class="link-col"><a href="https://github.com/BerriAI/litellm" target="_blank" rel="noopener" title="元記事を開く">↗</a></td></tr>
+<tr class="summary-row"><td></td><td colspan="2" class="summary">• 100以上のLLM APIを、OpenAI形式または各社のネイティブ形式で呼び出せる<br>• コスト追跡、ガードレール、負荷分散、ログ記録の機能を備える<br>• Rust製コアとPython SDKで構成され、セルフホストに対応する<br><br>Bedrock、Azure、OpenAI、Anthropic、VertexAIなどのクラウドAPIに加え、vLLMやNVIDIA NIMも対応先に挙げている。自前で運用する推論サーバーとクラウドのモデルを同じ窓口で扱えるため、両者を併用する構成で接続や利用状況の管理をまとめやすい。</td></tr>
+</tbody>
+</table>
+
+<footer>
+  Generated by <a href="https://github.com/lighter265/claude-news">claude-news</a>
+  · 2026-12-26 06:34 JST
+</footer>
+</div>
+<script>
+  document.querySelectorAll("th.toggle").forEach(function (th) {
+    var table = th.closest("table");
+    function set(collapsed) {
+      table.classList.toggle("collapsed", collapsed);
+      th.setAttribute("aria-expanded", String(!collapsed));
+    }
+    set(true);
+    th.addEventListener("click", function () { set(!table.classList.contains("collapsed")); });
+    th.addEventListener("keydown", function (e) {
+      if (e.key === "Enter" || e.key === " ") { e.preventDefault(); th.click(); }
+    });
+  });
+</script>
+</body>
+</html>
