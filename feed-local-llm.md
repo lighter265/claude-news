@@ -1,4 +1,4 @@
-# GitHub Trending — ローカルLLM記事 全数要約 — 2026-12-27
+# GitHub Trending — ローカルLLM記事 全数要約 — 2026-12-28
 
 該当記事なし（今日の GitHub Trending にローカルLLM関連はありませんでした）
 

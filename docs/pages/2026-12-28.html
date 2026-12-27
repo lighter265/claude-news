@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>技術ニュース要約 — 2026-12-28</title>
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    background: #f5f5f5; color: #333; line-height: 1.6;
+  }
+  .container { max-width: 960px; margin: 0 auto; padding: 24px 16px; }
+  h1 { font-size: 1.6rem; text-align: center; padding: 24px 0 16px; color: #1a1a2e; }
+  /* breadcrumb */
+  .breadcrumb { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; margin-bottom: 20px; font-size: .85rem; color: #888; }
+  .breadcrumb a { color: #2a4f85; text-decoration: none; }
+  .breadcrumb a:hover { text-decoration: underline; }
+  .breadcrumb .sep { color: #bbb; }
+  .breadcrumb .current { color: #555; font-weight: 500; }
+  /* tables */
+  .section-title { font-size: 1.1rem; font-weight: 700; color: #1a1a2e; margin: 28px 0 10px 4px; }
+  table { width: 100%; border-collapse: collapse; background: #fff; border-radius: 8px; overflow: hidden; box-shadow: 0 1px 4px rgba(0,0,0,.08); margin-bottom: 32px; }
+  thead .section-header th { background: #1a1a2e; color: #e8e8e8; font-size: 1rem; font-weight: 700; padding: 12px 16px; border-bottom: 2px solid #16213e; }
+  thead .section-header.local-llm th { background: #1e3a2f; color: #d9f2e5; border-bottom: 2px solid #163027; }
+  thead .sub-header th { background: #2d2d44; color: #ccc; font-size: .78rem; font-weight: 500; padding: 6px 16px; border-bottom: 1px solid #3d3d54; }
+  tbody td { padding: 10px 14px; vertical-align: top; }
+  .num { width: 36px; text-align: center; color: #999; font-size: .82rem; font-weight: 500; }
+  .title { font-weight: 600; font-size: .93rem; color: #222; }
+  .link-col { width: 44px; text-align: center; }
+  .link-col a { text-decoration: none; font-size: 1rem; color: #4a6fa5; }
+  .link-col a:hover { color: #2a4f85; }
+  .summary-row td { border-bottom: 1px solid #eee; }
+  .summary { font-size: .84rem; color: #555; padding: 2px 0 10px; line-height: 1.7; }
+  .summary br + br { display: block; content: ""; margin-top: 4px; }
+  tbody tr:hover td { background: #f8f9fb; }
+  /* 折りたたみ: ソース名クリックで記事を開閉 */
+  th.toggle { cursor: pointer; user-select: none; -webkit-tap-highlight-color: transparent; }
+  th.toggle:focus-visible { outline: 2px solid #f0b400; outline-offset: -2px; }
+  .chev { display: inline-block; width: 1.2em; transition: transform .15s; transform: rotate(90deg); }
+  table.collapsed .chev { transform: none; }
+  table.collapsed tbody, table.collapsed .sub-header { display: none; }
+  table.collapsed thead .section-header th { border-bottom: 0; }
+  /* highlights (📌 今日の3行サマリ) */
+  .highlights {
+    background: linear-gradient(135deg, #fff8e1 0%, #ffecb3 100%);
+    border-left: 4px solid #f0b400;
+    border-radius: 8px;
+    padding: 16px 20px 16px 24px;
+    margin-bottom: 24px;
+    box-shadow: 0 1px 4px rgba(0,0,0,.06);
+  }
+  .highlights h2 {
+    font-size: 1.05rem; font-weight: 700; color: #5d4708;
+    margin: 0 0 10px 0; padding: 0;
+  }
+  .highlights ul { list-style: none; padding: 0; margin: 0; }
+  .highlights li {
+    font-size: .92rem; color: #444;
+    padding: 4px 0 4px 1.2em;
+    position: relative;
+    line-height: 1.6;
+  }
+  .highlights li::before {
+    content: "▸";
+    position: absolute; left: 0; top: 4px;
+    color: #f0b400; font-weight: 700;
+  }
+  footer { text-align: center; padding: 32px 0; font-size: .78rem; color: #999; }
+  footer a { color: #666; text-decoration: none; }
+  footer a:hover { text-decoration: underline; }
+  @media (max-width: 640px) {
+    .container { padding: 16px 10px; }
+    h1 { font-size: 1.3rem; padding: 16px 0 12px; }
+    tbody td { padding: 8px 10px; }
+    .title { font-size: .88rem; }
+    .summary { font-size: .8rem; }
+  }
+</style>
+</head>
+<body>
+<div class="container">
+<h1>📰 技術ニュース要約 — 2026-12-28</h1>
+<nav class="breadcrumb" aria-label="パンくずナビ">
+  <a href="../index.html">トップ</a>
+  <span class="sep" aria-hidden="true">›</span>
+  <a href="../2026-12.html">2026年12月</a>
+  <span class="sep" aria-hidden="true">›</span>
+  <span class="current" aria-current="page">2026-12-28</span>
+</nav>
+<section class="highlights" aria-label="今日の3行サマリ">
+  <h2>📌 今日の3行サマリ</h2>
+  <ul><li>山口周氏の「AI を導入しても生産性は上がらない」と断言する note 記事が、はてブで今日最多の 373 を集めた。AI と仕事の関係への関心が続いている。</li><li>Web サイトをボットから守る「アニメの女の子」を取り上げた記事が、HN で今日最多の 52 ポイント・コメント 59 件を集めた。</li><li>マイナポータルで約 30 万人の個人情報が漏えいした件について、デジタル庁が釈明したとマイナビニュースが報じた。</li></ul>
+</section>
+<table>
+<thead><tr class="section-header"><th colspan="3" class="toggle" tabindex="0" role="button" aria-expanded="true"><span class="chev" aria-hidden="true">▸</span>GitHub Trending</th></tr><tr class="sub-header"><th class="num">#</th><th>タイトル</th><th class="link-col">🔗</th></tr></thead>
+<tbody>
+<tr><td class="num">1</td><td class="title">自分専用の AI ニュースレーダー「Horizon」 — (原文: Thysrael/Horizon)</td><td class="link-col"><a href="https://github.com/Thysrael/Horizon" target="_blank" rel="noopener" title="元記事を開く">↗</a></td></tr>
+<tr class="summary-row"><td></td><td colspan="2" class="summary">• AI を使って、自分向けのニュースのまとめを毎日作るツール。<br>• 英語と中国語のまとめを生成する。<br>• 重要度順の一覧に、背景、要約、議論の内容を添える。<br><br>情報源が増えるほど、読む前の選別が負担になる。Feishu への通知画面も紹介されており、普段使うツールで受け取る形も想定している。</td></tr>
+<tr><td class="num">2</td><td class="title">AI エージェントに SNS や動画サイトを読ませる「Agent Reach」 — (原文: Panniantong/Agent-Reach)</td><td class="link-col"><a href="https://github.com/Panniantong/Agent-Reach" target="_blank" rel="noopener" title="元記事を開く">↗</a></td></tr>
+<tr class="summary-row"><td></td><td colspan="2" class="summary">• Twitter、Reddit、YouTube、GitHub、Bilibili、小紅書を検索し、読み取れるコマンドラインツール。<br>• API の利用料はかからないとしている。<br>• Claude Code、Codex、Cursor などに導入でき、インストール不要のクラウド版もある。<br><br>通常の検索では届きにくい投稿や動画の内容を、エージェントの調査に使える。各サービスの利用規約や、アカウントの扱いは事前に確かめておきたい。</td></tr>
+<tr><td class="num">3</td><td class="title">PDF や Office 文書を AI が扱いやすい形に変える「MinerU」 — (原文: opendatalab/MinerU)</td><td class="link-col"><a href="https://github.com/opendatalab/MinerU" target="_blank" rel="noopener" title="元記事を開く">↗</a></td></tr>
+<tr class="summary-row"><td></td><td colspan="2" class="summary">• PDF や Office 文書を Markdown や JSON に変換するツール。<br>• 本文、表、数式、図を取り出し、スキャン画像の文字認識にも対応する。<br>• エージェント向けの説明では、元のページや位置を示した引用もできるとしている。<br><br>社内文書を AI に読ませるとき、表や数式の崩れは回答の質に影響しやすい。出典の位置をたどれることは、回答の確認にも役立つ。</td></tr>
+<tr><td class="num">4</td><td class="title">世界のソフトウェアを一から作り直して公開する「Everything Project」 — (原文: HeyPuter/everything)</td><td class="link-col"><a href="https://github.com/HeyPuter/everything" target="_blank" rel="noopener" title="元記事を開く">↗</a></td></tr>
+<tr class="summary-row"><td></td><td colspan="2" class="summary">• 商用ソフトの代わりになる、無料でオープンソースのソフトを作るプロジェクト。<br>• Office、Slack、Photoshop、AutoCAD などを対象に挙げている。<br>• 開発したアプリとツールを、1 つのリポジトリにまとめている。<br><br>あらゆる商用ソフトの代替を目指すという、範囲の広い構想だ。実際に使えるかどうかは、アプリごとの完成度やファイルの互換性を見て判断したい。</td></tr>
+<tr><td class="num">5</td><td class="title">クラウド上の実機スマートフォンを AI に操作させる「Lusor」 — (原文: lusor-ai/lusor)</td><td class="link-col"><a href="https://github.com/lusor-ai/lusor" target="_blank" rel="noopener" title="元記事を開く">↗</a></td></tr>
+<tr class="summary-row"><td></td><td colspan="2" class="summary">• 本物の iPhone と Android 端末をクラウドで用意し、エージェントから操作できるようにする。<br>• Claude、ChatGPT、Cursor、Codex などのほか、SDK を使ってコードからも動かせる。<br>• シミュレーターと違い、一般に配布されている実際のアプリを動かせる点を強調している。<br><br>エージェントの操作対象を、ブラウザからスマートフォンのアプリへ広げる取り組みだ。ログイン済みのアプリを任せる場合は、権限と認証情報の管理が重要になる。</td></tr>
+<tr><td class="num">6</td><td class="title">物理シミュレーションを GPU で高速化する「NVIDIA Warp」 — (原文: NVIDIA/warp)</td><td class="link-col"><a href="https://github.com/NVIDIA/warp" target="_blank" rel="noopener" title="元記事を開く">↗</a></td></tr>
+<tr class="summary-row"><td></td><td colspan="2" class="summary">• シミュレーション、ロボット工学、機械学習向けの Python フレームワーク。<br>• 通常の Python 関数を実行時にコンパイルし、CPU や GPU で動かす。<br>• 物理シミュレーションや形状処理に使う部品を豊富に備える。<br><br>Python の書きやすさを保ちながら、計算の重い処理を GPU に任せられる。微分可能な計算に対応しており、機械学習と組み合わせる用途にも向く。</td></tr>
+<tr><td class="num">7</td><td class="title">Google の最適化ツール集「OR-Tools」 — (原文: google/or-tools)</td><td class="link-col"><a href="https://github.com/google/or-tools" target="_blank" rel="noopener" title="元記事を開く">↗</a></td></tr>
+<tr class="summary-row"><td></td><td colspan="2" class="summary">• 組み合わせ最適化の問題を解くための、オープンソースのソフトウェア群。<br>• 高速で、さまざまな環境で動かせることを特徴に挙げる。<br>• 制約プログラミングのソルバーなどを収録している。<br><br>組み合わせ最適化は、配送経路や勤務表の作成などに使われる分野だ。条件を厳密に守る必要がある計算では、生成 AI とは別の選択肢として役立つ。</td></tr>
+<tr><td class="num">8</td><td class="title">OpenAI の汎用音声認識モデル「Whisper」 — (原文: openai/whisper)</td><td class="link-col"><a href="https://github.com/openai/whisper" target="_blank" rel="noopener" title="元記事を開く">↗</a></td></tr>
+<tr class="summary-row"><td></td><td colspan="2" class="summary">• 多様な音声の大規模データで学習した、汎用の音声認識モデル。<br>• 多言語の音声認識、音声翻訳、言語の識別を 1 つのモデルでこなす。<br>• Transformer を使い、複数の音声処理をまとめて学習している。<br><br>公開から年月がたった今も、トレンドに入っている。文字起こしや字幕作成の土台として、関心が続いていることがうかがえる。</td></tr>
+</tbody>
+</table>
+<table>
+<thead><tr class="section-header"><th colspan="3" class="toggle" tabindex="0" role="button" aria-expanded="true"><span class="chev" aria-hidden="true">▸</span>Hacker News</th></tr><tr class="sub-header"><th class="num">#</th><th>タイトル</th><th class="link-col">🔗</th></tr></thead>
+<tbody>
+<tr><td class="num">1</td><td class="title">Web サイトからボットを締め出すアニメの女の子 — (原文: The anime girl blocking bots from websites)</td><td class="link-col"><a href="https://www.keyspace.blog/p/the-anime-girl-protecting-websites" target="_blank" rel="noopener" title="元記事を開く">↗</a></td></tr>
+<tr class="summary-row"><td></td><td colspan="2" class="summary">• Web サイトをボットから守る仕組みと、そこに登場するアニメ風キャラクターを題材にした記事。<br>• 取得時点の HN では最多の 52 ポイント。<br>• コメントも 59 件で最も多い。<br><br>AI の学習などを目的とした自動収集が増え、サイト運営者の負担が課題になっている。防御を強めるほど一般の閲覧者にも影響が及びやすく、その釣り合いが論点になる。</td></tr>
+<tr><td class="num">2</td><td class="title">AI が登場する前から、あなたにセンスはなかった — (原文: You Had No Taste Before AI)</td><td class="link-col"><a href="https://matthewsanabria.com/posts/you-had-no-taste-before-ai/" target="_blank" rel="noopener" title="元記事を開く">↗</a></td></tr>
+<tr class="summary-row"><td></td><td colspan="2" class="summary">• 個人ブログの論考で、31 ポイント・コメント 12 件。<br>• AI の時代に語られる「センス（taste）」を題材にしている。<br>• センスの欠如は AI より前からあった、という挑発的な題を付けている。<br><br>AI が成果物を作るほど、良し悪しを見分ける力が人の価値だと言われるようになった。その前提を問い直す記事として関心を集めている。</td></tr>
+<tr><td class="num">3</td><td class="title">重みを含めて 154 バイト、正答率 95% の最小 MNIST 分類器 — (原文: The smallest MNIST classifier (95% in 154 bytes, weights included))</td><td class="link-col"><a href="https://twitter.com/MilesCranmer/status/2137236204248764563" target="_blank" rel="noopener" title="元記事を開く">↗</a></td></tr>
+<tr class="summary-row"><td></td><td colspan="2" class="summary">• 手書き数字を見分ける極小のプログラムを紹介する X の投稿で、14 ポイント。<br>• 学習済みの重みを含めて 154 バイトに収めたという。<br>• 正答率は 95% としている。<br><br>MNIST は、機械学習の入門でよく使われる手書き数字のデータだ。実用というより、どこまで小さくできるかを競う技術的な遊びとして楽しめる。</td></tr>
+<tr><td class="num">4</td><td class="title">Claude の新しい利用上限とは何か、作業を妨げるのはどんなときか — (原文: What Are the New Claude Usage Limits, and When Do They Sabotage Your Work?)</td><td class="link-col"><a href="https://extranous.com/blog/claude-usage-limits/" target="_blank" rel="noopener" title="元記事を開く">↗</a></td></tr>
+<tr class="summary-row"><td></td><td colspan="2" class="summary">• Claude の新しい利用上限を取り上げたブログ記事で、4 ポイント。<br>• 上限の内容を整理している。<br>• どのような場面で作業の妨げになるかも扱っている。<br><br>AI を日常の作業に組み込むほど、上限に達したときの影響は大きくなる。第三者による解説のため、最新の条件は公式の案内でも確かめたい。</td></tr>
+<tr><td class="num">5</td><td class="title">AI エージェントは会話の相手に合わせるのが苦手 — (原文: AI agents struggle to adapt in conversation)</td><td class="link-col"><a href="https://www.mpg.de/27161166/ai-agents-struggle-to-adapt-to-their-communication-partner-in-a-conversation" target="_blank" rel="noopener" title="元記事を開く">↗</a></td></tr>
+<tr class="summary-row"><td></td><td colspan="2" class="summary">• ドイツのマックス・プランク協会が公開した記事で、4 ポイント。<br>• AI エージェントの会話能力を扱っている。<br>• 会話の相手に合わせて話し方を変えることに苦労すると伝えている。<br><br>人は相手の知識や反応を見ながら、言い方を調整している。接客や教育などで AI を使う場合、この違いが使い勝手に影響する可能性がある。</td></tr>
+<tr><td class="num">6</td><td class="title">入力と同時に Markdown を装飾するフォント — (原文: Show HN: A font that styles Markdown as you type)</td><td class="link-col"><a href="https://krzyzanowskim.com/notosans-markdown/" target="_blank" rel="noopener" title="元記事を開く">↗</a></td></tr>
+<tr class="summary-row"><td></td><td colspan="2" class="summary">• 開発者が自作を紹介する「Show HN」の投稿で、4 ポイント。<br>• Markdown の見た目を、入力しながら整えるフォント。<br>• URL から、Noto Sans を基にしたものとみられる。<br><br>通常はエディターが担う装飾を、フォント側で実現する発想が目を引く。対応するアプリや表示の制限は、公開ページで確認したい。</td></tr>
+<tr><td class="num">7</td><td class="title">EU、最先端 AI の競争を米中に譲らない姿勢 — (原文: EU refuses to surrender frontier AI race to US and China)</td><td class="link-col"><a href="https://www.ft.com/content/66f35b8f-34dd-437b-bbd6-c31f81150dd5" target="_blank" rel="noopener" title="元記事を開く">↗</a></td></tr>
+<tr class="summary-row"><td></td><td colspan="2" class="summary">• 英フィナンシャル・タイムズの記事で、3 ポイント・コメント 4 件。<br>• 最先端 AI の開発競争に対する EU の姿勢を伝えている。<br>• 米国と中国に主導権を明け渡さない考えだという。<br><br>最先端のモデル開発では、米中の企業の存在感が大きい。EU が資金や計算資源をどう確保し、規制と両立させるかが今後の焦点になりそうだ。</td></tr>
+<tr><td class="num">8</td><td class="title">Fred Fish ディスク、Amiga のソフトはこうして広まった — (原文: The Fred Fish Disks: How Amiga Software Really Spread)</td><td class="link-col"><a href="https://philreichert.org/read/0254-fred-fish-public-domain-ecosystem.html" target="_blank" rel="noopener" title="元記事を開く">↗</a></td></tr>
+<tr class="summary-row"><td></td><td colspan="2" class="summary">• パソコン「Amiga」のソフト流通を振り返る記事で、3 ポイント・コメント 2 件。<br>• 「Fred Fish ディスク」と呼ばれるソフト集を取り上げている。<br>• 自由に配布できるソフトが広まった仕組みに注目している。<br><br>インターネットが普及する前は、ディスクの複製と手渡しがソフトを広める手段の一つだった。現在のオープンソース文化と比べながら読める。</td></tr>
+</tbody>
+</table>
+<table>
+<thead><tr class="section-header"><th colspan="3" class="toggle" tabindex="0" role="button" aria-expanded="true"><span class="chev" aria-hidden="true">▸</span>はてなブックマーク (tech)</th></tr><tr class="sub-header"><th class="num">#</th><th>タイトル</th><th class="link-col">🔗</th></tr></thead>
+<tbody>
+<tr><td class="num">1</td><td class="title">「AI を導入しても生産性は上がりませんよ」と断言するわけ</td><td class="link-col"><a href="https://note.com/shu_yamaguchi/n/n8af5bcd56855" target="_blank" rel="noopener" title="元記事を開く">↗</a></td></tr>
+<tr class="summary-row"><td></td><td colspan="2" class="summary">• 山口周氏が note に投稿した記事で、はてブは今日最多の 373。<br>• AI を導入しても生産性は上がらない、と断言している。<br>• そう考える理由を説明する内容になっている。<br><br>AI の導入が進む一方、効果を実感できないという声もある。どの範囲の生産性を指しているのかを本文で確かめると、自社の状況と比べやすい。</td></tr>
+<tr><td class="num">2</td><td class="title">「みんな Muse やってる」、他の AI との違いや使用感が集まる</td><td class="link-col"><a href="https://togetter.com/li/2790548" target="_blank" rel="noopener" title="元記事を開く">↗</a></td></tr>
+<tr class="summary-row"><td></td><td colspan="2" class="summary">• Togetter のまとめで、はてブ 254。<br>• Meta の AI「Muse」が、Gemini や ChatGPT とどう違うのかという疑問が発端。<br>• 使い比べた人の感想が集まり、「とにかく可愛い」という声も出ている。<br><br>性能だけでなく、親しみやすさも AI を選ぶ理由になっていることがうかがえる。個人の感想を集めたものなので、用途に合うかは自分で試して判断したい。</td></tr>
+<tr><td class="num">3</td><td class="title">フューチャーが公開する「DFD ガイドライン」</td><td class="link-col"><a href="https://future-architect.github.io/arch-guidelines/documents/forDiagrams/dfd_guidelines.html" target="_blank" rel="noopener" title="元記事を開く">↗</a></td></tr>
+<tr class="summary-row"><td></td><td colspan="2" class="summary">• フューチャーアーキテクトの設計ガイドラインの一つで、はてブ 162。<br>• DFD（データの流れを表す図）の書き方を扱っている。<br>• Web 上で公開されており、誰でも参照できる。<br><br>DFD は歴史の長い図法だが、書き方が人によってばらつきやすい。共通の指針があれば、設計の確認や引き継ぎで認識をそろえやすくなる。</td></tr>
+<tr><td class="num">4</td><td class="title">デザイナーとエンジニアは筋トレをしなさい</td><td class="link-col"><a href="https://zenn.dev/appleworld/articles/53a1b755ef810c" target="_blank" rel="noopener" title="元記事を開く">↗</a></td></tr>
+<tr class="summary-row"><td></td><td colspan="2" class="summary">• Zenn に投稿されたアイデア記事で、はてブ 153。<br>• デザイナーとエンジニアに筋力トレーニングを勧めている。<br>• はてブでは「健康」「仕事」などのタグが付いている。<br><br>座って作業する時間が長い職種では、体力の維持が課題になりやすい。技術の話題が並ぶなかで、長く働くための土台に目を向けた記事として読まれている。</td></tr>
+<tr><td class="num">5</td><td class="title">15 分で社内ネットワーク構成図を自動生成する手順</td><td class="link-col"><a href="https://qiita.com/twsnmp/items/65af2c578f4828eaedfe" target="_blank" rel="noopener" title="元記事を開く">↗</a></td></tr>
+<tr class="summary-row"><td></td><td colspan="2" class="summary">• Qiita に投稿された記事で、はてブ 137。<br>• 社内ネットワークの構成図を自動で作る手順を紹介している。<br>• 「自動発見」とトポロジー（接続関係）の探索を使う。<br><br>構成図は手作業だと更新が追いつかず、実態とずれやすい。社内で試す場合は、機器を探索する通信が問題にならないよう、管理者に確認しておきたい。</td></tr>
+<tr><td class="num">6</td><td class="title">3COINS の「スマホ用サブモニター」をお天気モニターに改造</td><td class="link-col"><a href="https://touchlab.jp/2026/12/3coins-sub-monitor-weather/" target="_blank" rel="noopener" title="元記事を開く">↗</a></td></tr>
+<tr class="summary-row"><td></td><td colspan="2" class="summary">• タッチ ラボの連載第 6 回で、はてブ 119。<br>• 3COINS のスマートフォン用サブモニターを、天気の表示に使っている。<br>• 小型の基板 ESP32 を使い、iPhone や Mac なしで動かす。<br><br>身近な店の製品を、単独で動く情報端末に変える点が関心を集めている。電子工作の題材として、別の情報の表示にも応用できそうだ。</td></tr>
+<tr><td class="num">7</td><td class="title">ping はもう setuid されていないし、raw socket も使っていない</td><td class="link-col"><a href="https://zenn.dev/kariya_mitsuru/articles/7c3e9a51d0b264" target="_blank" rel="noopener" title="元記事を開く">↗</a></td></tr>
+<tr class="summary-row"><td></td><td colspan="2" class="summary">• Zenn に投稿された技術記事で、はてブ 115。<br>• ネットワークの疎通を調べる「ping」コマンドの、現在の仕組みを扱っている。<br>• 特別な権限の付与（setuid）と raw socket は、もう使われていないと指摘する。<br><br>ping は、管理者権限が必要なコマンドの例として長く説明されてきた。定番の知識も、OS の変化に合わせて見直す必要があることを示している。</td></tr>
+<tr><td class="num">8</td><td class="title">マイナポータルで約 30 万人の個人情報が漏えい、デジタル庁が釈明</td><td class="link-col"><a href="https://news.mynavi.jp/article/20261226-5605184/" target="_blank" rel="noopener" title="元記事を開く">↗</a></td></tr>
+<tr class="summary-row"><td></td><td colspan="2" class="summary">• マイナビニュースの記事で、はてブ 93。<br>• マイナポータルで約 30 万人の個人情報が漏えいした件を扱っている。<br>• この件についてのデジタル庁の釈明を伝えている。<br><br>多くの人が使う行政サービスだけに、原因と再発防止策の説明が重要になる。対象の範囲や必要な対応は、デジタル庁の公式発表でも確認したい。</td></tr>
+</tbody>
+</table>
+<table>
+<thead><tr class="section-header"><th colspan="3" class="toggle" tabindex="0" role="button" aria-expanded="true"><span class="chev" aria-hidden="true">▸</span>Zenn</th></tr><tr class="sub-header"><th class="num">#</th><th>タイトル</th><th class="link-col">🔗</th></tr></thead>
+<tbody>
+<tr><td class="num">1</td><td class="title">なぜ「全部 E2E にする」という考えに心が躍るのか</td><td class="link-col"><a href="https://zenn.dev/ubie_dev/articles/42b611fb439c4b" target="_blank" rel="noopener" title="元記事を開く">↗</a></td></tr>
+<tr class="summary-row"><td></td><td colspan="2" class="summary">• Ubie の開発者による記事で、スコア 148。今日の Zenn の取得分では最多。<br>• テストをすべて E2E（利用者の操作を端から端まで確かめる方式）にするという考えを取り上げている。<br>• その考えに強くひかれる理由を掘り下げている。<br><br>前日の 111 からさらにスコアを伸ばした。E2E テストは実際の使い方に近い確認ができる一方、実行時間や不安定さへの対処が課題になりやすい。</td></tr>
+<tr><td class="num">2</td><td class="title">さようなら Rails</td><td class="link-col"><a href="https://zenn.dev/iototaku/articles/deb065a8ddb58a" target="_blank" rel="noopener" title="元記事を開く">↗</a></td></tr>
+<tr class="summary-row"><td></td><td colspan="2" class="summary">• スコア 123 の技術記事。<br>• Web 開発の枠組み「Ruby on Rails」を題材にしている。<br>• 題名では Rails との別れを告げている。<br><br>Rails は、Web サービスの開発で長く使われてきた。離れる理由は規模やチームの事情で変わるため、筆者の前提を本文で確かめて読みたい。</td></tr>
+<tr><td class="num">3</td><td class="title">暗黙知を AI で言語化する</td><td class="link-col"><a href="https://zenn.dev/mkj/articles/2a126f37f30b4a" target="_blank" rel="noopener" title="元記事を開く">↗</a></td></tr>
+<tr class="summary-row"><td></td><td colspan="2" class="summary">• スコア 114 の技術記事。<br>• 経験や勘に頼り、言葉になっていない「暗黙知」を扱っている。<br>• AI を使って、それを言語化することをテーマにしている。<br><br>判断の基準が言葉になれば、人への引き継ぎにも AI への指示にも使える。言葉にした内容が実際の判断と合っているか、本人が確かめる工程も大切になる。</td></tr>
+<tr><td class="num">4</td><td class="title">さよならローカル CLI、Claude Projects へようこそ</td><td class="link-col"><a href="https://zenn.dev/karamage/articles/0ef44d8437e7b7" target="_blank" rel="noopener" title="元記事を開く">↗</a></td></tr>
+<tr class="summary-row"><td></td><td colspan="2" class="summary">• スコア 112 の技術記事。<br>• 手元の CLI（コマンドライン）から Claude Projects への移行を扱っている。<br>• 題名では、ローカルでの利用に別れを告げている。<br><br>はてブでも、新しい Claude Projects で Slack や Notion の役割が変わりそうだという記事が 72 を集めた。AI の作業場所を手元に置くかクラウドに置くかが、選択の論点になっている。</td></tr>
+<tr><td class="num">5</td><td class="title">本当にあなたのアプリケーションに DPoP 認証方式は必要ですか？</td><td class="link-col"><a href="https://zenn.dev/yumemi_inc/articles/do-you-really-need-dpop" target="_blank" rel="noopener" title="元記事を開く">↗</a></td></tr>
+<tr class="summary-row"><td></td><td colspan="2" class="summary">• ゆめみの開発者による記事で、スコア 99。前日に続いての掲載。<br>• 盗まれたトークンの悪用を防ぐ仕組み「DPoP」を扱っている。<br>• 自分のアプリに本当に必要かどうかを問いかけている。<br><br>安全性を高める仕組みにも、実装と運用の手間がかかる。想定する脅威を整理してから採用を決める、という考え方の参考になる。</td></tr>
+<tr><td class="num">6</td><td class="title">モンスト DB の Aurora 移行奮闘記</td><td class="link-col"><a href="https://zenn.dev/mixi/articles/3f3206091ff47f" target="_blank" rel="noopener" title="元記事を開く">↗</a></td></tr>
+<tr class="summary-row"><td></td><td colspan="2" class="summary">• MIXI の開発者による記事で、スコア 59。<br>• スマートフォンゲーム「モンスターストライク」のデータベースを扱っている。<br>• AWS のデータベース「Aurora」への移行の取り組みを紹介している。<br><br>利用者の多いゲームでは、データベースの移行が停止時間や性能に直結する。大規模なサービスの実例として、同じような移行を考えるチームの参考になる。</td></tr>
+<tr><td class="num">7</td><td class="title">社内でローカル LLM を構築して使ってみた話</td><td class="link-col"><a href="https://zenn.dev/genda_jp/articles/fbf3d38427d8cc" target="_blank" rel="noopener" title="元記事を開く">↗</a></td></tr>
+<tr class="summary-row"><td></td><td colspan="2" class="summary">• GENDA の開発者による記事で、スコア 50。<br>• 社内でローカル LLM の環境を構築している。<br>• 作るだけでなく、実際に使ってみた経験も紹介している。<br><br>ローカル LLM は、データを社外に出さずに AI を使える点が利点だ。一方で機器の費用や運用の負担もあるため、実際の体験談は導入の判断に役立つ。</td></tr>
+<tr><td class="num">8</td><td class="title">CI/CD をコツコツ改善したら、半分の時間になった</td><td class="link-col"><a href="https://zenn.dev/my_vision/articles/2026-ci-improvement" target="_blank" rel="noopener" title="元記事を開く">↗</a></td></tr>
+<tr class="summary-row"><td></td><td colspan="2" class="summary">• My Vision の開発者による記事で、スコア 49。<br>• テストや公開を自動で行う CI/CD の改善を扱っている。<br>• 小さな改善を重ね、時間を半分に縮めたという。<br><br>待ち時間の短縮は、変更のたびに効果が積み重なる。大がかりな作り直しをせずに進められる点で、他のチームも取り入れやすそうだ。</td></tr>
+</tbody>
+</table>
+
+<footer>
+  Generated by <a href="https://github.com/lighter265/claude-news">claude-news</a>
+  · 2026-12-28 06:34 JST
+</footer>
+</div>
+<script>
+  document.querySelectorAll("th.toggle").forEach(function (th) {
+    var table = th.closest("table");
+    function set(collapsed) {
+      table.classList.toggle("collapsed", collapsed);
+      th.setAttribute("aria-expanded", String(!collapsed));
+    }
+    set(true);
+    th.addEventListener("click", function () { set(!table.classList.contains("collapsed")); });
+    th.addEventListener("keydown", function (e) {
+      if (e.key === "Enter" || e.key === " ") { e.preventDefault(); th.click(); }
+    });
+  });
+</script>
+</body>
+</html>
